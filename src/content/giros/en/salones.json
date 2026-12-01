@@ -1,0 +1,183 @@
+{
+  "clave": "salones",
+  "orden": 1,
+  "slug": "salons-and-spas",
+  "nombreMenu": "Salons, barbershops & spas",
+  "seo": {
+    "metaTitle": "Salon, Barbershop and Spa Bookings on WhatsApp with AI | Argoz",
+    "metaDescription": "Argoz books haircuts, color, nails and massages on WhatsApp, picks the professional your client wants, confirms the day before and lets the waitlist know when a spot opens. 14 days free."
+  },
+  "nombre": "Salons and spas",
+  "singular": "salon, barbershop or spa",
+  "titulo": "Your salon, barbershop or spa books on WhatsApp while you take care of the client in the chair.",
+  "intro": "Argoz answers every message, offers only the times each professional really has, confirms the day before and, if someone cancels, lets the next person on the waitlist know.",
+  "whatsapp": "Hi, I have a salon, barbershop or spa and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Aluna Spa",
+    "iniciales": "AS",
+    "quien": "A client asks for a couples massage and the assistant asks what the therapist needs to know",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, do you have a couples massage this Thursday?",
+        "hora": "9:12 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi! Yes, on Thursday at 12:00 pm two therapists are free at the same time. Would you like 60 or 90 minutes?",
+        "hora": "9:12 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "90, it’s our anniversary",
+        "hora": "9:13 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Lovely. Before I book it: does either of you have an injury, recent surgery or an allergy to oils?",
+        "hora": "9:13 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "She’s allergic to almond",
+        "hora": "9:14 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Noted for the team. Your 90-minute couples massage is booked for Thursday at 12:00 pm, under Laura Ortiz.",
+        "hora": "9:14 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Busy hands",
+      "titulo": "You reply to WhatsApp with scissors in your hand",
+      "texto": "Messages come in while you work. By the time you answer, the client already booked elsewhere or the time you wanted to offer is gone."
+    },
+    {
+      "etiqueta": "Gaps",
+      "titulo": "A no-show leaves an empty hour",
+      "texto": "Without a reminder with a “Confirm” button, you find out they are not coming once their time has passed. That slot cannot be sold anymore."
+    },
+    {
+      "etiqueta": "Their favorite",
+      "titulo": "Every client wants their professional",
+      "texto": "Some ask for Mariana, others just want the first free slot. Juggling several people’s calendars over chat ends in double bookings."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "Every appointment, with its professional and its time.",
+      "texto": "You add your team and your services with their length. The assistant offers only real times, leaves cleanup time between appointments and, if the client asks for someone, finds that person’s slot.",
+      "puntos": [
+        "Length by service: haircut, color by hair length, 60 or 90-minute massage",
+        "Couples massage with two therapists at the same time",
+        "If the day is full, it adds them to the waitlist and lets them know if a spot opens"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/salones-agenda.svg",
+        "alt": "Argoz calendar for a spa: the day’s appointments, each with its therapist"
+      }
+    },
+    {
+      "pill": "Reminders",
+      "titulo": "Confirm the day before and bring your clients back.",
+      "texto": "The reminder arrives with “Confirm” or “I need to change it”. If they change, the assistant offers other times on its own. And when their next cut or touch-up is due, it reminds them.",
+      "puntos": [
+        "Reminder 24 hours before, with your instructions (“Arrive 10 minutes early”)",
+        "“Almost time” by service: haircut every 4 weeks, roots every 5",
+        {
+          "texto": "Session packages: tells them how many are left and before they expire",
+          "pronto": true
+        }
+      ],
+      "captura": {
+        "src": "/placeholders/giros/salones-mensajes.svg",
+        "alt": "Automatic reminder for a spa in Argoz with “Confirm” and “I need to change it” buttons"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every client, with their story.",
+      "texto": "Their card shows their appointments, who they see and their stage. The assistant asks what your team should know before starting and writes it down.",
+      "puntos": [
+        "At a spa it asks about pregnancy, injuries or oil allergies before a massage",
+        "At a salon it asks for a photo of the cut or color they want",
+        "Gifts: it books under the name of whoever receives it"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/salones-ficha.svg",
+        "alt": "A couple’s card in Argoz with their couples massage, both therapists and their stage"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your client receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for salons and spas. You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "24 hours before",
+        "titulo": "Reminder",
+        "texto": "Hi Regina, this is a reminder of your appointment at Aluna Spa on Thursday, November 26 at 10:30 am. Please arrive 10 minutes early. Can you confirm?",
+        "botones": [
+          "Confirm",
+          "I need to change it"
+        ]
+      },
+      {
+        "cuando": "When a spot opens",
+        "titulo": "Waitlist",
+        "texto": "Hi Sofía, about your waitlist request at Aluna Spa: there is now a spot for your facial on Thursday, November 26 at 5:00 pm. To confirm it, reply to this message.",
+        "botones": [
+          "Confirm",
+          "I don’t need it anymore"
+        ]
+      },
+      {
+        "cuando": "When their visit is logged",
+        "titulo": "Sessions left",
+        "pronto": true,
+        "texto": "Hi Gabriela, we logged your session on Thursday, November 26 at Aluna Spa. Your 5-massage package: you have 3 sessions left.",
+        "botones": [
+          "Book the next one"
+        ]
+      },
+      {
+        "cuando": "When it’s due",
+        "titulo": "Almost time",
+        "texto": "Hi Daniela, according to our records your last relaxing massage at Aluna Spa was on Thursday, October 29 and you are due again. If you want to book, reply to this message.",
+        "botones": [
+          "Book"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it work for barbershops, nails or brows and lashes?",
+      "r": "Yes. When you sign up you choose your type of business (beauty salon, barbershop, nails, brows and lashes, facials, waxing, spa or massage) and start with its most common services. Then you change names, lengths and prices."
+    },
+    {
+      "p": "Can the client choose who they see?",
+      "r": "Yes. If they ask for someone, the assistant looks for that person’s times; if not, it offers the first free slot with anyone on the team."
+    },
+    {
+      "p": "Does it share prices on WhatsApp?",
+      "r": "You decide. For salons it comes on; for spas it comes off so your team quotes. You change it for each service."
+    },
+    {
+      "p": "Can I take deposits or sell packages?",
+      "r": "Yes. You can ask for a deposit per service (the appointment stays pending until you mark the payment as received). Session packages are coming soon: you’ll sell them from the client’s card and each “Arrived” will use one."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "Don’t let a chair or a room sit empty because of an unanswered message.",
+    "texto": "Try it free for 14 days with your salon, barbershop or spa. If it doesn’t fill your calendar or save you time, you don’t continue and you pay nothing."
+  }
+}

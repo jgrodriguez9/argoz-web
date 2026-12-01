@@ -1,0 +1,43 @@
+{
+  "id": "clases",
+  "orden": 7,
+  "grupo": "organiza",
+  "slug": "classes-and-tours",
+  "icono": "M9 11a3 3 0 1 0 0-6a3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M17 11a3 3 0 1 0 0-6M21 20a6 6 0 0 0-4-5.6",
+  "nombre": "Classes and tours with spots",
+  "corto": "Everyone saves their own spot",
+  "largo": "Your fixed schedule with limited spots: each client saves a spot on WhatsApp and you see the list for every class or departure.",
+  "seo": {
+    "metaTitle": "Classes and tours with spots | Argoz",
+    "metaDescription": "Your fixed schedule with limited spots: each client saves a spot on WhatsApp and you see the list for every class or departure. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Classes and departures with limited spots: everyone saves their own.",
+  "beneficios": [
+    {
+      "titulo": "Your fixed schedule, with spots",
+      "texto": "You set the week’s classes or departures and how many spots each one has."
+    },
+    {
+      "titulo": "They book on WhatsApp",
+      "texto": "The assistant saves each client’s spot and stops offering the class once it’s full."
+    },
+    {
+      "titulo": "If something changes, everyone knows",
+      "texto": "You cover the class with another instructor or cancel it, and everyone enrolled gets the notice with the option of another time."
+    }
+  ],
+  "incluye": [
+    "Suggested weekly schedule for your industry",
+    "List of people enrolled per class or departure",
+    "Reminder with “Confirm” or “I need to change it”",
+    "Attendance marked from the front-desk tablet"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/clases.svg",
+    "alt": "Argoz screen: Classes and tours with spots"
+  },
+  "giros": [
+    "clases",
+    "tours"
+  ]
+}

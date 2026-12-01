@@ -1,0 +1,131 @@
+{
+  "clave": "hotel",
+  "listo": {
+    "titulo": "Tu hotel ya viene configurado.",
+    "intro": "Al darte de alta eliges «hotel» y Argoz arma todo con lo más común del giro. Tú solo revisas y cambias lo tuyo.",
+    "viene": [
+      "Tus habitaciones (101, 102…), para 1 a 2 personas cada una",
+      "Entrada a las 3:00 pm y salida a las 12:00 pm",
+      "Reservaciones por noches, hasta con un año de anticipación",
+      "Cancelación hasta 7 días antes; después se cobra una noche",
+      "Un asistente que revisa qué habitación está libre, da el total de la estancia y deja la reservación por confirmar para tu equipo",
+      "Avisos en inglés para quien escribe en inglés, ya escritos y aprobados por WhatsApp a través de Argoz"
+    ],
+    "haces": [
+      "Poner tus habitaciones, tipos y precio por noche",
+      "Contarle al asistente tus políticas: desayuno, mascotas, estacionamiento (o darle tu página web)",
+      "Conectar tu WhatsApp",
+      "Bloquear las noches que vendes en otras plataformas"
+    ],
+    "tiempo": "Unos 30 minutos."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Primeros pasos con Argoz para hoteles",
+      "metaDescription": "Qué ya viene configurado para tu hotel, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+    },
+    "titulo": "Tu hotel en Argoz, paso a paso.",
+    "intro": "Casi todo ya viene listo para un hotel. Estos son los pasos para dejarlo a tu medida y empezar a recibir reservaciones directas por WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Da de alta tu hotel",
+        "texto": "Crea tu cuenta, escribe el nombre como lo conocen tus huéspedes, elige «Hotel» y dinos cuántas habitaciones tienes.",
+        "puntos": [
+          "Sirve también para rentas vacacionales, hostales y casas completas",
+          "Si tienes página web, ponla: tu asistente la lee y aprende de tu hotel"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/hotel-alta.svg",
+          "alt": "Alta de un hotel en Argoz: nombre del negocio y giro"
+        }
+      },
+      {
+        "titulo": "Pon tus habitaciones y sus precios",
+        "texto": "En Mi negocio ya están tus habitaciones, la entrada a las 3:00 pm y la salida a las 12:00 pm. Ponle a cada habitación su número o nombre y cuántos caben, y agrega tus tipos de habitación con su precio por noche.",
+        "puntos": [
+          "Estándar, doble, suite, familiar, casa completa o cama en dormitorio compartido",
+          "El precio puede cambiar por temporada o fin de semana",
+          "Reglas: hora de entrada y salida, y tu política de cancelación"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/hotel-negocio.svg",
+          "alt": "Mi negocio en Argoz: los tipos de habitación de un hotel, por noche"
+        }
+      },
+      {
+        "titulo": "Cuéntale a tu asistente lo que debe saber",
+        "texto": "En Asistente le dices lo que tus huéspedes preguntan: si incluye desayuno, si aceptan mascotas, estacionamiento, traslados, cómo llegar. Lo que no sepa, no lo inventa: le dice al huésped que en un momento le contesta alguien y te pasa la conversación.",
+        "puntos": [
+          "Prueba tu asistente ahí mismo, escribiéndole como si fueras huésped",
+          "Llegar temprano o salir tarde siempre lo pasa a tu equipo para confirmarlo"
+        ]
+      },
+      {
+        "titulo": "Conecta tu WhatsApp",
+        "texto": "Entras con tu Facebook y eliges el número de tu hotel. Tarda un par de minutos y no necesitas códigos ni configuraciones.",
+        "puntos": [
+          "Puede ser un número nuevo o el que ya usas en la app de WhatsApp Business",
+          "Meta te pide una tarjeta para cobrarte los mensajes (ver «Ten en cuenta»)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/hotel-whatsapp.svg",
+          "alt": "Pantalla para conectar el WhatsApp del hotel en Argoz"
+        }
+      },
+      {
+        "titulo": "Revisa tus mensajes automáticos",
+        "texto": "En Mensajes están la confirmación, «te esperamos mañana», «¿todo bien?» y la reseña, en español y en inglés. Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
+        "puntos": [
+          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "También puedes crear los tuyos: «cuando un huésped pase a esta etapa, mándale esto»"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/hotel-mensajes.svg",
+          "alt": "Mensajes automáticos de un hotel en Argoz: «Te esperamos mañana» y «¿Todo bien?»"
+        }
+      },
+      {
+        "titulo": "Bloquea lo que vendes en otros lados",
+        "texto": "Argoz maneja las reservaciones directas que llegan por tu WhatsApp; no se conecta con Booking, Airbnb ni tu channel manager. Las noches que vendas ahí, bloquéalas en la Agenda para que el asistente no las ofrezca."
+      },
+      {
+        "titulo": "Invita a tu equipo y pruébalo como huésped",
+        "texto": "En Equipo invitas a recepción (hasta 5 accesos). Luego, desde otro celular, escríbele a tu hotel y pide una habitación: la reservación queda por confirmar en tu Agenda y la confirmas desde Hoy."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta te pide una tarjeta",
+        "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
+      },
+      {
+        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
+      },
+      {
+        "titulo": "WhatsApp revisa los textos automáticos",
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+      },
+      {
+        "titulo": "Tu mismo número",
+        "texto": "Si ya usas la app de WhatsApp Business en tu celular, ese número sigue funcionando ahí y puedes contestar tú cuando quieras: el asistente se hace a un lado. Si ya tienes WhatsApp API con otro proveedor, elige tu cuenta existente para no perder tus plantillas."
+      },
+      {
+        "titulo": "Huéspedes que escriben en inglés",
+        "texto": "El asistente contesta en el idioma en que le escriben y lo guarda en la ficha. Desde ahí le llegan en inglés la confirmación, el recordatorio, el aviso del día anterior y la reseña. Tu equipo lo puede cambiar en la ficha."
+      },
+      {
+        "titulo": "Promociones, solo a quien aceptó",
+        "texto": "Los avisos de cada cita, reserva o pedido le llegan a todos. Lo que vende (ofertas, temporadas, regresa pronto) solo le llega a quien aceptó recibir promociones, y eso queda en su ficha."
+      },
+      {
+        "titulo": "14 días gratis, sin tarjeta",
+        "texto": "Tu asistente incluye 1,500 respuestas al mes y hasta 5 accesos para tu equipo. Si en la prueba no te sirve, no continúas y no pagas nada."
+      }
+    ],
+    "cierre": {
+      "titulo": "Con esto tu hotel ya recibe reservaciones directas por WhatsApp.",
+      "texto": "Si te atoras en algún paso, escríbenos y te ayudamos a dejarlo listo."
+    }
+  }
+}

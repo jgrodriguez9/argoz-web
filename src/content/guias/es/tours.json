@@ -1,0 +1,131 @@
+{
+  "clave": "tours",
+  "listo": {
+    "titulo": "Tu operadora ya viene configurada.",
+    "intro": "Al darte de alta eliges «Tours y actividades» y Argoz arma todo con lo más común del giro. Tú solo revisas y cambias lo tuyo.",
+    "viene": [
+      "Tus salidas de lunes a domingo, con 12 lugares por guía",
+      "Tours con precio por persona, precio de niño y mínimo de personas",
+      "Qué traer a cada tour (bloqueador biodegradable, traje de baño, efectivo para propinas)",
+      "Reservas con al menos 12 horas de anticipación y cancelación hasta 12 horas antes",
+      "«Mañana sales» la tarde anterior, con punto de encuentro y qué traer",
+      "Avisos en inglés para quien escribe en inglés"
+    ],
+    "haces": [
+      "Poner tus tours, horarios, precios y cupo",
+      "Escribir el punto de encuentro de cada salida",
+      "Conectar tu WhatsApp",
+      "Apartar en la Agenda los lugares que vendes en otras plataformas"
+    ],
+    "tiempo": "Unos 30 minutos."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Primeros pasos con Argoz para tours",
+      "metaDescription": "Qué ya viene configurado para tu operadora de tours, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+    },
+    "titulo": "Tus tours en Argoz, paso a paso.",
+    "intro": "Casi todo ya viene listo. Estos son los pasos para dejarlo a tu medida y empezar a reservar lugares por WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Da de alta tu operadora",
+        "texto": "Crea tu cuenta, escribe el nombre como te conocen tus viajeros, elige «Tours y actividades» y dinos cuántos guías salen con grupos.",
+        "puntos": [
+          "Ves cómo quedan tus salidas antes de crear la cuenta y las puedes ajustar",
+          "Si tienes página web, ponla: tu asistente la lee y aprende de tus tours"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tours-alta.svg",
+          "alt": "Alta de una operadora de tours en Argoz: guías y cómo quedan las salidas"
+        }
+      },
+      {
+        "titulo": "Pon tus tours, precios y salidas",
+        "texto": "En Mi negocio ya están los tours más comunes. Cambia nombres, duración, precio por persona y de niño, mínimo de personas, y las horas de salida de cada uno.",
+        "puntos": [
+          "Indicaciones: qué traer a cada tour",
+          "Cupo de cada salida",
+          "Reglas: anticipación mínima y hasta cuándo se cancela"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tours-negocio.svg",
+          "alt": "Mi negocio en Argoz: los tours de una operadora con su duración y precio"
+        }
+      },
+      {
+        "titulo": "Cuéntale a tu asistente lo que debe saber",
+        "texto": "En Asistente le dices lo que tus viajeros preguntan: punto de encuentro, si incluye transporte o comida, qué pasa si llueve, formas de pago. Lo que no sepa, no lo inventa: le dice al viajero que en un momento le contesta alguien y te pasa la conversación.",
+        "puntos": [
+          "Prueba tu asistente ahí mismo, en español y en inglés",
+          "Elige si contesta siempre o solo fuera de tu horario"
+        ]
+      },
+      {
+        "titulo": "Conecta tu WhatsApp",
+        "texto": "Entras con tu Facebook y eliges el número de tu operadora. Tarda un par de minutos y no necesitas códigos ni configuraciones.",
+        "puntos": [
+          "Puede ser un número nuevo o el que ya usas en la app de WhatsApp Business",
+          "Meta te pide una tarjeta para cobrarte los mensajes (ver «Ten en cuenta»)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tours-whatsapp.svg",
+          "alt": "Pantalla para conectar el WhatsApp de la operadora en Argoz"
+        }
+      },
+      {
+        "titulo": "Revisa tus mensajes automáticos",
+        "texto": "En Mensajes están la confirmación, «Mañana sales», la reseña y «Te extrañamos» (la confirmación, el recordatorio y la reseña también salen en inglés). Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
+        "puntos": [
+          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "También puedes crear los tuyos por etapa del viajero"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tours-mensajes.svg",
+          "alt": "Mensaje automático «Mañana sales» en Argoz"
+        }
+      },
+      {
+        "titulo": "Aparta lo que vendes en otros lados",
+        "texto": "Argoz maneja las reservas directas de tu WhatsApp; no se conecta con Viator, GetYourGuide ni agencias. Lo que vendas ahí, apártalo en la Agenda para que el cupo cuadre."
+      },
+      {
+        "titulo": "Invita a tu equipo y pruébalo como viajero",
+        "texto": "En Equipo invitas a tus guías o a quien atiende reservas (hasta 5 accesos). Luego, desde otro celular, escríbele a tu operadora y pide un tour, de preferencia en inglés."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta te pide una tarjeta",
+        "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
+      },
+      {
+        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
+      },
+      {
+        "titulo": "WhatsApp revisa los textos automáticos",
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+      },
+      {
+        "titulo": "Tu mismo número",
+        "texto": "Si ya usas la app de WhatsApp Business en tu celular, ese número sigue funcionando ahí y puedes contestar tú cuando quieras: el asistente se hace a un lado. Si ya tienes WhatsApp API con otro proveedor, elige tu cuenta existente para no perder tus plantillas."
+      },
+      {
+        "titulo": "Viajeros que escriben en inglés",
+        "texto": "El asistente contesta en el idioma en que le escriben y lo guarda en la ficha. Desde ahí le llegan en inglés la confirmación, el recordatorio y la reseña."
+      },
+      {
+        "titulo": "Promociones, solo a quien aceptó",
+        "texto": "Los avisos de cada cita, reserva o pedido le llegan a todos. Lo que vende (ofertas, temporadas, regresa pronto) solo le llega a quien aceptó recibir promociones, y eso queda en su ficha."
+      },
+      {
+        "titulo": "14 días gratis, sin tarjeta",
+        "texto": "Tu asistente incluye 1,500 respuestas al mes y hasta 5 accesos para tu equipo. Si en la prueba no te sirve, no continúas y no pagas nada."
+      }
+    ],
+    "cierre": {
+      "titulo": "Con esto tus tours ya se reservan por WhatsApp.",
+      "texto": "Si te atoras en algún paso, escríbenos y te ayudamos a dejarlo listo."
+    }
+  }
+}

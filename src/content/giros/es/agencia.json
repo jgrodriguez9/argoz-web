@@ -1,0 +1,176 @@
+{
+  "clave": "agencia",
+  "orden": 10,
+  "slug": "agencias",
+  "nombreMenu": "Agencias",
+  "seo": {
+    "metaTitle": "Asesorías y cotizaciones por WhatsApp con IA para agencias y despachos | Argoz",
+    "metaDescription": "Argoz agenda asesorías por WhatsApp para agencias, despachos y estudios, manda la cotización por paquete con su vigencia, le da seguimiento y avisa cuando la entrega está lista. 14 días gratis."
+  },
+  "nombre": "Agencias",
+  "singular": "agencia",
+  "titulo": "Cada prospecto, de la primera asesoría a la propuesta aceptada.",
+  "intro": "Argoz contesta a quien te escribe, agenda la asesoría, manda la cotización por paquete con su vigencia, la sigue hasta que el cliente decide y le avisa cuando su entrega está lista.",
+  "whatsapp": "Hola, tengo una agencia y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Lumen Estudio",
+    "iniciales": "LE",
+    "quien": "Una pareja pregunta por fotos para su boda y el asistente agenda la asesoría",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hola, nos casamos en marzo y buscamos fotógrafo. ¿Cómo trabajan?",
+        "hora": "7:12 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hola, felicidades. Trabajamos por paquetes según las horas de cobertura y las entregas. Lo mejor es una videollamada de 30 minutos para conocer su boda y armarles la propuesta. ¿Les queda el jueves 26 a las 5:00 pm?",
+        "hora": "7:12 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Sí, perfecto",
+        "hora": "7:15 pm"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Daniela, tu cita en Lumen Estudio quedó para el jueves 26 de noviembre a las 5:00 pm, por videollamada: https://meet.google.com/abc-defg-hij. Si necesitas cambiarla, contesta este mensaje.",
+        "hora": "7:15 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Viernes"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Daniela, te compartimos tu cotización COT-0024 de Lumen Estudio: Boda completa, 8 horas de cobertura ($24,000); Álbum impreso ($4,500). Total: $28,500, vigente hasta el viernes 11 de diciembre. Si tienes dudas o la quieres aceptar, contéstanos por aquí.",
+        "hora": "11:00 am"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Prospectos",
+      "titulo": "Preguntan de noche y contestas al otro día",
+      "texto": "Quien busca un despacho o un estudio le escribe a varios. El que contesta primero se queda con la asesoría."
+    },
+    {
+      "etiqueta": "Propuestas",
+      "titulo": "Mandaste la propuesta y se enfrió",
+      "texto": "Sin seguimiento, la cotización se queda en el chat hasta que vence. Y volver a preguntar a mano da pena o se olvida."
+    },
+    {
+      "etiqueta": "Entregas",
+      "titulo": "«¿Ya está lo mío?»",
+      "texto": "Las preguntas por la declaración, el contrato o las fotos interrumpen el trabajo. Un aviso a tiempo las evita."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Asesorías agendadas, sin ir y venir de mensajes.",
+      "texto": "El asistente explica cómo trabajas, propone horarios libres y agenda la asesoría en tu oficina o por videollamada. Tu agenda muestra quién viene y a qué.",
+      "puntos": [
+        "Asesoría inicial, sesión, revisión o entrega, cada una con su duración",
+        "Horario de lunes a viernes de 9:00 am a 6:00 pm (lo cambias)",
+        "Recordatorio 24 horas antes con «Confirmo»"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/agencia-agenda.svg",
+        "alt": "Agenda de Argoz de un estudio de fotografía: asesorías y sesiones del día"
+      }
+    },
+    {
+      "pill": "Cotiza",
+      "titulo": "La propuesta sale y se sigue sola.",
+      "texto": "Armas la cotización por paquete y al cliente le llega con su total y su vigencia de 15 días. Si no contesta, Argoz le pregunta a los 3, 7 y 14 días.",
+      "puntos": [
+        "Paquetes con lo que incluye cada uno",
+        "«La acepto» o «Tengo dudas» con un toque",
+        "«Ya está lista tu entrega» con su enlace, cuando la subes"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/agencia-mensajes.svg",
+        "alt": "Mensaje automático «Tu cotización» de una agencia en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada cliente, en qué va.",
+      "texto": "La ficha guarda las asesorías, las cotizaciones y las notas de cada cliente. Las etapas te dicen quién tuvo asesoría, a quién le mandaste propuesta y quién ya es cliente.",
+      "puntos": [
+        "Etapas: asesoría agendada, propuesta enviada, cliente",
+        "Historial de conversaciones de WhatsApp en un solo lugar",
+        "Importa tus clientes desde un archivo CSV"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/agencia-ficha.svg",
+        "alt": "Ficha de cliente de una agencia en Argoz con sus asesorías y su etapa"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para agencias y despachos. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "24 horas antes",
+        "titulo": "Recordatorio",
+        "texto": "Hola Rodrigo, te recordamos tu cita en Lumen Estudio el jueves 26 de noviembre a las 10:00 am, en Calle 38 Norte 120. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiarla"
+        ]
+      },
+      {
+        "cuando": "Al mandar la cotización",
+        "titulo": "Tu cotización",
+        "texto": "Hola Daniela, te compartimos tu cotización COT-0024 de Lumen Estudio: Boda completa, 8 horas de cobertura ($24,000); Álbum impreso ($4,500). Total: $28,500, vigente hasta el viernes 11 de diciembre. Si tienes dudas o la quieres aceptar, contéstanos por aquí.",
+        "botones": [
+          "La acepto",
+          "Tengo dudas"
+        ]
+      },
+      {
+        "cuando": "A los días",
+        "titulo": "¿Pudiste revisar tu cotización?",
+        "texto": "Hola Daniela, te recordamos que tu cotización COT-0024 de Lumen Estudio por $28,500 vence el viernes 11 de diciembre. Si tienes dudas, contesta este mensaje.",
+        "botones": [
+          "La acepto",
+          "Tengo dudas"
+        ]
+      },
+      {
+        "cuando": "Al poner el enlace de la entrega",
+        "titulo": "Ya está lista tu entrega",
+        "texto": "Hola Andrea, ya está lista la entrega de tu sesión de fotos con Lumen Estudio. Aquí la puedes ver: lumenestudio.mx/galeria/andrea Si algo no está bien, contesta este mensaje."
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Sirve para despachos contables o legales?",
+      "r": "Sí. Al darte de alta eliges contabilidad, legal, marketing, fotografía o seguros, y cada uno arranca con sus servicios y sus mensajes: contabilidad pide las facturas del mes, legal y seguros avisan cuando vence la póliza o el contrato, y fotografía manda el enlace de la entrega."
+    },
+    {
+      "p": "¿El asistente da precios?",
+      "r": "Sí, los de los servicios y paquetes que tú le des. Si un trabajo se cotiza a la medida, indícalo en Asistente y le dirá al cliente que la propuesta se arma después de la asesoría. También puedes apagar «Dar precios»."
+    },
+    {
+      "p": "¿Puedo atender por videollamada?",
+      "r": "Sí. Cada servicio puede ser en tu oficina o por videollamada, y el asistente lo dice al agendar."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que ninguna propuesta se quede en el aire.",
+    "texto": "Pruébalo 14 días gratis con tu agencia. Si en ese tiempo no te trae asesorías ni te ayuda a cerrar propuestas, no continúas y no pagas nada."
+  }
+}

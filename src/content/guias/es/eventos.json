@@ -1,0 +1,130 @@
+{
+  "clave": "eventos",
+  "listo": {
+    "titulo": "Tu salón de eventos ya viene configurado.",
+    "intro": "Al darte de alta dices cuántos salones o jardines rentas y Argoz arma todo con lo más común. Tú solo revisas y cambias lo tuyo.",
+    "viene": [
+      "Eventos por día: bodas, XV años, fiestas infantiles, bautizos y eventos de empresa",
+      "Visitas al salón y degustaciones de menú",
+      "El asistente revisa qué salón está libre y propone la fecha para que la confirmes",
+      "Anticipo para apartar; si no llega en 5 días, la fecha se libera",
+      "Cotización por paquetes con vigencia de 15 días y seguimiento a los 3, 7 y 14 días",
+      "«Falta un mes», «Te recordamos el pago» y recordatorio 72 horas antes"
+    ],
+    "haces": [
+      "Poner tus salones y cuántos invitados caben",
+      "Armar tus paquetes por invitado",
+      "Poner el anticipo y cómo te pagan",
+      "Conectar tu WhatsApp"
+    ],
+    "tiempo": "Unos 25 minutos."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Primeros pasos con Argoz para salones y jardines de eventos",
+      "metaDescription": "Qué ya viene configurado para tu salón de eventos, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+    },
+    "titulo": "Tu salón de eventos en Argoz, paso a paso.",
+    "intro": "Casi todo ya viene listo. Estos son los pasos para dejarlo a tu medida y empezar a apartar fechas por WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Da de alta tu salón o jardín",
+        "texto": "Crea tu cuenta, escribe el nombre como te conocen tus clientes, elige «Eventos» y dinos cuántos salones o espacios rentas.",
+        "puntos": [
+          "Después les pones su nombre y cuántos invitados caben",
+          "Si tienes página web, ponla: tu asistente la lee y aprende de tu negocio"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/eventos-alta.svg",
+          "alt": "Alta de un salón de eventos en Argoz: cuántos salones o espacios"
+        }
+      },
+      {
+        "titulo": "Ajusta salones, paquetes y anticipo",
+        "texto": "En Mi negocio pones cada salón con su cupo, revisas los tipos de evento y armas tus paquetes por invitado con lo que incluye cada uno.",
+        "puntos": [
+          "El anticipo para apartar y cómo te pagan",
+          "Con cuánta anticipación se aparta una fecha",
+          "Qué pasa si cancelan"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/eventos-negocio.svg",
+          "alt": "Mi negocio en Argoz: los tipos de evento de un jardín"
+        }
+      },
+      {
+        "titulo": "Cuéntale a tu asistente lo que debe saber",
+        "texto": "En Asistente le dices lo que tus clientes preguntan: horario de los eventos, si se puede llevar banquete o música propia, estacionamiento, horas extra. Lo que no sepa, no lo inventa: le dice al cliente que en un momento le contesta alguien y te pasa la conversación.",
+        "puntos": [
+          "Prueba tu asistente ahí mismo, escribiéndole como si fueras cliente"
+        ]
+      },
+      {
+        "titulo": "Conecta tu WhatsApp",
+        "texto": "Entras con tu Facebook y eliges el número de tu negocio. Tarda un par de minutos y no necesitas códigos ni configuraciones.",
+        "puntos": [
+          "Puede ser un número nuevo o el que ya usas en la app de WhatsApp Business",
+          "Meta te pide una tarjeta para cobrarte los mensajes (ver «Ten en cuenta»)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/eventos-whatsapp.svg",
+          "alt": "Pantalla para conectar el WhatsApp del negocio en Argoz"
+        }
+      },
+      {
+        "titulo": "Revisa tus mensajes automáticos",
+        "texto": "En Mensajes están la cotización y su seguimiento, el anticipo, «Falta un mes», «Te recordamos el pago», el recordatorio y la reseña. Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
+        "puntos": [
+          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "A quien escribe en inglés, la confirmación, el recordatorio y la reseña le llegan en inglés"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/eventos-mensajes.svg",
+          "alt": "Mensaje automático «Falta un mes» en Argoz"
+        }
+      },
+      {
+        "titulo": "Invita a tu equipo y carga tus eventos",
+        "texto": "En Equipo invitas a quien atiende (hasta 5 accesos). Pasa a la agenda los eventos que ya tienes apartados para que el asistente no ofrezca esas fechas."
+      },
+      {
+        "titulo": "Pruébalo como cliente",
+        "texto": "Desde otro celular, escríbele a tu negocio y pregunta por una fecha. Vas a ver el evento por confirmar en Hoy; confírmalo y manda una cotización de prueba para ver lo que le llega al cliente."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta te pide una tarjeta",
+        "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
+      },
+      {
+        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
+      },
+      {
+        "titulo": "WhatsApp revisa los textos automáticos",
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+      },
+      {
+        "titulo": "Tu mismo número",
+        "texto": "Si ya usas la app de WhatsApp Business en tu celular, ese número sigue funcionando ahí y puedes contestar tú cuando quieras: el asistente se hace a un lado. Si ya tienes WhatsApp API con otro proveedor, elige tu cuenta existente para no perder tus plantillas."
+      },
+      {
+        "titulo": "Sin anticipo, la fecha se libera en 5 días",
+        "texto": "Un evento con anticipo queda por confirmar hasta que marcas «Anticipo recibido». Si en 5 días no llega, la fecha se libera sola para que no la pierdas."
+      },
+      {
+        "titulo": "Promociones, solo a quien aceptó",
+        "texto": "Los avisos de cada cita, reserva o pedido le llegan a todos. Lo que vende (ofertas, temporadas, regresa pronto) solo le llega a quien aceptó recibir promociones, y eso queda en su ficha."
+      },
+      {
+        "titulo": "14 días gratis, sin tarjeta",
+        "texto": "Tu asistente incluye 1,500 respuestas al mes y hasta 5 accesos para tu equipo. Si en la prueba no te sirve, no continúas y no pagas nada."
+      }
+    ],
+    "cierre": {
+      "titulo": "Con esto tu salón ya aparta fechas por WhatsApp.",
+      "texto": "Si te atoras en algún paso, escríbenos y te ayudamos a dejarlo listo."
+    }
+  }
+}

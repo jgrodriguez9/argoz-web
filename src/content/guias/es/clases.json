@@ -1,0 +1,131 @@
+{
+  "clave": "clases",
+  "listo": {
+    "titulo": "Tu estudio ya viene configurado.",
+    "intro": "Al darte de alta eliges tu tipo de clases y Argoz arma todo con lo más común. Tú solo revisas y cambias lo tuyo.",
+    "viene": [
+      "Tu semana de clases armada según tu tipo (por ejemplo yoga, pilates reformer, pilates mat y barre)",
+      "Cupo por clase y lo que hay que traer a cada una",
+      "Recordatorio 3 horas antes y cancelación hasta 12 horas antes",
+      "Clase de prueba gratis para quien viene por primera vez, con su seguimiento",
+      "Si quieren inscribirse o pagar, el asistente te pasa la conversación"
+    ],
+    "haces": [
+      "Poner el nombre de tus instructores",
+      "Ajustar horarios y cupo de cada clase",
+      "Conectar tu WhatsApp",
+      "Decidir si la clase de prueba es gratis, con costo o no hay"
+    ],
+    "tiempo": "Unos 20 minutos."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Primeros pasos con Argoz para clases y gimnasios",
+      "metaDescription": "Qué ya viene configurado para tu estudio o gimnasio, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+    },
+    "titulo": "Tu estudio o gimnasio en Argoz, paso a paso.",
+    "intro": "Casi todo ya viene listo. Estos son los pasos para dejarlo a tu medida y empezar a apartar lugares por WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Da de alta tu estudio",
+        "texto": "Crea tu cuenta, escribe el nombre como te conocen tus alumnos, elige «Clases» y tu tipo.",
+        "puntos": [
+          "Gimnasio, yoga y pilates, baile, idiomas o música y arte",
+          "Dinos cuántos instructores dan clases",
+          "Si tienes página web, ponla: tu asistente la lee y aprende de tu estudio"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/clases-alta.svg",
+          "alt": "Alta de un estudio en Argoz: tipo de clases y cuántos instructores"
+        }
+      },
+      {
+        "titulo": "Ajusta tu semana de clases",
+        "texto": "En Mi negocio → Clases ya está tu semana armada. Cambia la hora, el instructor y los lugares de cada clase, o agrega las tuyas.",
+        "puntos": [
+          "Cada clase con su cupo",
+          "Indicaciones: qué traer y cuánto antes llegar",
+          "Reglas: clase de prueba y hasta cuándo se cancela"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/clases-negocio.svg",
+          "alt": "Mi negocio en Argoz: la semana de clases de un estudio con instructor y lugares"
+        }
+      },
+      {
+        "titulo": "Cuéntale a tu asistente lo que debe saber",
+        "texto": "En Asistente le dices lo que tus alumnos preguntan: ubicación, estacionamiento, regaderas, precios de mensualidad o paquetes. Lo que no sepa, no lo inventa: le dice al alumno que en un momento le contesta alguien y te pasa la conversación.",
+        "puntos": [
+          "Prueba tu asistente ahí mismo, escribiéndole como si fueras alumno",
+          "Elige si contesta siempre o solo cuando el estudio está cerrado"
+        ]
+      },
+      {
+        "titulo": "Conecta tu WhatsApp",
+        "texto": "Entras con tu Facebook y eliges el número de tu estudio. Tarda un par de minutos y no necesitas códigos ni configuraciones.",
+        "puntos": [
+          "Puede ser un número nuevo o el que ya usas en la app de WhatsApp Business",
+          "Meta te pide una tarjeta para cobrarte los mensajes (ver «Ten en cuenta»)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/clases-whatsapp.svg",
+          "alt": "Pantalla para conectar el WhatsApp del estudio en Argoz"
+        }
+      },
+      {
+        "titulo": "Revisa tus mensajes automáticos",
+        "texto": "En Mensajes están la confirmación, el recordatorio, «¿Qué tal tu clase de prueba?» y «Te extrañamos». Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
+        "puntos": [
+          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "También puedes crear los tuyos por etapa del alumno"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/clases-mensajes.svg",
+          "alt": "Mensaje automático «¿Qué tal tu clase de prueba?» en Argoz"
+        }
+      },
+      {
+        "titulo": "Invita a tu equipo y trae a tus alumnos",
+        "texto": "En Equipo invitas a tus instructores o a recepción (hasta 5 accesos). En Clientes puedes importar tus contactos desde un archivo CSV de Excel o de Google Contacts."
+      },
+      {
+        "titulo": "Pruébalo como alumno",
+        "texto": "Desde otro celular, escríbele a tu estudio y pide una clase. Vas a ver la conversación en Conversaciones y el lugar apartado en tu Agenda."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta te pide una tarjeta",
+        "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
+      },
+      {
+        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
+      },
+      {
+        "titulo": "WhatsApp revisa los textos automáticos",
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+      },
+      {
+        "titulo": "Tu mismo número",
+        "texto": "Si ya usas la app de WhatsApp Business en tu celular, ese número sigue funcionando ahí y puedes contestar tú cuando quieras: el asistente se hace a un lado. Si ya tienes WhatsApp API con otro proveedor, elige tu cuenta existente para no perder tus plantillas."
+      },
+      {
+        "titulo": "Inscripciones y pagos",
+        "texto": "El asistente no cobra. Cuando alguien quiere inscribirse o pagar su mensualidad, te pasa la conversación con el motivo «Quiere inscribirse»."
+      },
+      {
+        "titulo": "Promociones, solo a quien aceptó",
+        "texto": "Los avisos de cada cita, reserva o pedido le llegan a todos. Lo que vende (ofertas, temporadas, regresa pronto) solo le llega a quien aceptó recibir promociones, y eso queda en su ficha."
+      },
+      {
+        "titulo": "14 días gratis, sin tarjeta",
+        "texto": "Tu asistente incluye 1,500 respuestas al mes y hasta 5 accesos para tu equipo. Si en la prueba no te sirve, no continúas y no pagas nada."
+      }
+    ],
+    "cierre": {
+      "titulo": "Con esto tu estudio ya aparta lugares por WhatsApp.",
+      "texto": "Si te atoras en algún paso, escríbenos y te ayudamos a dejarlo listo."
+    }
+  }
+}

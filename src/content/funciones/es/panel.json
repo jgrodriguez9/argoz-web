@@ -1,0 +1,47 @@
+{
+  "id": "panel",
+  "orden": 13,
+  "grupo": "crece",
+  "slug": "estadisticas",
+  "icono": "M4 20V10M10 20V4M16 20v-8M22 20H2",
+  "nombre": "Estadísticas",
+  "corto": "Ingresos, citas y resumen del mes",
+  "largo": "Ingresos por servicio y citas en un solo panel. El día 1 te llega el resumen del mes por correo.",
+  "anclaInicio": "estadisticas",
+  "anclaTexto": "Ver el panel",
+  "seo": {
+    "metaTitle": "Estadísticas | Argoz",
+    "metaDescription": "Ingresos por servicio y citas en un solo panel. El día 1 te llega el resumen del mes por correo. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Cómo va tu negocio, en un solo panel.",
+  "beneficios": [
+    {
+      "titulo": "Ingresos por servicio",
+      "texto": "Ves qué servicios dejan más y cuáles casi no se piden."
+    },
+    {
+      "titulo": "Lo que hizo tu asistente",
+      "texto": "Cuántas citas agendó y cuántos mensajes contestó por ti."
+    },
+    {
+      "titulo": "Resumen del mes en tu correo",
+      "texto": "El día 1 recibes el resumen del mes anterior, sin entrar a la app."
+    }
+  ],
+  "incluye": [
+    "Citas atendidas e inasistencias",
+    "Clientes nuevos",
+    "Actividad: quién hizo qué en tu equipo",
+    "Estimado del mes de tus mensajes de WhatsApp"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/panel.svg",
+    "alt": "Pantalla de Argoz: Estadísticas"
+  },
+  "giros": [
+    "salones",
+    "restaurante",
+    "consultorio",
+    "hotel"
+  ]
+}

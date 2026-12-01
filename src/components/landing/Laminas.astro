@@ -1,0 +1,105 @@
+---
+/**
+ * «Míralo en acción»: láminas con las pantallas de Argoz (por ahora, imágenes
+ * provisionales), con flechas y puntos. El título de cada lámina va debajo de la
+ * imagen. En celular se ve un recorte de una sola parte de la pantalla, para que
+ * se pueda leer. Cuando haya video, va en esta misma caja.
+ */
+import type { Locale } from '@/lib/tipos';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const es = locale === 'es';
+
+const LAMINAS = [
+  {
+    src: '/placeholders/inicio/pantalla-hoy.svg',
+    cel: '/placeholders/inicio/pantalla-hoy-cel.svg',
+    titulo: es ? 'Hoy: lo que pasó mientras no estabas' : 'Today: what happened while you were away',
+  },
+  {
+    src: '/placeholders/inicio/pantalla-conversaciones.svg',
+    cel: '/placeholders/inicio/pantalla-conversaciones-cel.svg',
+    titulo: es ? 'Conversaciones: el asistente contesta y tú tomas el control' : 'Conversations: the assistant replies, you take over anytime',
+  },
+  {
+    src: '/placeholders/inicio/pantalla-agenda.svg',
+    cel: '/placeholders/inicio/pantalla-agenda-cel.svg',
+    titulo: es ? 'Agenda: cada cita en su lugar' : 'Calendar: every appointment in its place',
+  },
+  {
+    src: '/placeholders/inicio/estadisticas.svg',
+    cel: '/placeholders/inicio/estadisticas-cel.svg',
+    titulo: es ? 'Estadísticas: cómo va tu negocio' : 'Insights: how your business is doing',
+  },
+];
+const t = es
+  ? { anterior: 'Lámina anterior', siguiente: 'Lámina siguiente', ir: 'Ir a la lámina' }
+  : { anterior: 'Previous slide', siguiente: 'Next slide', ir: 'Go to slide' };
+---
+
+<div class="xa-laminas" data-laminas>
+  {
+    LAMINAS.map((l, i) => (
+      <figure class="xa-lamina" data-lamina hidden={i > 0}>
+        <div class="xa-laminas-caja">
+          <picture>
+            <source media="(max-width: 760px)" srcset={l.cel} />
+            <img src={l.src} alt={l.titulo} width="1600" height="1000" loading="lazy" decoding="async" />
+          </picture>
+        </div>
+        <figcaption>{l.titulo}</figcaption>
+      </figure>
+    ))
+  }
+  <div class="xa-laminas-nav">
+    <button type="button" data-ant aria-label={t.anterior}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+    </button>
+    {LAMINAS.map((_, i) => <button type="button" class="xa-punto" data-punto={i} aria-label={`${t.ir} ${i + 1}`} aria-current={i === 0 ? 'true' : undefined} />)}
+    <button type="button" data-sig aria-label={t.siguiente}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+    </button>
+  </div>
+</div>
+
+<style is:global>
+  .xa-laminas { width: 100%; display: flex; flex-direction: column; gap: 16px; }
+  .xa-lamina { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .xa-lamina[hidden] { display: none; }
+  .xa-laminas-caja { width: 100%; aspect-ratio: 16 / 10; border-radius: 24px; background: #111111; overflow: hidden; }
+  .xa-laminas-caja img { width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block; }
+  .xa-lamina figcaption { background: rgba(19, 38, 58, 0.88); color: #ffffff; font-size: 14px; padding: 8px 16px; border-radius: 999px; text-align: center; }
+  .xa-laminas-nav { display: flex; justify-content: center; align-items: center; gap: 6px; }
+  .xa-laminas-nav button { border: 0; background: transparent; color: #ffffff; cursor: pointer; min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; }
+  .xa-laminas-nav button:focus-visible { outline: 2px solid #ffffff; }
+  .xa-punto::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: rgba(255, 255, 255, 0.5); }
+  .xa-punto[aria-current='true']::before { background: #ffffff; }
+  @media (max-width: 760px) {
+    .xa-laminas-caja { aspect-ratio: 1 / 1; }
+    .xa-lamina figcaption { font-size: 13px; }
+  }
+</style>
+
+<script>
+  function montar() {
+    document.querySelectorAll<HTMLElement>('[data-laminas]').forEach((caja) => {
+      if (caja.dataset.listo) return;
+      caja.dataset.listo = '1';
+      const laminas = [...caja.querySelectorAll<HTMLElement>('[data-lamina]')];
+      const puntos = [...caja.querySelectorAll<HTMLElement>('[data-punto]')];
+      let actual = 0;
+      const ir = (n: number) => {
+        actual = (n + laminas.length) % laminas.length;
+        laminas.forEach((l, i) => (l.hidden = i !== actual));
+        puntos.forEach((p, i) => (i === actual ? p.setAttribute('aria-current', 'true') : p.removeAttribute('aria-current')));
+      };
+      caja.querySelector('[data-ant]')?.addEventListener('click', () => ir(actual - 1));
+      caja.querySelector('[data-sig]')?.addEventListener('click', () => ir(actual + 1));
+      puntos.forEach((p, i) => p.addEventListener('click', () => ir(i)));
+    });
+  }
+  document.addEventListener('astro:page-load', montar);
+</script>

@@ -1,0 +1,25 @@
+{
+  "name": "argoz-web",
+  "private": true,
+  "type": "module",
+  "description": "Sitio de Argoz (argoz.app): Astro estático, ES / EN, sin CMS. El contenido vive en src/content con esquemas.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.3.0",
+    "@fontsource/poppins": "^5.3.0",
+    "astro": "^7.3.8"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@astrojs/sitemap": "^3.7.4",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

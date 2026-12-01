@@ -1,0 +1,132 @@
+{
+  "clave": "domicilio",
+  "listo": {
+    "titulo": "Tu servicio a domicilio ya viene configurado.",
+    "intro": "Al darte de alta eliges tu especialidad y Argoz arma todo con lo más común. Tú solo revisas y cambias lo tuyo.",
+    "viene": [
+      "Los servicios de tu especialidad, a domicilio y con su duración",
+      "30 minutos de traslado entre visitas",
+      "Horario de 8:00 am a 6:00 pm, sábados de 9:00 am a 2:00 pm",
+      "El asistente pide la dirección y una foto de la falla, y propone la visita para que la confirmes",
+      "«Ya va en camino» con un toque desde la visita",
+      "Cotización con vigencia de 7 días y seguimiento a los 2 y 5 días"
+    ],
+    "haces": [
+      "Poner el nombre de tus técnicos y sus zonas",
+      "Ajustar servicios y horario",
+      "Conectar tu WhatsApp",
+      "Confirmar las visitas desde Hoy"
+    ],
+    "tiempo": "Unos 20 minutos."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Primeros pasos con Argoz para servicios a domicilio",
+      "metaDescription": "Qué ya viene configurado para tu servicio a domicilio, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+    },
+    "titulo": "Tu servicio a domicilio en Argoz, paso a paso.",
+    "intro": "Casi todo ya viene listo. Estos son los pasos para dejarlo a tu medida y empezar a agendar visitas por WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Da de alta tu negocio",
+        "texto": "Crea tu cuenta, escribe el nombre como te conocen tus clientes, elige «Servicios a domicilio» y tu especialidad.",
+        "puntos": [
+          "Plomería, electricidad, aire acondicionado, limpieza, fumigación o jardinería",
+          "Dinos cuántos técnicos salen a domicilio",
+          "Si tienes página web, ponla: tu asistente la lee y aprende de tu negocio"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/domicilio-alta.svg",
+          "alt": "Alta de un servicio a domicilio en Argoz: especialidad y cuántos técnicos"
+        }
+      },
+      {
+        "titulo": "Ajusta técnicos, zonas y servicios",
+        "texto": "En Mi negocio pones el nombre de cada técnico, las zonas a las que vas y cuáles cubre cada uno, y revisas tus servicios con su duración.",
+        "puntos": [
+          "Tiempo de traslado entre visitas",
+          "Horario de cada técnico",
+          "Reglas: anticipación mínima y hasta cuándo se cancela"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/domicilio-negocio.svg",
+          "alt": "Mi negocio en Argoz: los servicios a domicilio de un negocio de aire acondicionado"
+        }
+      },
+      {
+        "titulo": "Cuéntale a tu asistente lo que debe saber",
+        "texto": "En Asistente le dices lo que tus clientes preguntan: zonas que cubres, si cobras la visita, garantía, formas de pago. Lo que no sepa, no lo inventa: le dice al cliente que en un momento le contesta alguien y te pasa la conversación.",
+        "puntos": [
+          "Prueba tu asistente ahí mismo, escribiéndole como si fueras cliente",
+          "Elige si propone las visitas o las agenda solo"
+        ]
+      },
+      {
+        "titulo": "Conecta tu WhatsApp",
+        "texto": "Entras con tu Facebook y eliges el número de tu negocio. Tarda un par de minutos y no necesitas códigos ni configuraciones.",
+        "puntos": [
+          "Puede ser un número nuevo o el que ya usas en la app de WhatsApp Business",
+          "Meta te pide una tarjeta para cobrarte los mensajes (ver «Ten en cuenta»)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/domicilio-whatsapp.svg",
+          "alt": "Pantalla para conectar el WhatsApp del negocio en Argoz"
+        }
+      },
+      {
+        "titulo": "Revisa tus mensajes automáticos",
+        "texto": "En Mensajes están la confirmación, el recordatorio, «Ya va en camino», la cotización y su seguimiento. Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
+        "puntos": [
+          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "También puedes crear los tuyos por etapa del cliente"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/domicilio-mensajes.svg",
+          "alt": "Mensaje automático «Ya va en camino» en Argoz"
+        }
+      },
+      {
+        "titulo": "Invita a tus técnicos",
+        "texto": "En Equipo invitas a tus técnicos (hasta 5 accesos) para que vean su agenda en el celular y toquen «Va en camino» al salir. En Clientes puedes importar tus contactos desde un archivo CSV."
+      },
+      {
+        "titulo": "Pruébalo como cliente",
+        "texto": "Desde otro celular, escríbele a tu negocio y pide una visita. Vas a ver la visita por confirmar en Hoy; confírmala y toca «Va en camino» para ver lo que le llega al cliente."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta te pide una tarjeta",
+        "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
+      },
+      {
+        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
+      },
+      {
+        "titulo": "WhatsApp revisa los textos automáticos",
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+      },
+      {
+        "titulo": "Tu mismo número",
+        "texto": "Si ya usas la app de WhatsApp Business en tu celular, ese número sigue funcionando ahí y puedes contestar tú cuando quieras: el asistente se hace a un lado. Si ya tienes WhatsApp API con otro proveedor, elige tu cuenta existente para no perder tus plantillas."
+      },
+      {
+        "titulo": "Las visitas llegan por confirmar",
+        "texto": "El asistente propone la visita y tu equipo la confirma desde Hoy, para no comprometer un horario que no te queda. Lo urgente te lo pasa de inmediato."
+      },
+      {
+        "titulo": "Promociones, solo a quien aceptó",
+        "texto": "Los avisos de cada cita, reserva o pedido le llegan a todos. Lo que vende (ofertas, temporadas, regresa pronto) solo le llega a quien aceptó recibir promociones, y eso queda en su ficha."
+      },
+      {
+        "titulo": "14 días gratis, sin tarjeta",
+        "texto": "Tu asistente incluye 1,500 respuestas al mes y hasta 5 accesos para tu equipo. Si en la prueba no te sirve, no continúas y no pagas nada."
+      }
+    ],
+    "cierre": {
+      "titulo": "Con esto tu negocio ya agenda visitas por WhatsApp.",
+      "texto": "Si te atoras en algún paso, escríbenos y te ayudamos a dejarlo listo."
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "clave": "tiendas",
+  "orden": 12,
+  "slug": "tiendas-e-inmobiliarias",
+  "nombreMenu": "Tiendas e inmobiliarias",
+  "seo": {
+    "metaTitle": "Pedidos y visitas a propiedades por WhatsApp con IA para tiendas e inmobiliarias | Argoz",
+    "metaDescription": "Argoz contesta por WhatsApp con tu catálogo: en tu tienda toma pedidos y avisa cuando están listos; en tu inmobiliaria recomienda propiedades, agenda visitas y pregunta qué le pareció. 14 días gratis."
+  },
+  "nombre": "Tiendas e inmobiliarias",
+  "singular": "negocio",
+  "titulo": "Tu catálogo contesta por WhatsApp, a cualquier hora.",
+  "intro": "Argoz contesta con lo que tienes: en tu tienda aparta pedidos y avisa cuando están listos o van en camino; en tu inmobiliaria pregunta qué busca cada prospecto, recomienda propiedades y agenda la visita.",
+  "whatsapp": "Hola, tengo una tienda o inmobiliaria y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Lino & Barro",
+    "iniciales": "LB",
+    "quien": "Una clienta pregunta por un producto y el asistente aparta su pedido",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hola, ¿todavía tienen el juego de 4 tazas de barro?",
+        "hora": "9:05 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hola, sí: el juego de 4 tazas de barro está en $680. ¿Cuántos quieres y cuándo pasas a recogerlo?",
+        "hora": "9:05 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Uno, mañana en la tarde",
+        "hora": "9:07 pm"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Lucía, tu pedido en Lino & Barro quedó apartado para recoger el viernes 27 de noviembre a las 5:00 pm. Si necesitas cambiar la hora, contesta este mensaje.",
+        "hora": "9:07 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Viernes"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Lucía, tu pedido en Lino & Barro ya está listo. Ya puedes pasar a recogerlo cuando gustes.",
+        "hora": "1:20 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Preguntas",
+      "titulo": "«¿Tienen?», «¿cuánto cuesta?», todo el día",
+      "texto": "Contestar disponibilidad y precios a mano se come el día, y de noche nadie contesta."
+    },
+    {
+      "etiqueta": "Pedidos",
+      "titulo": "«¿Ya está mi pedido?»",
+      "texto": "Sin un aviso cuando se pagó, cuando está listo o cuando sale, el cliente pregunta una y otra vez."
+    },
+    {
+      "etiqueta": "Prospectos",
+      "titulo": "Visitó la casa y nadie le volvió a escribir",
+      "texto": "En una inmobiliaria, el prospecto que no recibe seguimiento después de la visita se va con otro asesor."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Catálogo",
+      "titulo": "Contesta con lo que tienes y aparta el pedido.",
+      "texto": "Subes tus productos con su precio. El asistente contesta con ellos, pregunta qué y cuántos, y deja el pedido o el apartado agendado para recoger, con su total. No ofrece lo que no está en tu lista.",
+      "puntos": [
+        "Recoger pedido, apartado, visita con cita, cambio o devolución, y entrega a domicilio",
+        "Horario de lunes a sábado de 10:00 am a 8:00 pm, domingos de 11:00 am a 4:00 pm (lo cambias)",
+        "En una inmobiliaria, el catálogo son tus propiedades: operación, tipo, zona, recámaras y m²"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tiendas-agenda.svg",
+        "alt": "Agenda de Argoz de una tienda: los pedidos para recoger del día"
+      }
+    },
+    {
+      "pill": "Avisa",
+      "titulo": "Cada paso del pedido o de la visita, avisado.",
+      "texto": "En la tienda: «Recibimos tu pago», «Ya está listo», «Ya va en camino» y «Ya entregamos tu pedido». En la inmobiliaria: «Hoy es su visita» antes de llegar y «¿Qué le pareció?» al día siguiente.",
+      "puntos": [
+        "Cada aviso sale cuando tu equipo lo marca en la app",
+        "La inmobiliaria arranca con trato de usted",
+        "«¿Sigues buscando?» solo a quien aceptó recibir propiedades nuevas"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tiendas-mensajes.svg",
+        "alt": "Mensaje automático «Hoy es su visita» de una inmobiliaria en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada prospecto, con lo que busca.",
+      "texto": "El asistente pregunta si busca renta o venta, zona, presupuesto y recámaras, lo guarda y recomienda solo propiedades que le quedan. Propone la visita y tu asesor la confirma.",
+      "puntos": [
+        "Etapas: calificado, visita agendada, negociación, cerrado",
+        "Respuestas ya cargadas, como qué piden para rentar (las ajustas)",
+        "En la tienda, etapas de pedido y cliente"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tiendas-ficha.svg",
+        "alt": "Visita a una propiedad en Argoz con el asesor, la propiedad y las notas del prospecto"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para tiendas e inmobiliarias. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "Cuando marcas que pagó",
+        "titulo": "Recibimos tu pago",
+        "texto": "Hola Sofía, recibimos tu pago en Lino & Barro. Ya estamos preparando tu pedido; te avisamos cuando salga."
+      },
+      {
+        "cuando": "Cuando el pedido está listo",
+        "titulo": "Ya está listo",
+        "texto": "Hola Lucía, tu pedido en Lino & Barro ya está listo. Ya puedes pasar a recogerlo cuando gustes."
+      },
+      {
+        "cuando": "Antes de la visita",
+        "titulo": "Hoy es su visita",
+        "texto": "Hola Gabriel, hoy a las 12:00 pm es su visita a Casa en Lomas de Cumbres con Casa Ceiba Bienes Raíces. Lo espera Mariana. Si se le complica, avísenos por aquí."
+      },
+      {
+        "cuando": "Al día siguiente",
+        "titulo": "¿Qué le pareció?",
+        "texto": "Hola Gabriel, ¿qué le pareció su visita a Casa en Lomas de Cumbres con Mariana? Su opinión nos ayuda a buscarle la mejor opción.",
+        "botones": [
+          "Me interesa",
+          "Busco otra"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Sirve para cualquier tienda?",
+      "r": "Sí: ropa, cerámica, flores, regalos, refacciones. Subes tus productos con su precio y el asistente contesta con ellos. Si haces entregas, tu equipo toca «Va en camino» y al cliente le llega el aviso."
+    },
+    {
+      "p": "¿El asistente cobra?",
+      "r": "No. Aparta el pedido y dice el total; el pago lo recibes tú como siempre, y al marcarlo en la app le llega «Recibimos tu pago»."
+    },
+    {
+      "p": "En la inmobiliaria, ¿el asistente agenda las visitas solo?",
+      "r": "No: propone la visita y tu asesor la confirma, para no comprometer un horario que no le queda. Tampoco cancela visitas; eso lo ve tu equipo."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que tu catálogo trabaje también de noche.",
+    "texto": "Pruébalo 14 días gratis con tu tienda o inmobiliaria. Si en ese tiempo no te trae pedidos o visitas, no continúas y no pagas nada."
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "clave": "tiendas",
+  "orden": 12,
+  "slug": "stores-and-real-estate",
+  "nombreMenu": "Retail & real estate",
+  "seo": {
+    "metaTitle": "Orders and Property Viewings on WhatsApp with AI for Stores and Real Estate | Argoz",
+    "metaDescription": "Argoz answers on WhatsApp with your catalog: in your store it takes orders and says when they’re ready; in your real estate office it recommends properties, books viewings and asks how they went. 14 days free."
+  },
+  "nombre": "Stores and real estate",
+  "singular": "business",
+  "titulo": "Your catalog answers on WhatsApp, at any hour.",
+  "intro": "Argoz answers with what you have: in your store it holds orders and says when they’re ready or on the way; in your real estate office it asks what each prospect is looking for, recommends properties and books the viewing.",
+  "whatsapp": "Hi, I run a store or real estate office and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Lino & Barro",
+    "iniciales": "LB",
+    "quien": "A client asks about a product and the assistant holds her order",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, do you still have the set of 4 clay mugs?",
+        "hora": "9:05 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi, yes: the set of 4 clay mugs is $680. How many would you like and when will you pick it up?",
+        "hora": "9:05 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "One, tomorrow afternoon",
+        "hora": "9:07 pm"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Lucía, your order at Lino & Barro is set aside for pickup on Friday, November 27 at 5:00 pm. If you need to change the time, reply to this message.",
+        "hora": "9:07 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Friday"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Lucía, your order at Lino & Barro is ready. You can come pick it up whenever you like.",
+        "hora": "1:20 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Questions",
+      "titulo": "“Do you have it?”, “how much?”, all day long",
+      "texto": "Answering stock and prices by hand eats the day, and at night nobody answers."
+    },
+    {
+      "etiqueta": "Orders",
+      "titulo": "“Is my order ready?”",
+      "texto": "Without an update when it’s paid, ready or on its way, the client asks again and again."
+    },
+    {
+      "etiqueta": "Prospects",
+      "titulo": "They saw the house and nobody wrote back",
+      "texto": "In real estate, a prospect who gets no follow-up after a viewing goes with another agent."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Catalog",
+      "titulo": "It answers with what you have and holds the order.",
+      "texto": "You upload your products with their price. The assistant answers with them, asks what and how many, and books the order or layaway for pickup, with its total. It doesn’t offer what isn’t on your list.",
+      "puntos": [
+        "Order pickup, layaway, appointment visit, exchange or return, and home delivery",
+        "Monday to Saturday 10:00 am to 8:00 pm, Sundays 11:00 am to 4:00 pm (you can change it)",
+        "In real estate, the catalog is your properties: operation, type, area, bedrooms and m²"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tiendas-agenda.svg",
+        "alt": "Argoz calendar for a store: the day’s order pickups"
+      }
+    },
+    {
+      "pill": "Updates",
+      "titulo": "Every step of the order or viewing, announced.",
+      "texto": "In the store: “We got your payment”, “Ready”, “On the way” and “We delivered your order”. In real estate: “Your viewing is today” before it and “What did you think?” the next day.",
+      "puntos": [
+        "Each update goes out when your team marks it in the app",
+        "Real estate starts with the formal “usted”",
+        "“Still looking?” only to those who agreed to hear about new properties"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tiendas-mensajes.svg",
+        "alt": "Automatic “Your viewing is today” message for a real estate office in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every prospect, with what they’re looking for.",
+      "texto": "The assistant asks whether they want to rent or buy, area, budget and bedrooms, saves it and recommends only properties that fit. It proposes the viewing and your agent confirms it.",
+      "puntos": [
+        "Stages: qualified, viewing booked, negotiation, closed",
+        "Answers already loaded, such as what’s needed to rent (you adjust them)",
+        "In the store, order and client stages"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tiendas-ficha.svg",
+        "alt": "A property viewing in Argoz with the agent, the property and the prospect’s notes"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your client receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for stores and real estate (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "When you mark it paid",
+        "titulo": "We got your payment",
+        "texto": "Hi Sofía, we received your payment at Lino & Barro. We’re already preparing your order; we’ll let you know when it goes out."
+      },
+      {
+        "cuando": "When the order is ready",
+        "titulo": "Ready",
+        "texto": "Hi Lucía, your order at Lino & Barro is ready. You can come pick it up whenever you like."
+      },
+      {
+        "cuando": "Before the viewing",
+        "titulo": "Your viewing is today",
+        "texto": "Hi Gabriel, today at 12:00 pm is your viewing of Casa en Lomas de Cumbres with Casa Ceiba Bienes Raíces. Mariana will be waiting for you. If something comes up, let us know here."
+      },
+      {
+        "cuando": "The next day",
+        "titulo": "What did you think?",
+        "texto": "Hi Gabriel, what did you think of Casa en Lomas de Cumbres, the one you saw with Mariana? Your opinion helps us find you the best option.",
+        "botones": [
+          "I’m interested",
+          "Looking for another"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it work for any store?",
+      "r": "Yes: clothing, ceramics, flowers, gifts, parts. You upload your products with their price and the assistant answers with them. If you deliver, your team taps “On the way” and the client gets the update."
+    },
+    {
+      "p": "Does the assistant take payments?",
+      "r": "No. It holds the order and states the total; you receive the payment as always, and when you mark it in the app the client gets “We got your payment”."
+    },
+    {
+      "p": "In real estate, does the assistant book viewings on its own?",
+      "r": "No: it proposes the viewing and your agent confirms it, so you don’t commit to a time that doesn’t work. It doesn’t cancel viewings either; your team handles that."
+    },
+    {
+      "p": "Do I keep my same WhatsApp number?",
+      "r": "Yes. You keep your number and can keep replying from your phone. When you write, the assistant steps aside."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "Let your catalog work at night too.",
+    "texto": "Try it free for 14 days with your store or real estate office. If it doesn’t bring you orders or viewings, you don’t continue and you pay nothing."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "clave": "veterinaria",
+  "orden": 7,
+  "slug": "vets",
+  "nombreMenu": "Vet clinics",
+  "seo": {
+    "metaTitle": "Vet and Pet Grooming Appointments on WhatsApp with AI | Argoz",
+    "metaDescription": "Argoz books checkups, vaccines, baths and grooming on WhatsApp, keeps each pet’s profile, confirms the day before and lets the owner know when their pet is ready. 14 days free."
+  },
+  "nombre": "Vet clinics",
+  "singular": "vet clinic",
+  "titulo": "Your vet clinic books on WhatsApp and every appointment comes with the pet’s profile.",
+  "intro": "Argoz answers owners, books with the right vet or groomer, keeps each pet’s details and lets the owner know when they can pick their pet up.",
+  "whatsapp": "Hi, I have a vet clinic and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Veterinaria Huellitas",
+    "iniciales": "VH",
+    "quien": "An owner asks to spay her dog and the assistant books it with the pet’s details",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, I’d like to book a spay for my dog Canela. She’s mixed breed, medium",
+        "hora": "8:20 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi! For Canela we have Thursday the 26th at 11:00 am with Dr. Andrea Luna. Whose name should I book it under?",
+        "hora": "8:21 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Mariana Juárez, yes please",
+        "hora": "8:22 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Done, Mariana: Canela’s appointment is Thursday the 26th at 11:00 am. Remember she needs to fast for 8 hours.",
+        "hora": "8:22 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Thursday"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Mariana, we’re done with Canela at Veterinaria Huellitas. You can come pick her up whenever you like.",
+        "hora": "2:10 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "In surgery",
+      "titulo": "The phone rings with a patient on the table",
+      "texto": "You can’t leave the pet to answer. The owner who doesn’t hear back takes their dog to another clinic."
+    },
+    {
+      "etiqueta": "Details",
+      "titulo": "You ask the same things every time",
+      "texto": "Name, breed, size, weight, allergies. If it isn’t saved, the next shift starts from scratch."
+    },
+    {
+      "etiqueta": "Pick-up",
+      "titulo": "“Is my dog ready yet?”",
+      "texto": "Owners call to ask how the bath or surgery is going and your team stops what they are doing to answer."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "Every appointment, with its pet.",
+      "texto": "The calendar shows the owner and the pet for every appointment. Services take as long as they should, and baths or grooming change with size.",
+      "puntos": [
+        "Checkup, vaccines, deworming, surgery, tests or house calls",
+        "Length by size: small, medium or large",
+        "The owner picks a vet or groomer, or the first one free"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/veterinaria-agenda.svg",
+        "alt": "Argoz calendar for a vet clinic: the day’s appointments with each owner and pet"
+      }
+    },
+    {
+      "pill": "Updates",
+      "titulo": "“Ready for pick-up”, without them calling to ask.",
+      "texto": "When they finish with the pet, your team marks it on the calendar and the owner is told they can come by. The day before, they get a reminder with “Confirm”.",
+      "puntos": [
+        "Reminder 24 hours before with your instructions",
+        "“We miss you” for owners who haven’t come in a while",
+        "A birthday greeting for the pet (only to owners who opted in to promotions)"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/veterinaria-mensajes.svg",
+        "alt": "Automatic “Ready for pick-up” message for a vet clinic in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every pet, with its profile.",
+      "texto": "Species, breed, size, date of birth, weight, temperament, allergies and last vaccine. The assistant asks and saves them; your team sees them on every appointment.",
+      "puntos": [
+        "One owner can have several pets",
+        "Notes per appointment (“Fast for 8 hours”)",
+        "Appointment history for each pet"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/veterinaria-ficha.svg",
+        "alt": "A dog’s appointment in Argoz with species, breed, size and the fasting note"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What every owner receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for vet clinics (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "24 hours before",
+        "titulo": "Reminder",
+        "texto": "Hi Karina, this is a reminder of your appointment at Veterinaria Huellitas on Thursday, November 26 at 10:00 am. Can you confirm?",
+        "botones": [
+          "Confirm",
+          "I need to change it"
+        ]
+      },
+      {
+        "cuando": "When you mark “Ready”",
+        "titulo": "Ready for pick-up",
+        "texto": "Hi Óscar, we’re done with Max at Veterinaria Huellitas. You can come pick him up whenever you like."
+      },
+      {
+        "cuando": "If they haven’t come in a while",
+        "titulo": "We miss you",
+        "texto": "Hi Teresa, it’s been a few weeks since your pet’s last visit to Veterinaria Huellitas. Shall we book another dental cleaning?",
+        "botones": [
+          "Yes, book it"
+        ]
+      },
+      {
+        "cuando": "On their birthday",
+        "titulo": "Happy birthday",
+        "texto": "Hi Arturo, today is Bruno’s birthday! Happy birthday from the whole team at Veterinaria Huellitas. If you’d like to celebrate with a visit, just reply here.",
+        "botones": [
+          "Book a visit"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it work for grooming or pet daycare?",
+      "r": "Yes. When you sign up you choose vet clinic, dog and cat grooming, or daycare and training. Each starts with its services; baths and grooming change length by size."
+    },
+    {
+      "p": "Does the assistant diagnose?",
+      "r": "No. It books, saves the pet’s details and answers what you give it (prices, hours, location). What it doesn’t know, it hands to you."
+    },
+    {
+      "p": "Can I do house calls?",
+      "r": "Yes. House calls come with the vet clinic setup: the assistant asks for the address when booking and leaves travel time between visits."
+    },
+    {
+      "p": "Do I keep my same WhatsApp number?",
+      "r": "Yes. You keep your number and can keep replying from your phone. When you write, the assistant steps aside."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "Keep every owner coming back, and their pet too.",
+    "texto": "Try it free for 14 days with your vet clinic. If it doesn’t fill your calendar or save you time, you don’t continue and you pay nothing."
+  }
+}

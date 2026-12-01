@@ -1,0 +1,163 @@
+{
+  "clave": "tours",
+  "orden": 6,
+  "slug": "tours",
+  "nombreMenu": "Tours",
+  "seo": {
+    "metaTitle": "Tour Bookings on WhatsApp with AI, in English and Spanish | Argoz",
+    "metaDescription": "Argoz books spots on your departures over WhatsApp, respects each tour’s capacity, replies in English and sends travelers the meeting point and what to bring the evening before. 14 days free."
+  },
+  "nombre": "Tours",
+  "singular": "tour company",
+  "titulo": "Your travelers book their spot on WhatsApp, in English or in Spanish.",
+  "intro": "Argoz replies at any hour, books spots on each departure up to its capacity and, the evening before, sends every traveler the meeting point and what to bring, so your tours start on time.",
+  "whatsapp": "Hi, I run a tour company and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Ruta Maya Tours",
+    "iniciales": "RM",
+    "quien": "A tourist writes in English at night and the assistant books the cenotes tour",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi! Do you have the cenotes tour tomorrow morning for 2 people?",
+        "hora": "10:15 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi! Yes, tomorrow at 8:00 am there are spots for 2. It’s $1,100 MXN per person. Can I have the name for the booking?",
+        "hora": "10:15 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Emily Carter",
+        "hora": "10:16 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Done, Emily: 2 spots on the cenotes tour tomorrow at 8:00 am. Bring a swimsuit, a towel, a change of clothes and biodegradable sunscreen (regular sunscreen isn’t allowed in the water).",
+        "hora": "10:16 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "The day after the tour"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Emily, how was your visit to Ruta Maya Tours on Thursday, November 26? You can share your feedback on this visit here: g.page/r/ruta-maya/review Your answer helps us improve.",
+        "hora": "11:00 am"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "After hours",
+      "titulo": "They write once you have closed",
+      "texto": "Tourists plan their day at night, from the hotel, often in English. If nobody answers, they book with whoever did."
+    },
+    {
+      "etiqueta": "Capacity",
+      "titulo": "The van has a set number of seats",
+      "texto": "Tracking each departure’s capacity in a notebook or in chat ends in overbooking or half-empty tours."
+    },
+    {
+      "etiqueta": "Delays",
+      "titulo": "A tour waiting for someone who didn’t know where to go",
+      "texto": "If travelers aren’t clear on the meeting point and what to bring, the group leaves late and the itinerary slips."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "Every departure, with its capacity.",
+      "texto": "Your tours leave at set times with a number of spots. The assistant books while there is room and you see how many are on each departure.",
+      "puntos": [
+        "Price per adult and per child, and a minimum group size per tour",
+        "Bookings at least 12 hours ahead (you can change it)",
+        "Departures Monday to Sunday; you set them up your way"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tours-agenda.svg",
+        "alt": "Argoz calendar for a tour company: the day’s departures with their spots taken"
+      }
+    },
+    {
+      "pill": "Reminders",
+      "titulo": "“You leave tomorrow”, with the meeting point and what to bring.",
+      "texto": "The evening before, instead of the regular reminder, every traveler gets the time, meeting point and what to bring, with “Confirm” or “I need to change”.",
+      "puntos": [
+        "Between 5 and 9 pm the day before",
+        "English speakers get the confirmation, reminder and review request in English",
+        "If they change, the assistant offers another departure"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tours-mensajes.svg",
+        "alt": "Automatic “You leave tomorrow” message for a tour company in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every traveler, in their language.",
+      "texto": "Their card shows the booking, how many people and which language their messages go out in. The assistant replies in the language they write in.",
+      "puntos": [
+        "Confirmation, reminder and review request in English for English speakers",
+        "Booking notes: allergies, hotel, children’s ages",
+        "Google review request the day after the tour"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tours-ficha.svg",
+        "alt": "A traveler’s card in Argoz with her booking for 2 and messages in English"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your traveler receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for tours. You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "When booked in the app",
+        "titulo": "Confirmation",
+        "texto": "Hi Tom, your booking at Ruta Maya Tours is set for Thursday, November 26 at 10:00 am. If you need to change it, just reply to this message."
+      },
+      {
+        "cuando": "The evening before (in Spanish)",
+        "titulo": "Mañana sales",
+        "texto": "Hola Rubén, mañana es tu tour de cenotes a las 8:00 am. Punto de encuentro: lobby de tu hotel. Qué traer: traje de baño, toalla y bloqueador biodegradable. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiar"
+        ]
+      },
+      {
+        "cuando": "The next day",
+        "titulo": "Google review",
+        "texto": "Hi Tom, how was your visit to Ruta Maya Tours on Thursday, November 26? You can share your feedback on this visit here: g.page/r/ruta-maya/review Your answer helps us improve."
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it reply in English?",
+      "r": "Yes. It replies in the language people write in and saves it on the traveler’s card; from then on the confirmation, reminder and review request go out in English."
+    },
+    {
+      "p": "Can I have child prices and a minimum group size?",
+      "r": "Yes. Each tour has its price per adult, its child price and a minimum number of people to run. You change them under My business."
+    },
+    {
+      "p": "Does it connect to platforms like Viator or GetYourGuide?",
+      "r": "No. Argoz handles the direct bookings that come through your WhatsApp. Whatever you sell elsewhere, you add on the calendar so capacity adds up."
+    },
+    {
+      "p": "Do I keep my same WhatsApp number?",
+      "r": "Yes. You keep your number and can keep replying from your phone. When you write, the assistant steps aside."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "Don’t let a traveler book with someone else because of an unanswered message.",
+    "texto": "Try it free for 14 days with your tours. If it doesn’t fill your departures or save you time, you don’t continue and you pay nothing."
+  }
+}

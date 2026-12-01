@@ -1,0 +1,214 @@
+---
+/**
+ * Panel de «Funciones» del menú. Va dentro del <li> de Funciones en Header.astro.
+ *  - Computadora: se abre al pasar el cursor o con la flecha; una columna por grupo
+ *    de funciones (cada función lleva a su página) y una columna con los giros.
+ *  - Celular: tocar «Funciones» abre el panel encima del menú; los grupos se abren de uno en uno.
+ * Sin JavaScript, «Funciones» sigue siendo un enlace normal a la sección del inicio.
+ * Interacciones: src/scripts/menu-funciones.ts. Datos: colecciones funciones,
+ * grupos-funciones y giros (src/content).
+ */
+import type { Locale, Sitio } from '@/lib/tipos';
+import { getGiros, getGruposFunciones } from '@/lib/contenido';
+import { ancla, rutaFuncion, rutaGiro } from '@/lib/i18n';
+
+interface Props {
+  locale: Locale;
+  sitio: Sitio;
+}
+const { locale, sitio } = Astro.props;
+const t = sitio.menu;
+const [grupos, giros] = await Promise.all([getGruposFunciones(locale), getGiros(locale)]);
+const chevron = 'M6 9l6 6 6-6';
+// «Pronto» va pegada a la última palabra del nombre: si el nombre no cabe en una
+// línea, baja con ella («Paquetes de / sesiones PRONTO») y nunca queda sola.
+const inicio = (n: string) => n.slice(0, n.lastIndexOf(' ') + 1);
+const ultima = (n: string) => n.slice(n.lastIndexOf(' ') + 1);
+---
+
+<button class="xm-toggle" type="button" aria-expanded="false" aria-controls="xm-panel" data-xm-toggle>
+  <span class="sr-only">{t.verFunciones}</span>
+  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d={chevron}></path></svg>
+</button>
+
+<div class="xm-panel" id="xm-panel" data-xm-panel>
+  <div class="xm-movil">
+    <button type="button" class="xm-atras" data-xm-atras>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+      {t.menu}
+    </button>
+    <a class="xm-titulo" href={ancla('funciones', locale)}>{t.funciones}</a>
+    <p class="xm-lema">{t.lema}</p>
+  </div>
+
+  <div class="xm-caja">
+    <div class="xm-cols">
+      {
+        grupos.map((g, i) => (
+          <div class:list={['xm-grupo', { 'is-open': i === 0 }]} data-xm-grupo>
+            <button type="button" class="xm-cabeza" aria-expanded={i === 0 ? 'true' : 'false'} data-xm-grupo-btn>
+              <span class="xm-etiqueta">{g.titulo}</span>
+              <span class="xm-sub">{g.sub}</span>
+              <svg class="xm-flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d={chevron}></path></svg>
+            </button>
+            <ul class="xm-lista">
+              {g.funciones.map((f) => (
+                <li>
+                  <a class="xm-fn" href={rutaFuncion(f.slug, locale)}>
+                    <span class="xm-icono" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d={f.icono}></path></svg>
+                    </span>
+                    <span class="xm-fn-txt">
+                      {f.estado === 'pronto' ? (
+                        <span class="xm-nombre">
+                          {inicio(f.nombre)}
+                          <span class="xm-junto">
+                            {ultima(f.nombre)}
+                            <span class="xm-pronto">{sitio.estados.pronto}</span>
+                          </span>
+                        </span>
+                      ) : (
+                        <span class="xm-nombre">{f.nombre}</span>
+                      )}
+                      <span class="xm-corto">
+                        {f.corto}
+                        {f.estado === 'personalizado' && ` · ${sitio.estados.personalizado}`}
+                      </span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+      <div class="xm-grupo xm-giros" data-xm-grupo>
+        <button type="button" class="xm-cabeza" aria-expanded="false" data-xm-grupo-btn>
+          <span class="xm-etiqueta">{t.porGiro}</span>
+          <span class="xm-sub">{t.porGiroSub}</span>
+          <svg class="xm-flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d={chevron}></path></svg>
+        </button>
+        <ul class="xm-lista">
+          {giros.map((g) => (
+            <li><a class="xm-giro" href={rutaGiro(g.slug, locale)}>{g.nombreMenu}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="xm-pie">
+    <p><strong>{t.plan}</strong> <span class="xm-pie-largo">{t.planDetalle}</span><span class="xm-pie-corto">{t.planCorto}</span></p>
+    <div class="xm-botones">
+      <a class="xm-btn xm-btn--navy" href={ancla('precios', locale)}>{t.verPrecios}</a>
+      <a class="xm-btn" href={sitio.enlaces.registro}>{t.prueba}</a>
+    </div>
+  </div>
+</div>
+
+<style is:global>
+  .xm-item { position: relative; display: flex; align-items: center; gap: 4px; }
+  .xm-toggle { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; color: inherit; transition: transform 0.2s ease, background-color 0.2s ease; }
+  .xm-toggle:hover { color: var(--sky); }
+  .xm-item.is-open .xm-toggle { transform: rotate(180deg); }
+
+  .xm-panel {
+    position: fixed;
+    top: var(--xm-top, var(--header-h));
+    right: max(var(--gutter), calc((100vw - 1688px) / 2));
+    width: min(1240px, 100vw - 2 * var(--gutter));
+    max-height: calc(100vh - var(--xm-top, var(--header-h)) - 16px);
+    overflow: auto;
+    background: var(--paper);
+    color: var(--ink);
+    border-radius: 24px;
+    box-shadow: 0 30px 70px rgb(10 25 45 / 0.35);
+    font-family: var(--font-body);
+    text-transform: none;
+    letter-spacing: normal;
+    white-space: normal;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+  }
+  .xm-item.is-open .xm-panel { opacity: 1; visibility: visible; transform: none; }
+  .xm-movil { display: none; }
+  .xm-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 0.85fr); }
+  .xm-grupo { padding: 30px 24px 22px; border-right: 1px solid #e3eef3; }
+  .xm-giros { background: var(--mist); border-right: 0; }
+  .xm-cabeza { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-bottom: 14px; text-align: left; cursor: default; pointer-events: none; }
+  .xm-flecha { display: none; }
+  .xm-etiqueta { font-family: var(--font-display); font-weight: 600; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--pink); }
+  .xm-sub { font-size: 13px; color: #3a4a5e; }
+  .xm-lista { display: flex; flex-direction: column; gap: 2px; }
+  .xm-fn { display: flex; gap: 12px; align-items: flex-start; padding: 9px 8px; border-radius: 14px; color: var(--ink); transition: background-color 0.15s ease; }
+  .xm-fn:hover, .xm-fn:focus-visible { background: #eef7fa; }
+  .xm-icono { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--sky); color: #13263a; display: grid; place-items: center; }
+  .xm-fn-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  /* La etiqueta «Pronto» va en línea con el nombre: si el nombre no cabe, queda al final de la segunda línea. */
+  .xm-nombre { font-family: var(--font-display); font-size: 17px; font-weight: 600; line-height: 1.15; display: block; }
+  .xm-junto { white-space: nowrap; }
+  .xm-pronto { display: inline-block; margin-left: 6px; vertical-align: 2px; font-family: var(--font-display); font-size: 10px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; background: var(--sky); border-radius: 999px; padding: 3px 9px 2px; line-height: 1.2; }
+  .xm-corto { font-size: 12.5px; line-height: 1.4; color: #3a4a5e; }
+  .xm-giro { display: block; font-size: 13.5px; padding: 5px 0; color: #13263a; }
+  .xm-giro:hover, .xm-giro:focus-visible { color: var(--navy); text-decoration: underline; }
+  .xm-pie { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 16px 28px; background: var(--sky); color: #13263a; font-size: 14px; }
+  .xm-pie strong { font-weight: 600; }
+  .xm-pie-corto { display: none; }
+  .xm-botones { display: flex; gap: 12px; flex-wrap: wrap; }
+  .xm-btn { font-family: var(--font-display); font-weight: 500; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; padding: 13px 28px 11px; border-radius: 999px; background: var(--pink); color: var(--paper); line-height: 1.2; text-align: center; transition: background-color 0.2s ease; }
+  .xm-btn:hover { background: var(--pink-hover); }
+  .xm-btn--navy { background: var(--navy); }
+  .xm-btn--navy:hover { background: #24405f; }
+
+  /* --- Celular / tablet: el panel se abre encima del menú --- */
+  @media (max-width: 1180px) {
+    .xm-item { align-self: stretch; justify-content: space-between; margin-inline: -16px; padding: 11px 16px 10px; border-radius: 999px; background: var(--paper); }
+    .xm-item > .nav-link { color: var(--navy); font-weight: 800; }
+    .xm-toggle { position: absolute; inset: 0; width: auto; height: auto; border-radius: 999px; justify-items: end; padding-right: 16px; color: var(--navy); }
+    .xm-toggle:hover { color: var(--navy); }
+    .xm-toggle svg { transform: rotate(-90deg); }
+    .xm-item.is-open .xm-toggle { transform: none; }
+    .xm-panel {
+      inset: 0;
+      top: 0;
+      right: 0;
+      width: auto;
+      max-height: none;
+      z-index: 3;
+      border-radius: 0;
+      box-shadow: none;
+      background: var(--navy);
+      color: var(--paper);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transform: translateX(16px);
+    }
+    .xm-movil { display: flex; flex-direction: column; gap: 6px; padding: calc(var(--header-h) + 4px) var(--gutter) 12px; }
+    .xm-atras { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; font-family: var(--font-display); font-weight: 500; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; padding: 6px 0; margin-bottom: 6px; }
+    .xm-titulo { font-family: var(--font-display); font-weight: 500; font-size: 34px; line-height: 1; letter-spacing: -0.025em; color: var(--paper); }
+    .xm-lema { font-size: 13px; color: #cfe0ef; }
+    .xm-caja { flex: 1; overflow-y: auto; padding: 4px var(--gutter) 20px; }
+    .xm-cols { display: flex; flex-direction: column; gap: 8px; }
+    .xm-grupo { padding: 0; border: 0; border-radius: 20px; background: var(--paper); overflow: hidden; }
+    .xm-giros { background: var(--mist); }
+    .xm-cabeza { position: relative; width: 100%; margin: 0; padding: 14px 44px 14px 16px; pointer-events: auto; cursor: pointer; }
+    .xm-flecha { display: block; position: absolute; right: 16px; top: 50%; translate: 0 -50%; color: var(--navy); transition: transform 0.2s ease; }
+    .xm-grupo.is-open .xm-flecha { transform: rotate(180deg); }
+    .xm-lista { display: none; padding: 0 12px 10px; border-top: 1px solid #e3eef3; }
+    .xm-grupo.is-open .xm-lista { display: flex; }
+    .xm-fn { padding: 8px 4px; align-items: center; }
+    .xm-icono { width: 34px; height: 34px; }
+    .xm-nombre { font-size: 16px; }
+    .xm-corto { font-size: 12px; }
+    .xm-giro { padding: 8px 4px; font-size: 15px; }
+    .xm-pie { flex-direction: column; align-items: stretch; gap: 10px; padding: 14px var(--gutter) 20px; font-size: 12px; text-align: center; }
+    .xm-pie-largo { display: none; }
+    .xm-pie-corto { display: inline; }
+    .xm-botones { gap: 8px; flex-wrap: nowrap; }
+    .xm-botones .xm-btn { flex: 1; font-size: 12px; letter-spacing: 0.16em; padding: 13px 8px 11px; }
+    .xm-botones .xm-btn:last-child { flex: 1.5; }
+  }
+</style>

@@ -1,0 +1,129 @@
+{
+  "clave": "tiendas",
+  "listo": {
+    "titulo": "Tu tienda o inmobiliaria ya viene configurada.",
+    "intro": "Al darte de alta eliges «Tienda» o «Inmobiliaria» y Argoz arma todo con lo más común. Tú solo revisas y cambias lo tuyo.",
+    "viene": [
+      "Tienda: recoger pedido, apartado, visita con cita, cambios y entrega a domicilio",
+      "Tienda: «Recibimos tu pago», «Ya está listo», «Ya va en camino» y «Ya entregamos tu pedido»",
+      "Inmobiliaria: catálogo de propiedades con operación, tipo, zona, recámaras y m²",
+      "Inmobiliaria: el asistente califica al prospecto y propone la visita para que la confirmes",
+      "Inmobiliaria: «Hoy es su visita», «¿Qué le pareció?» y trato de usted",
+      "Respuestas ya cargadas a lo que más preguntan (las ajustas)"
+    ],
+    "haces": [
+      "Subir tus productos o propiedades",
+      "Poner el nombre de tus asesores",
+      "Ajustar horario",
+      "Conectar tu WhatsApp"
+    ],
+    "tiempo": "Unos 30 minutos, según tu catálogo."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Primeros pasos con Argoz para tiendas e inmobiliarias",
+      "metaDescription": "Qué ya viene configurado para tu tienda o inmobiliaria, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+    },
+    "titulo": "Tu tienda o inmobiliaria en Argoz, paso a paso.",
+    "intro": "Casi todo ya viene listo. Estos son los pasos para dejarlo a tu medida y empezar a recibir pedidos o agendar visitas por WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Da de alta tu negocio",
+        "texto": "Crea tu cuenta, escribe el nombre como te conocen tus clientes y elige «Tienda» o «Inmobiliaria».",
+        "puntos": [
+          "Dinos cuántas personas atienden o cuántos asesores tienes",
+          "Si tienes página web, ponla: tu asistente la lee y aprende de tu negocio"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tiendas-alta.svg",
+          "alt": "Alta de una tienda en Argoz"
+        }
+      },
+      {
+        "titulo": "Sube tu catálogo",
+        "texto": "En Mi negocio subes tus productos con su precio, o tus propiedades con su operación, tipo, zona, recámaras y m². Es lo que el asistente usa para contestar.",
+        "puntos": [
+          "Servicios y horario",
+          "Reglas: anticipación mínima y hasta cuándo se cancela"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tiendas-negocio.svg",
+          "alt": "Mi negocio en Argoz: los servicios de una tienda"
+        }
+      },
+      {
+        "titulo": "Cuéntale a tu asistente lo que debe saber",
+        "texto": "En Asistente le dices lo que tus clientes preguntan: envíos, formas de pago, cambios, requisitos para rentar. La inmobiliaria ya trae algunas respuestas; ajústalas a las tuyas. Lo que no sepa, no lo inventa: le dice al cliente que en un momento le contesta alguien y te pasa la conversación.",
+        "puntos": [
+          "Prueba tu asistente ahí mismo, escribiéndole como si fueras cliente"
+        ]
+      },
+      {
+        "titulo": "Conecta tu WhatsApp",
+        "texto": "Entras con tu Facebook y eliges el número de tu negocio. Tarda un par de minutos y no necesitas códigos ni configuraciones.",
+        "puntos": [
+          "Puede ser un número nuevo o el que ya usas en la app de WhatsApp Business",
+          "Meta te pide una tarjeta para cobrarte los mensajes (ver «Ten en cuenta»)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tiendas-whatsapp.svg",
+          "alt": "Pantalla para conectar el WhatsApp del negocio en Argoz"
+        }
+      },
+      {
+        "titulo": "Revisa tus mensajes automáticos",
+        "texto": "En Mensajes están los avisos de tu giro: los del pedido en la tienda, o «Hoy es su visita» y «¿Qué le pareció?» en la inmobiliaria. Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
+        "puntos": [
+          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "También puedes crear los tuyos por etapa del cliente"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tiendas-mensajes.svg",
+          "alt": "Mensaje automático «Hoy es su visita» en Argoz"
+        }
+      },
+      {
+        "titulo": "Invita a tu equipo y trae a tus clientes",
+        "texto": "En Equipo invitas a tus vendedores o asesores (hasta 5 accesos). En Clientes puedes importar tus contactos desde un archivo CSV."
+      },
+      {
+        "titulo": "Pruébalo como cliente",
+        "texto": "Desde otro celular, escríbele a tu negocio: pide un producto o una visita a una propiedad. Vas a ver el pedido o la visita en tu agenda; márcalo como listo o confírmala para ver lo que le llega al cliente."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta te pide una tarjeta",
+        "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
+      },
+      {
+        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
+      },
+      {
+        "titulo": "WhatsApp revisa los textos automáticos",
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+      },
+      {
+        "titulo": "Tu mismo número",
+        "texto": "Si ya usas la app de WhatsApp Business en tu celular, ese número sigue funcionando ahí y puedes contestar tú cuando quieras: el asistente se hace a un lado. Si ya tienes WhatsApp API con otro proveedor, elige tu cuenta existente para no perder tus plantillas."
+      },
+      {
+        "titulo": "Tu catálogo manda",
+        "texto": "El asistente solo ofrece productos o propiedades de tu lista. Mantenla al día: si algo se vendió o se rentó, quítalo para que no lo siga ofreciendo."
+      },
+      {
+        "titulo": "Promociones, solo a quien aceptó",
+        "texto": "Los avisos de cada cita, reserva o pedido le llegan a todos. Lo que vende (ofertas, temporadas, regresa pronto) solo le llega a quien aceptó recibir promociones, y eso queda en su ficha."
+      },
+      {
+        "titulo": "14 días gratis, sin tarjeta",
+        "texto": "Tu asistente incluye 1,500 respuestas al mes y hasta 5 accesos para tu equipo. Si en la prueba no te sirve, no continúas y no pagas nada."
+      }
+    ],
+    "cierre": {
+      "titulo": "Con esto tu negocio ya contesta con tu catálogo por WhatsApp.",
+      "texto": "Si te atoras en algún paso, escríbenos y te ayudamos a dejarlo listo."
+    }
+  }
+}

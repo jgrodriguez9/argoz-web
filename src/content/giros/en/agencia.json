@@ -1,0 +1,176 @@
+{
+  "clave": "agencia",
+  "orden": 10,
+  "slug": "agencies",
+  "nombreMenu": "Agencies",
+  "seo": {
+    "metaTitle": "Consultations and Quotes on WhatsApp with AI for Agencies and Firms | Argoz",
+    "metaDescription": "Argoz books consultations on WhatsApp for agencies, firms and studios, sends package quotes with their validity, follows up and tells the client when their delivery is ready. 14 days free."
+  },
+  "nombre": "Agencies",
+  "singular": "agency",
+  "titulo": "Every prospect, from the first consultation to the accepted proposal.",
+  "intro": "Argoz replies to whoever writes, books the consultation, sends the package quote with its validity, follows up until the client decides and tells them when their delivery is ready.",
+  "whatsapp": "Hi, I run an agency and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Lumen Estudio",
+    "iniciales": "LE",
+    "quien": "A couple asks about wedding photos and the assistant books the consultation",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, we’re getting married in March and need a photographer. How do you work?",
+        "hora": "7:12 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi, congratulations. We work with packages based on hours of coverage and deliverables. The best start is a 30-minute video call to learn about your wedding and put together a proposal. Does Thursday the 26th at 5:00 pm work?",
+        "hora": "7:12 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Yes, perfect",
+        "hora": "7:15 pm"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Daniela, your appointment at Lumen Estudio is set for Thursday, November 26 at 5:00 pm, by video call: https://meet.google.com/abc-defg-hij. If you need to change it, reply to this message.",
+        "hora": "7:15 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Friday"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Daniela, here is your quote COT-0024 from Lumen Estudio: Full wedding, 8 hours of coverage ($24,000); Printed album ($4,500). Total: $28,500, valid until Friday, December 11. If you have questions or want to accept it, reply here.",
+        "hora": "11:00 am"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Prospects",
+      "titulo": "They ask at night and you reply the next day",
+      "texto": "People looking for a firm or a studio write to several. Whoever replies first gets the consultation."
+    },
+    {
+      "etiqueta": "Proposals",
+      "titulo": "You sent the proposal and it went cold",
+      "texto": "Without follow-up, the quote sits in the chat until it expires. And chasing by hand feels awkward or gets forgotten."
+    },
+    {
+      "etiqueta": "Deliveries",
+      "titulo": "“Is mine ready yet?”",
+      "texto": "Questions about the tax return, the contract or the photos interrupt the work. A timely update avoids them."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "Consultations booked, without the back-and-forth.",
+      "texto": "The assistant explains how you work, offers open times and books the consultation at your office or by video call. Your calendar shows who’s coming and for what.",
+      "puntos": [
+        "Initial consultation, session, review or delivery, each with its length",
+        "Monday to Friday, 9:00 am to 6:00 pm (you can change it)",
+        "Reminder 24 hours before with “Confirm”"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/agencia-agenda.svg",
+        "alt": "Argoz calendar for a photography studio: the day’s consultations and sessions"
+      }
+    },
+    {
+      "pill": "Quotes",
+      "titulo": "The proposal goes out and follows up on its own.",
+      "texto": "You build the package quote and the client receives it with its total and 15-day validity. If they don’t reply, Argoz checks in at 3, 7 and 14 days.",
+      "puntos": [
+        "Packages with what each one includes",
+        "“I accept” or “I have questions” with one tap",
+        "“Your delivery is ready” with its link, when you upload it"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/agencia-mensajes.svg",
+        "alt": "Automatic “Your quote” message for an agency in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every client, and where they stand.",
+      "texto": "The card keeps each client’s consultations, quotes and notes. Stages show who had a consultation, who got a proposal and who is already a client.",
+      "puntos": [
+        "Stages: consultation booked, proposal sent, client",
+        "WhatsApp conversation history in one place",
+        "Import your clients from a CSV file"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/agencia-ficha.svg",
+        "alt": "An agency’s client card in Argoz with their consultations and stage"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your client receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for agencies and firms (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "24 hours before",
+        "titulo": "Reminder",
+        "texto": "Hi Rodrigo, this is a reminder of your appointment at Lumen Estudio on Thursday, November 26 at 10:00 am, at Calle 38 Norte 120. Can you confirm?",
+        "botones": [
+          "Confirm",
+          "I need to change it"
+        ]
+      },
+      {
+        "cuando": "When you send the quote",
+        "titulo": "Your quote",
+        "texto": "Hi Daniela, here is your quote COT-0024 from Lumen Estudio: Full wedding, 8 hours of coverage ($24,000); Printed album ($4,500). Total: $28,500, valid until Friday, December 11. If you have questions or want to accept it, reply here.",
+        "botones": [
+          "I accept",
+          "I have questions"
+        ]
+      },
+      {
+        "cuando": "Days later",
+        "titulo": "Did you review your quote?",
+        "texto": "Hi Daniela, a reminder that your quote COT-0024 from Lumen Estudio for $28,500 expires on Friday, December 11. If you have questions, reply to this message.",
+        "botones": [
+          "I accept",
+          "I have questions"
+        ]
+      },
+      {
+        "cuando": "When you add the delivery link",
+        "titulo": "Your delivery is ready",
+        "texto": "Hi Andrea, the delivery of your photo session with Lumen Estudio is ready. You can see it here: lumenestudio.mx/galeria/andrea If anything isn’t right, reply to this message."
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it work for accounting or law firms?",
+      "r": "Yes. When you sign up you choose accounting, legal, marketing, photography or insurance, and each starts with its services and messages: accounting asks for the month’s invoices, legal and insurance warn when a policy or contract expires, and photography sends the delivery link."
+    },
+    {
+      "p": "Does the assistant quote prices?",
+      "r": "Yes, those of the services and packages you give it. If a job needs a custom quote, set that under Assistant and it will tell the client the proposal comes after the consultation. You can also turn off “Give prices”."
+    },
+    {
+      "p": "Can I meet by video call?",
+      "r": "Yes. Each service can be at your office or by video call, and the assistant says so when booking."
+    },
+    {
+      "p": "Do I keep my same WhatsApp number?",
+      "r": "Yes. You keep your number and can keep replying from your phone. When you write, the assistant steps aside."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "No proposal left hanging.",
+    "texto": "Try it free for 14 days with your agency. If it doesn’t bring you consultations or help you close proposals, you don’t continue and you pay nothing."
+  }
+}

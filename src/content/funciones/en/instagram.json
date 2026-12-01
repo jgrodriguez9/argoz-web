@@ -1,0 +1,45 @@
+{
+  "id": "instagram",
+  "orden": 5,
+  "grupo": "atiende",
+  "slug": "instagram",
+  "icono": "M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zM12 8a4 4 0 1 0 0 8a4 4 0 0 0 0-8zM17.5 6.5h.01",
+  "estado": "pronto",
+  "nombre": "Instagram",
+  "corto": "Your Direct messages, in the same inbox",
+  "largo": "Direct messages land in the same inbox, and the assistant asks for a WhatsApp number to send the reminders.",
+  "seo": {
+    "metaTitle": "Instagram | Argoz",
+    "metaDescription": "Direct messages land in the same inbox, and the assistant asks for a WhatsApp number to send the reminders. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Your Instagram messages, in the same inbox.",
+  "beneficios": [
+    {
+      "titulo": "One inbox",
+      "texto": "Direct messages land next to WhatsApp ones, each with its channel icon."
+    },
+    {
+      "titulo": "The assistant replies there too",
+      "texto": "It answers questions with the same business information and the same permissions."
+    },
+    {
+      "titulo": "Reminders go by WhatsApp",
+      "texto": "The assistant asks the client for a WhatsApp number to send the confirmation and the reminder."
+    }
+  ],
+  "incluye": [
+    "Same team, same notes and labels",
+    "You know which channel each client came from",
+    "Joins your plan at no extra cost once available"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/instagram.svg",
+    "alt": "Argoz screen: Instagram"
+  },
+  "giros": [
+    "salones",
+    "tiendas",
+    "clases",
+    "eventos"
+  ]
+}

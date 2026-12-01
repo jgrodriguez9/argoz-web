@@ -1,0 +1,171 @@
+{
+  "clave": "taller",
+  "orden": 8,
+  "slug": "talleres",
+  "nombreMenu": "Talleres",
+  "seo": {
+    "metaTitle": "Citas de taller mecánico y autolavado por WhatsApp con IA | Argoz",
+    "metaDescription": "Argoz agenda la recepción de autos por WhatsApp, guarda la ficha de cada vehículo, manda la cotización y los avances, y avisa al cliente cuando su auto está listo. 14 días gratis."
+  },
+  "nombre": "Talleres",
+  "singular": "taller",
+  "titulo": "Tu taller trabaja sin interrupciones: el cliente sabe cómo va su auto por WhatsApp.",
+  "intro": "Argoz agenda a qué hora dejan el auto, guarda la ficha de cada vehículo, le manda al cliente la cotización y los avances que escribe tu equipo, y le avisa cuando ya puede pasar por él.",
+  "whatsapp": "Hola, tengo un taller y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Taller Ruedas",
+    "iniciales": "TR",
+    "quien": "Un cliente pide revisión de frenos y el asistente agenda la recepción con los datos del auto",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Buenas, mi carro hace ruido al frenar. ¿Lo pueden revisar mañana?",
+        "hora": "7:45 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Claro. Mañana recibimos autos de 8:00 a 10:00 am. ¿Qué auto es (marca, modelo y año) y a qué hora lo traes?",
+        "hora": "7:45 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Nissan Versa 2019, gris. A las 8",
+        "hora": "7:46 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Te propongo el diagnóstico mañana a las 8:00 am para tu Nissan Versa. Trae la tarjeta de circulación, deja las llaves y saca tus objetos de valor. En un momento el taller te confirma.",
+        "hora": "7:46 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Al día siguiente"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Ernesto, así va tu Nissan Versa en Taller Ruedas: ya cambiamos las balatas delanteras; en la tarde queda la alineación. Te avisamos por aquí cuando esté listo.",
+        "hora": "12:30 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Llamadas",
+      "titulo": "«¿Cómo va mi carro?» cada hora",
+      "texto": "Tus mecánicos sueltan la herramienta para contestar. Cada llamada para preguntar es tiempo que no avanza el trabajo."
+    },
+    {
+      "etiqueta": "Recepción",
+      "titulo": "Todos llegan a la misma hora",
+      "texto": "Sin citas, la mañana se llena de autos al mismo tiempo y la tarde se queda vacía."
+    },
+    {
+      "etiqueta": "Cotizaciones",
+      "titulo": "La cotización que nadie siguió",
+      "texto": "Mandas el presupuesto por WhatsApp y se pierde en el chat. Si nadie pregunta, el cliente se va a otro taller."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Cada auto, con su hora de recepción.",
+      "texto": "Los clientes dejan el auto en tu horario de recepción y la agenda muestra cada vehículo con su servicio y su técnico.",
+      "puntos": [
+        "Recepción de autos de 8:00 a 10:00 am (la cambias)",
+        "Ficha del vehículo: marca, modelo, año, color, placas y kilometraje",
+        "El asistente propone la cita y tu equipo la confirma"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/taller-agenda.svg",
+        "alt": "Agenda de Argoz de un taller: los autos del día con su servicio y técnico"
+      }
+    },
+    {
+      "pill": "Avisa",
+      "titulo": "Avances y «Ya está listo», sin llamadas.",
+      "texto": "Tu equipo escribe un avance en la cita y al cliente le llega «Así va tu auto». Cuando terminan, marcan que está listo y le llega que ya puede pasar por él.",
+      "puntos": [
+        "Cotización con su total y vigencia, y seguimiento a los 2 y 5 días",
+        "«Ya casi te toca» para el cambio de aceite y la afinación",
+        "Reseña en Google cuando ya lo entregaste"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/taller-mensajes.svg",
+        "alt": "Mensaje automático «Así va tu auto» de un taller en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada cliente, con su auto.",
+      "texto": "En la cita ves el vehículo, el servicio, el técnico y las notas del cliente. Las etapas te dicen quién está cotizado, quién está en el taller y a quién ya entregaste.",
+      "puntos": [
+        "Etapas: nuevo, cita agendada, cotizado, en el taller, entregado",
+        "Avances escritos desde la cita, con historial",
+        "Un cliente puede tener varios vehículos"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/taller-ficha.svg",
+        "alt": "Cita de un auto en Argoz con su vehículo, placas, nota y la caja de avances"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para talleres. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "Al mandar la cotización",
+        "titulo": "Tu cotización",
+        "texto": "Hola Jaime, te compartimos tu cotización de frenos de Taller Ruedas: balatas y discos delanteros, mano de obra incluida. Total: $3,850, vigente hasta el jueves 3 de diciembre. Si tienes dudas o la quieres aceptar, contéstanos por aquí.",
+        "botones": [
+          "La acepto",
+          "Tengo dudas"
+        ]
+      },
+      {
+        "cuando": "Cuando tu equipo escribe un avance",
+        "titulo": "Así va tu auto",
+        "texto": "Hola Alejandra, así va tu Honda CR-V en Taller Ruedas: ya quedó la afinación; falta el lavado de motor. Te avisamos por aquí cuando esté listo."
+      },
+      {
+        "cuando": "Cuando marcas «Listo»",
+        "titulo": "Ya está listo",
+        "texto": "Hola Rosa, ya terminamos con tu Chevrolet Aveo en Taller Ruedas. Ya puedes pasar por él cuando gustes."
+      },
+      {
+        "cuando": "Cuando ya le toca",
+        "titulo": "Ya casi te toca",
+        "texto": "Hola Rosa, te avisamos que según nuestro registro tu cambio de aceite y filtro anterior en Taller Ruedas fue el jueves 28 de mayo y ya te corresponde de nuevo. Si quieres agendar, contesta este mensaje.",
+        "botones": [
+          "Agendar"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Sirve para autolavado, llantas o reparación de celulares?",
+      "r": "Sí. Al darte de alta eliges taller mecánico, llantas y alineación, hojalatería y pintura, autolavado y detallado, o reparación de celulares y computadoras. Cada uno arranca con sus servicios."
+    },
+    {
+      "p": "¿El asistente da precios de reparaciones?",
+      "r": "No por defecto: en talleres viene apagado, porque el precio depende del diagnóstico. Tu equipo arma la cotización desde la ficha y le llega al cliente con su total y vigencia."
+    },
+    {
+      "p": "¿El asistente confirma la cita solo?",
+      "r": "En talleres propone la cita y tu equipo la confirma desde Hoy, para que no te llegue un auto que no puedes recibir. Lo puedes cambiar a que agende solo."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que tus mecánicos trabajen y el cliente se entere solo.",
+    "texto": "Pruébalo 14 días gratis con tu taller. Si en ese tiempo no ordena tu recepción ni te ahorra llamadas, no continúas y no pagas nada."
+  }
+}

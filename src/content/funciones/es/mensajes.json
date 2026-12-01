@@ -1,0 +1,49 @@
+{
+  "id": "mensajes",
+  "orden": 3,
+  "grupo": "atiende",
+  "slug": "mensajes-automaticos",
+  "icono": "M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4",
+  "nombre": "Mensajes automáticos",
+  "corto": "Confirma, recuerda y da las gracias",
+  "largo": "La confirmación, el recordatorio y el «gracias por venir» salen solos, a la hora correcta y nunca de noche.",
+  "anclaInicio": "antes-y-despues",
+  "anclaTexto": "Ver los mensajes",
+  "seo": {
+    "metaTitle": "Mensajes automáticos | Argoz",
+    "metaDescription": "La confirmación, el recordatorio y el «gracias por venir» salen solos, a la hora correcta y nunca de noche. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Confirmaciones y recordatorios que salen solos.",
+  "beneficios": [
+    {
+      "titulo": "Menos citas perdidas",
+      "texto": "El recordatorio llega con los botones «Confirmo» y «Necesito cambiarla», y la respuesta queda marcada en tu agenda."
+    },
+    {
+      "titulo": "Ya vienen escritos",
+      "texto": "Los textos vienen listos para tu giro. Tú solo los revisas, cambias lo que quieras y prendes los que te sirven."
+    },
+    {
+      "titulo": "A la hora correcta",
+      "texto": "Salen de día, nunca de noche. Lo que vende solo le llega a quien aceptó recibir promociones."
+    }
+  ],
+  "incluye": [
+    "Confirmación al agendar",
+    "Recordatorio antes de la cita",
+    "Aviso si no llegó, con opción de otro horario",
+    "Gracias por venir",
+    "«Te extrañamos» para quien hace tiempo no viene",
+    "Argoz tramita por ti la aprobación de los textos con WhatsApp"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/mensajes.svg",
+    "alt": "Pantalla de Argoz: Mensajes automáticos"
+  },
+  "giros": [
+    "consultorio",
+    "salones",
+    "restaurante",
+    "veterinaria"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "por-atender",
+  "orden": 11,
+  "grupo": "crece",
+  "slug": "clientes-por-atender",
+  "icono": "M12 11a4 4 0 1 0 0-8a4 4 0 0 0 0 8zM4 21a8 8 0 0 1 12-6.9M16 19l2 2 4-4",
+  "nombre": "Clientes por atender",
+  "corto": "A quién escribirle cada mañana",
+  "largo": "Cada mañana, la lista de a quién escribirle: quién no llegó, quién hace tiempo no viene y quién preguntó sin agendar.",
+  "anclaInicio": "a-quien-escribir",
+  "anclaTexto": "Ver la lista",
+  "seo": {
+    "metaTitle": "Clientes por atender | Argoz",
+    "metaDescription": "Cada mañana, la lista de a quién escribirle: quién no llegó, quién hace tiempo no viene y quién preguntó sin agendar. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Cada mañana, la lista de a quién escribirle.",
+  "beneficios": [
+    {
+      "titulo": "Se arma sola",
+      "texto": "Argoz revisa tus chats y tu agenda y junta a quién conviene escribirle hoy, por grupo."
+    },
+    {
+      "titulo": "Un clic para escribirle",
+      "texto": "Cada cliente trae su mensaje sugerido con sus datos. Lo revisas y lo mandas."
+    },
+    {
+      "titulo": "Clientes que vuelven",
+      "texto": "Te avisa de quién hace tiempo no viene, según lo que es normal en tu giro."
+    }
+  ],
+  "incluye": [
+    "Te escribieron y nadie contestó",
+    "Citas por confirmar",
+    "No llegaron a su cita",
+    "Hace tiempo que no vienen",
+    "Preguntaron y no agendaron"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/por-atender.svg",
+    "alt": "Pantalla de Argoz: Clientes por atender"
+  },
+  "giros": [
+    "salones",
+    "consultorio",
+    "veterinaria",
+    "taller"
+  ]
+}

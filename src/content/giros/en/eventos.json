@@ -1,0 +1,163 @@
+{
+  "clave": "eventos",
+  "orden": 11,
+  "slug": "events",
+  "nombreMenu": "Events",
+  "seo": {
+    "metaTitle": "Dates, Packages and Deposits on WhatsApp with AI for Event Venues | Argoz",
+    "metaDescription": "Argoz answers on WhatsApp when someone asks for a date at your venue, quotes per-guest packages, asks for the deposit, reminds about the balance and confirms the details a month before. 14 days free."
+  },
+  "nombre": "Events",
+  "singular": "venue",
+  "titulo": "Every date, held with its deposit and never double-booked.",
+  "intro": "Argoz answers whoever asks for a date, checks which room is free, quotes your per-guest packages, asks for the deposit, reminds about the balance and a month before confirms guests, menu and schedule.",
+  "whatsapp": "Hi, I run an event venue and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Jardín Los Almendros",
+    "iniciales": "JA",
+    "quien": "A client from abroad asks for a date and the assistant proposes holding it, in English",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, is Saturday, December 12 available for a wedding of 150 guests?",
+        "hora": "8:40 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi, congratulations. That Saturday the main garden is free, with room for 200 guests. I’m proposing to hold it for your wedding; the team will confirm in a moment and share the quote and deposit.",
+        "hora": "8:40 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Perfect, thank you",
+        "hora": "8:42 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Thursday"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Emma, your booking at Jardín Los Almendros is set for Saturday, December 12 at 5:00 pm. If you need to change it, just reply to this message.",
+        "hora": "10:40 am"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Dates",
+      "titulo": "“Is Saturday free?”, at 11 at night",
+      "texto": "People planning a wedding or a quinceañera ask several venues. If you reply the next day, they already booked elsewhere."
+    },
+    {
+      "etiqueta": "Deposits",
+      "titulo": "“Held” dates that never got paid",
+      "texto": "You keep Saturday for someone who never sends the deposit, and meanwhile you turn down another client."
+    },
+    {
+      "etiqueta": "Details",
+      "titulo": "The guest count, a week before",
+      "texto": "Without a timely reminder, menu and guest details arrive late and everything gets solved in a rush."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Dates",
+      "titulo": "Every room, with its capacity and its calendar.",
+      "texto": "You add your rooms or gardens with how many guests fit. The assistant checks what’s free that day and proposes holding it; your team confirms.",
+      "puntos": [
+        "Weddings, quinceañeras, kids’ parties, baptisms and company events",
+        "Venue visits and menu tastings, with their time",
+        "Booked at least 7 days and up to 18 months ahead"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/eventos-agenda.svg",
+        "alt": "An event garden’s clients in Argoz, each with the date of their event"
+      }
+    },
+    {
+      "pill": "Payments",
+      "titulo": "Quote, deposit and balance, each on time.",
+      "texto": "The quote goes out with your per-guest packages. When the date is held, the client is told the deposit and how to pay; if it isn’t paid in 5 days, the date is released. Before the balance is due, they get a reminder.",
+      "puntos": [
+        "Per-guest packages with what each one includes",
+        "Quotes valid 15 days, with follow-up at 3, 7 and 14 days",
+        "Payment reminder 3 days before the balance is due"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/eventos-mensajes.svg",
+        "alt": "Automatic “One month to go” message for an event garden in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every event, with its details.",
+      "texto": "The event shows the room, guests, package and notes. A month before, the client gets “One month to go” to confirm guests, menu and schedule.",
+      "puntos": [
+        "Stages: quoted, date held, event done",
+        "Reminder 72 hours before with “Confirm”",
+        "Replies in English to whoever writes in English"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/eventos-ficha.svg",
+        "alt": "An event’s detail in Argoz with the room, guests and notes"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your client receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for event venues. To clients who write in English, the confirmation, reminder and review request go out in English; the rest go out in Spanish. You can edit them, turn them off or leave them as they are, and Argoz handles WhatsApp’s approval for you.",
+    "lista": [
+      {
+        "cuando": "When the date is set",
+        "titulo": "Confirmation",
+        "texto": "Hi Emma, your booking at Jardín Los Almendros is set for Saturday, December 12 at 5:00 pm. If you need to change it, just reply to this message."
+      },
+      {
+        "cuando": "72 hours before",
+        "titulo": "Reminder",
+        "texto": "Hi Emma, this is a reminder of your booking at Jardín Los Almendros on Saturday, December 12 at 5:00 pm. Can you confirm?",
+        "botones": [
+          "Confirm",
+          "I need to change it"
+        ]
+      },
+      {
+        "cuando": "A month before (in Spanish)",
+        "titulo": "Falta un mes",
+        "texto": "Hola Ricardo, falta un mes para tu XV años del sábado 9 de enero en Jardín Los Almendros. Confirmemos los detalles: número final de invitados, menú y horario. Contéstanos por aquí."
+      },
+      {
+        "cuando": "After the event",
+        "titulo": "Review",
+        "texto": "Hi Emma, how was your visit to Jardín Los Almendros on Saturday, December 12? You can share your feedback on this visit here: g.page/r/jardin-almendros Your answer helps us improve."
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it work if I have several rooms or gardens?",
+      "r": "Yes. You add each space with how many guests fit, and the assistant only offers the ones that are free that day and can hold the event."
+    },
+    {
+      "p": "Does the assistant hold the date on its own?",
+      "r": "No: it proposes the date and your team confirms it from Today. It doesn’t move or cancel events either; your team handles that."
+    },
+    {
+      "p": "Does it quote prices?",
+      "r": "Not by default: for events it comes off, because the price depends on the package and the guests. Your team sends the quote with your per-guest packages."
+    },
+    {
+      "p": "What if they don’t pay the deposit?",
+      "r": "The event stays pending until you mark “Deposit received”. If it doesn’t arrive in 5 days, the date is released for another client."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "No empty Saturday because you replied late.",
+    "texto": "Try it free for 14 days with your venue. If it doesn’t help you hold dates and collect deposits, you don’t continue and you pay nothing."
+  }
+}

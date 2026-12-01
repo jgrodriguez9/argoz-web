@@ -1,0 +1,164 @@
+---
+/**
+ * Guía de primeros pasos de un giro (/giros/<giro>/guia/ y
+ * /en/industries/<giro>/guide/): lo que haces después de registrarte y lo que hay
+ * que tener en cuenta. Sirve para quien está decidiendo y para mandársela al
+ * cliente cuando se registra. El contenido sale de la colección guias.
+ */
+import type { Locale } from '@/lib/tipos';
+import { alternatesGuia, getGiro, getGuia, getSitio } from '@/lib/contenido';
+import { ancla, rutaGiro } from '@/lib/i18n';
+import Base from '@/layouts/Base.astro';
+import '@/styles/landing.css';
+import '@/styles/giro.css';
+
+interface Props {
+  giro: string;
+  locale: Locale;
+}
+const { giro, locale } = Astro.props;
+const [sitio, c, datos, alternates] = await Promise.all([getSitio(locale), getGiro(giro, locale), getGuia(giro, locale), alternatesGuia(giro)]);
+const { listo, guia } = datos;
+const es = locale === 'es';
+/** El slug del giro también es su nombre en singular («restaurante», «hotel», «restaurant»). */
+const slug = c.singular ?? c.slug;
+const t = es
+  ? {
+      guia: 'Guía',
+      prueba: 'Pruébalo gratis por 14 días',
+      ayuda: 'Escríbenos por WhatsApp',
+      viene: 'Ya viene listo',
+      pasos: 'Paso a paso',
+      cuenta: 'Ten en cuenta',
+      cuentaTitulo: 'Antes de empezar, conviene saber esto.',
+      ejemplo: 'Datos de ejemplo.',
+      verGiro: `Qué hace Argoz por tu ${slug}`,
+      textoWhatsapp: `Hola, estoy configurando Argoz para mi ${slug} y necesito ayuda.`,
+    }
+  : {
+      guia: 'Guide',
+      prueba: 'Start your free 14-day trial',
+      ayuda: 'Message us on WhatsApp',
+      viene: 'Already set up',
+      pasos: 'Step by step',
+      cuenta: 'Keep in mind',
+      cuentaTitulo: 'Good to know before you start.',
+      ejemplo: 'Sample data.',
+      verGiro: `What Argoz does for your ${slug}`,
+      textoWhatsapp: `Hi, I am setting up Argoz for my ${slug} and I need help.`,
+    };
+const giros = es ? 'Giros' : 'Industries';
+const paginaGiro = rutaGiro(c.slug, locale);
+const whatsapp = `${sitio.enlaces.whatsapp}?text=${encodeURIComponent(t.textoWhatsapp)}`;
+const REGISTRO_URL = sitio.enlaces.registro;
+---
+
+<Base locale={locale} sitio={sitio} seo={guia.seo} alternates={alternates}>
+  <div class="xl xg" style="width: 100%">
+    <!-- 1. HERO -->
+    <section class="xa-hero xg-hero" style="background: #2e5076; color: #ffffff">
+      <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 28px; max-width: 860px; margin: 0 auto">
+        <p class="xg-miga">
+          <a href={ancla('giros', locale)}>{giros}</a> <span aria-hidden="true">/</span> <a href={paginaGiro}>{c.nombre}</a> <span aria-hidden="true">/</span> {t.guia}
+        </p>
+        <h1 class="xg-h1">{guia.titulo}</h1>
+        <p class="xa-lead">{guia.intro}</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px">
+          <a href={REGISTRO_URL} class="xa-btn">{t.prueba}</a>
+          <a href={whatsapp} target="_blank" rel="noopener" class="xa-btn xa-btn--light">{t.ayuda}</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. YA VIENE LISTO -->
+    <section class="xa-sec" style="padding-bottom: 0">
+      <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 32px">
+        <div class="xa-head-c">
+          <p class="xa-pill xa-pill--sky">{t.viene}</p>
+          <h2 class="xa-display">{listo.titulo}</h2>
+          <p class="xa-lead">{listo.intro}</p>
+        </div>
+        <div class="xg-listo-viene" style="max-width: 860px; margin: 0 auto; width: 100%">
+          <ul class="xg-checks">
+            {listo.viene.map((v) => (
+              <li>{v}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PASO A PASO -->
+    <section class="xa-sec">
+      <div class="xa-wrap xa-feat" style="display: flex; flex-direction: column; gap: 56px">
+        <div class="xa-head-c">
+          <p class="xa-pill xa-pill--sky">{t.pasos}</p>
+          <p class="xa-lead">{listo.tiempo}</p>
+        </div>
+        <ol class="xg-pasos">
+          {
+            guia.pasos.map((p, i) => (
+              <li class="xg-paso">
+                <div class={p.captura ? `xg-fila${i % 2 ? ' xg-fila--inv' : ''}` : 'xg-paso--sola'}>
+                  <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+                    <span class="xg-paso-num" aria-hidden="true" />
+                    <h3>{p.titulo}</h3>
+                    <p class="xa-lead">{p.texto}</p>
+                    {p.puntos && (
+                      <ul class="xa-checks">
+                        {p.puntos.map((x) => (
+                          <li>{x}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                  {p.captura && (
+                    <figure class="xg-captura">
+                      <div class="xg-tel xg-tel--captura">
+                        <img src={p.captura.src} alt={p.captura.alt} width="780" height="1688" loading="lazy" decoding="async" />
+                      </div>
+                    </figure>
+                  )}
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+        <p style="font-size: 13px; text-align: center">{t.ejemplo}</p>
+      </div>
+    </section>
+
+    <!-- 4. TEN EN CUENTA -->
+    <section class="xa-sec" style="padding-top: 0">
+      <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 40px">
+        <div class="xa-head-c">
+          <p class="xa-pill xa-pill--sky">{t.cuenta}</p>
+          <h2 class="xa-display">{t.cuentaTitulo}</h2>
+        </div>
+        <div class="xa-panel xa-panel--mist">
+          <ul class="xg-cuenta">
+            {guia.cuenta.map((x) => (
+              <li>
+                <h3>{x.titulo}</h3>
+                <p>{x.texto}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CIERRE -->
+    <section class="xa-sec" style="background: #578ec9; color: #ffffff">
+      <div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 26px; align-items: center; text-align: center">
+        <h2 class="xa-display">{guia.cierre.titulo}</h2>
+        <p style="font-family: 'Barlow', sans-serif; font-weight: 300; font-size: 24px; line-height: 1.4">{guia.cierre.texto}</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
+          <a href={REGISTRO_URL} class="xa-btn">{t.prueba}</a>
+          <a href={whatsapp} target="_blank" rel="noopener" class="xa-btn xa-btn--light">{t.ayuda}</a>
+        </div>
+        <p style="font-size: 15px"><a href={paginaGiro} style="color: #ffffff; font-weight: 600">{t.verGiro}</a></p>
+      </div>
+    </section>
+  </div>
+</Base>

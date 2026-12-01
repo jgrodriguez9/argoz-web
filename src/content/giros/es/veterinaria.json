@@ -1,0 +1,174 @@
+{
+  "clave": "veterinaria",
+  "orden": 7,
+  "slug": "veterinarias",
+  "nombreMenu": "Veterinarias",
+  "seo": {
+    "metaTitle": "Citas de veterinaria y estética canina por WhatsApp con IA | Argoz",
+    "metaDescription": "Argoz agenda consultas, vacunas, baños y cortes por WhatsApp, guarda la ficha de cada mascota, confirma un día antes y avisa al dueño cuando su mascota ya está lista. 14 días gratis."
+  },
+  "nombre": "Veterinarias",
+  "singular": "veterinaria",
+  "titulo": "Tu veterinaria agenda por WhatsApp y cada cita llega con la ficha de la mascota.",
+  "intro": "Argoz contesta a los dueños, agenda con el veterinario o estilista que corresponde, guarda los datos de cada mascota y le avisa al dueño cuando ya puede pasar por ella.",
+  "whatsapp": "Hola, tengo una veterinaria y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Veterinaria Huellitas",
+    "iniciales": "VH",
+    "quien": "Una dueña pide la esterilización de su perrita y el asistente aparta la cita con sus datos",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hola, quiero agendar la esterilización de mi perrita Canela. Es mestiza, mediana",
+        "hora": "8:20 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "¡Hola! Para Canela tenemos el jueves 26 a las 11:00 am con la Dra. Andrea Luna. ¿A nombre de quién te la aparto?",
+        "hora": "8:21 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Mariana Juárez, sí por favor",
+        "hora": "8:22 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Listo, Mariana: la cita de Canela quedó el jueves 26 a las 11:00 am. Recuerda que necesita 8 horas de ayuno.",
+        "hora": "8:22 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Jueves"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Mariana, ya terminamos con Canela en Veterinaria Huellitas. Ya puedes pasar por Canela cuando gustes.",
+        "hora": "2:10 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Consulta",
+      "titulo": "El teléfono suena con un paciente en la mesa",
+      "texto": "No puedes soltar a la mascota para contestar. El dueño que no recibe respuesta lleva a su perro a otra clínica."
+    },
+    {
+      "etiqueta": "Datos",
+      "titulo": "Cada vez preguntas lo mismo",
+      "texto": "Nombre, raza, tamaño, peso, alergias. Si no queda guardado, el siguiente turno empieza de cero."
+    },
+    {
+      "etiqueta": "Recoger",
+      "titulo": "«¿Ya está listo mi perro?»",
+      "texto": "Los dueños llaman a preguntar cómo va el baño o la cirugía y tu equipo deja lo que está haciendo para contestar."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Cada cita, con su mascota.",
+      "texto": "En la agenda ves al dueño y a la mascota de cada cita. Los servicios duran lo que deben y el baño o el corte cambian según el tamaño.",
+      "puntos": [
+        "Consulta, vacunación, desparasitación, cirugía, estudios o consulta a domicilio",
+        "Duración según tamaño: chico, mediano o grande",
+        "El dueño elige veterinario o estilista, o el primero libre"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/veterinaria-agenda.svg",
+        "alt": "Agenda de Argoz de una veterinaria: las citas del día con el dueño y su mascota"
+      }
+    },
+    {
+      "pill": "Avisa",
+      "titulo": "«Ya está listo», sin que llamen a preguntar.",
+      "texto": "Cuando terminan con la mascota, tu equipo lo marca en la Agenda y al dueño le llega que ya puede pasar por ella. Un día antes de la cita le llega el recordatorio con «Confirmo».",
+      "puntos": [
+        "Recordatorio 24 horas antes con tus indicaciones",
+        "«Te extrañamos» a quien hace tiempo no viene",
+        "Felicitación el día del cumpleaños de la mascota (solo a quien aceptó promociones)"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/veterinaria-mensajes.svg",
+        "alt": "Mensaje automático «Ya está listo» de una veterinaria en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada mascota, con su ficha.",
+      "texto": "Especie, raza, tamaño, fecha de nacimiento, peso, carácter, alergias y última vacuna. El asistente los pregunta y los guarda; tu equipo los ve en cada cita.",
+      "puntos": [
+        "Un dueño puede tener varias mascotas",
+        "Notas de cada cita («Ayuno de 8 horas»)",
+        "Historial de citas de cada mascota"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/veterinaria-ficha.svg",
+        "alt": "Cita de una perrita en Argoz con su especie, raza, tamaño y la nota de ayuno"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a cada dueño, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para veterinarias. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "24 horas antes",
+        "titulo": "Recordatorio",
+        "texto": "Hola Karina, te recordamos tu cita en Veterinaria Huellitas el jueves 26 de noviembre a las 10:00 am. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiarla"
+        ]
+      },
+      {
+        "cuando": "Cuando marcas «Listo»",
+        "titulo": "Ya está listo",
+        "texto": "Hola Óscar, ya terminamos con Max en Veterinaria Huellitas. Ya puedes pasar por Max cuando gustes."
+      },
+      {
+        "cuando": "Si hace tiempo no viene",
+        "titulo": "Te extrañamos",
+        "texto": "Hola Teresa, ya pasaron unas semanas desde la última visita de tu mascota a Veterinaria Huellitas. ¿Le apartamos otra cita para limpieza dental?",
+        "botones": [
+          "Sí, quiero agendar"
+        ]
+      },
+      {
+        "cuando": "El día de su cumpleaños",
+        "titulo": "Feliz cumpleaños",
+        "texto": "Hola Arturo, ¡hoy es el cumpleaños de Bruno! Muchas felicidades de parte de todo el equipo de Veterinaria Huellitas. Si quieres festejarlo con una visita, contéstanos por aquí.",
+        "botones": [
+          "Quiero agendar"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Sirve para estética canina o guardería?",
+      "r": "Sí. Al darte de alta eliges veterinaria, estética canina y felina, o guardería y adiestramiento. Cada uno arranca con sus servicios; el baño y el corte cambian de duración según el tamaño."
+    },
+    {
+      "p": "¿El asistente da diagnósticos?",
+      "r": "No. Agenda, guarda los datos de la mascota y contesta lo que tú le das (precios, horarios, ubicación). Lo que no sabe te lo pasa."
+    },
+    {
+      "p": "¿Puedo hacer consultas a domicilio?",
+      "r": "Sí. La consulta a domicilio ya viene en la veterinaria: el asistente pide la dirección al agendar y deja tiempo de traslado entre visitas."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que cada dueño regrese, y su mascota también.",
+    "texto": "Pruébalo 14 días gratis con tu veterinaria. Si en ese tiempo no llena tu agenda ni te ahorra tiempo, no continúas y no pagas nada."
+  }
+}

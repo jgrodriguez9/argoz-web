@@ -1,0 +1,45 @@
+{
+  "id": "paquetes",
+  "orden": 8,
+  "grupo": "organiza",
+  "slug": "paquetes-de-sesiones",
+  "icono": "M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10",
+  "estado": "pronto",
+  "nombre": "Paquetes de sesiones",
+  "corto": "Lleva la cuenta de las sesiones que quedan",
+  "largo": "Vende paquetes de 5 o 10 sesiones. Cada visita descuenta una y el cliente sabe cuántas le quedan.",
+  "seo": {
+    "metaTitle": "Paquetes de sesiones | Argoz",
+    "metaDescription": "Vende paquetes de 5 o 10 sesiones. Cada visita descuenta una y el cliente sabe cuántas le quedan. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Paquetes de sesiones que se llevan la cuenta solos.",
+  "beneficios": [
+    {
+      "titulo": "Vende 5 o 10 sesiones",
+      "texto": "Cada servicio puede tener su paquete, con su precio y su número de sesiones."
+    },
+    {
+      "titulo": "Cada visita descuenta una",
+      "texto": "Al terminar la cita se descuenta la sesión. Nadie lleva la cuenta en una libreta."
+    },
+    {
+      "titulo": "El cliente sabe cuántas le quedan",
+      "texto": "Tu cliente recibe el aviso de sus sesiones restantes, y tú ves quién está por terminar su paquete."
+    }
+  ],
+  "incluye": [
+    "El asistente ofrece el paquete cuando el cliente lo pide",
+    "Lista de paquetes por pagar y por terminar",
+    "Venta para el cliente o para otra persona",
+    "Se suma a tu plan sin costo extra"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/paquetes.svg",
+    "alt": "Pantalla de Argoz: Paquetes de sesiones"
+  },
+  "giros": [
+    "salones",
+    "consultorio",
+    "clases"
+  ]
+}

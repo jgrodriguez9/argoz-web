@@ -1,0 +1,46 @@
+{
+  "id": "anuncios",
+  "orden": 12,
+  "grupo": "crece",
+  "slug": "ad-sources",
+  "icono": "M3 11v2a2 2 0 0 0 2 2h2l6 4V5L7 9H5a2 2 0 0 0-2 2zM17 9a4 4 0 0 1 0 6",
+  "estado": "pronto",
+  "nombre": "Where they come from",
+  "corto": "Which ad brings you clients",
+  "largo": "You know which Facebook or Instagram ad brought you each client, how many booked and how much they spent.",
+  "seo": {
+    "metaTitle": "Where they come from | Argoz",
+    "metaDescription": "You know which Facebook or Instagram ad brought you each client, how many booked and how much they spent. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Know which ad brings clients who actually book.",
+  "beneficios": [
+    {
+      "titulo": "Where each client came from",
+      "texto": "In the chat you see which Facebook or Instagram ad they saw before writing to you."
+    },
+    {
+      "titulo": "Measure what matters",
+      "texto": "For each ad: how many wrote, how many booked and how much they spent."
+    },
+    {
+      "titulo": "No ad account connection",
+      "texto": "It works with any ad that opens WhatsApp, with no extra permissions."
+    }
+  ],
+  "incluye": [
+    "Filter by ad in Clients",
+    "One row per ad in Insights",
+    "The assistant knows which promotion they mean",
+    "Joins your plan at no extra cost"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/anuncios.svg",
+    "alt": "Argoz screen: Where they come from"
+  },
+  "giros": [
+    "salones",
+    "tiendas",
+    "eventos",
+    "tours"
+  ]
+}

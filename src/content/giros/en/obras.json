@@ -1,0 +1,175 @@
+{
+  "clave": "obras",
+  "orden": 13,
+  "slug": "projects",
+  "nombreMenu": "Projects & construction",
+  "seo": {
+    "metaTitle": "Site Visits, Quotes and Project Updates on WhatsApp with AI | Argoz",
+    "metaDescription": "Argoz books the site visit or video call on WhatsApp, follows up on the quote and tells the client how their project is going until handover. For pools, construction, remodeling, solar panels and more. 14 days free."
+  },
+  "nombre": "Projects & construction",
+  "singular": "business",
+  "titulo": "From the first visit to handover, with the client in the loop.",
+  "intro": "Argoz books the diagnosis visit or video call, asks for photos of the site, follows the quote until the client decides and tells them how their project is going every time your team writes an update.",
+  "whatsapp": "Hi, I run a projects or construction business and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Azul Profundo Albercas",
+    "iniciales": "AP",
+    "quien": "A client asks for a pool quote and the assistant books the visit",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, I’d like a quote for a pool at my house",
+        "hora": "6:50 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi, happy to help. To quote, we first do a one-hour diagnosis visit at your home, or a 30-minute video call. If you have photos of the yard, send them here. Which do you prefer and what day works?",
+        "hora": "6:50 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "The visit, Thursday morning. It’s at Calle 21 #340, Montebello",
+        "hora": "6:53 pm"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Eduardo, your visit with Azul Profundo Albercas is set for Thursday, November 26 at 10:00 am, at Calle 21 #340, Montebello. If you need to change it, reply to this message.",
+        "hora": "6:53 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "3 weeks later"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Eduardo, here’s how your project with Azul Profundo Albercas is going: we finished the excavation and tomorrow we pour the floor slab. Any questions, reply here.",
+        "hora": "5:30 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Visits",
+      "titulo": "You go to quote without knowing what’s there",
+      "texto": "Without photos or measurements, the first visit is spent seeing what a video call could have solved."
+    },
+    {
+      "etiqueta": "Quotes",
+      "titulo": "Big estimates that go cold",
+      "texto": "A project takes thought. If nobody follows up, the quote expires and the client goes with whoever did write back."
+    },
+    {
+      "etiqueta": "Updates",
+      "titulo": "“How is my project going?”, every day",
+      "texto": "A client who doesn’t know how it’s going worries and calls. A timely update builds trust and saves you the call."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "On-site visit or video call, with photos beforehand.",
+      "texto": "The assistant books the diagnosis visit at the client’s address or a video call, and asks for photos of the site once. It leaves 30 minutes of travel between visits.",
+      "puntos": [
+        "Diagnosis visit, video call, measurements and site review",
+        "Monday to Friday 9:00 am to 6:00 pm, Saturdays 9:00 am to 2:00 pm",
+        "Reminder 24 hours before with “Confirm”"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/obras-agenda.svg",
+        "alt": "Argoz calendar for a pool business: diagnosis visits and reviews"
+      }
+    },
+    {
+      "pill": "Updates",
+      "titulo": "“How your project is going”, every time you write an update.",
+      "texto": "Your team writes on the card how the work is going and the client receives it on WhatsApp. Before work starts, the client gets the quote with its total, valid 15 days, with follow-up at 3, 7 and 14 days.",
+      "puntos": [
+        "Updates from the start of the work until handover",
+        "“Did you review your quote?”, never after it expires",
+        "Yearly maintenance with “Almost time” (pools and solar panels)"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/obras-mensajes.svg",
+        "alt": "Automatic “How your project is going” message for a pool business in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every project, and its stage.",
+      "texto": "The visit shows the address, notes and the photos the client sent. Stages show who you visited, who you quoted, who paid a deposit and which projects are underway.",
+      "puntos": [
+        "Stages: visit booked, quoted, deposit paid, in progress, delivered",
+        "WhatsApp conversation history in one place",
+        "Import your clients from a CSV file"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/obras-ficha.svg",
+        "alt": "A diagnosis visit in Argoz with the client’s address and notes"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your client receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for projects and construction (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "When you send the quote",
+        "titulo": "Your quote",
+        "texto": "Hi Eduardo, here is your quote COT-0007 from Azul Profundo Albercas: Concrete pool 6 × 3 m ($285,000); Pump and filter ($32,000). Total: $317,000, valid until Friday, December 11. If you have questions or want to accept it, reply here.",
+        "botones": [
+          "I accept",
+          "I have questions"
+        ]
+      },
+      {
+        "cuando": "Days later",
+        "titulo": "Did you review your quote?",
+        "texto": "Hi Eduardo, a reminder that your quote COT-0007 from Azul Profundo Albercas for $317,000 expires on Friday, December 11. If you have questions, reply to this message.",
+        "botones": [
+          "I accept",
+          "I have questions"
+        ]
+      },
+      {
+        "cuando": "When you write an update",
+        "titulo": "How your project is going",
+        "texto": "Hi Eduardo, here’s how your project with Azul Profundo Albercas is going: we finished the excavation and tomorrow we pour the floor slab. Any questions, reply here."
+      },
+      {
+        "cuando": "When it’s due",
+        "titulo": "Almost time",
+        "texto": "Hi Claudia, according to our records your last pool maintenance at Azul Profundo Albercas was on December 2, 2025 and it’s due again. If you’d like to book, reply to this message.",
+        "botones": [
+          "Book"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "What kind of projects does it work for?",
+      "r": "When you sign up you choose pools, construction, remodeling, solar panels, carpentry and kitchens, or ironwork. Each starts with its visits and services."
+    },
+    {
+      "p": "Does the assistant quote prices?",
+      "r": "Not by default: for projects it comes off, because the price depends on the visit. Your team builds the quote from the client’s card."
+    },
+    {
+      "p": "How do updates reach the client?",
+      "r": "Your team writes the update on the client’s card and it arrives on WhatsApp as “How your project is going”. It works from the start of the work until handover."
+    },
+    {
+      "p": "Do I keep my same WhatsApp number?",
+      "r": "Yes. You keep your number and can keep replying from your phone. When you write, the assistant steps aside."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "Every client knows how their project is going.",
+    "texto": "Try it free for 14 days with your business. If it doesn’t organize your visits or help you close quotes, you don’t continue and you pay nothing."
+  }
+}

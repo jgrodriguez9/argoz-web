@@ -1,0 +1,48 @@
+{
+  "id": "por-atender",
+  "orden": 11,
+  "grupo": "crece",
+  "slug": "follow-ups",
+  "icono": "M12 11a4 4 0 1 0 0-8a4 4 0 0 0 0 8zM4 21a8 8 0 0 1 12-6.9M16 19l2 2 4-4",
+  "nombre": "Clients to follow up",
+  "corto": "Who to message every morning",
+  "largo": "Every morning, the list of who to message: who didn’t show up, who hasn’t come in a while and who asked without booking.",
+  "anclaInicio": "a-quien-escribir",
+  "anclaTexto": "See the list",
+  "seo": {
+    "metaTitle": "Clients to follow up | Argoz",
+    "metaDescription": "Every morning, the list of who to message: who didn’t show up, who hasn’t come in a while and who asked without booking. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Every morning, the list of who to message.",
+  "beneficios": [
+    {
+      "titulo": "It builds itself",
+      "texto": "Argoz checks your chats and your calendar and gathers who is worth messaging today, by group."
+    },
+    {
+      "titulo": "One click to message them",
+      "texto": "Each client comes with a suggested message with their details. You review it and send it."
+    },
+    {
+      "titulo": "Clients who come back",
+      "texto": "It flags who hasn’t come in a while, based on what’s normal for your industry."
+    }
+  ],
+  "incluye": [
+    "Wrote to you and nobody answered",
+    "Appointments to confirm",
+    "Didn’t show up",
+    "Haven’t come in a while",
+    "Asked and didn’t book"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/por-atender.svg",
+    "alt": "Argoz screen: Clients to follow up"
+  },
+  "giros": [
+    "salones",
+    "consultorio",
+    "veterinaria",
+    "taller"
+  ]
+}

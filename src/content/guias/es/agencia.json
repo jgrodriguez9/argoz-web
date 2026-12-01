@@ -1,0 +1,132 @@
+{
+  "clave": "agencia",
+  "listo": {
+    "titulo": "Tu agencia ya viene configurada.",
+    "intro": "Al darte de alta eliges tu especialidad y Argoz arma todo con lo más común. Tú solo revisas y cambias lo tuyo.",
+    "viene": [
+      "Los servicios de tu especialidad: asesoría inicial, sesiones, revisiones y entregas",
+      "Cotización por paquetes con vigencia de 15 días",
+      "Seguimiento de la cotización a los 3, 7 y 14 días",
+      "Horario de lunes a viernes de 9:00 am a 6:00 pm",
+      "«Ya está lista tu entrega» con su enlace, para avisar cuando la subes",
+      "Etapas: asesoría agendada, propuesta enviada, cliente"
+    ],
+    "haces": [
+      "Poner tus paquetes y lo que incluye cada uno",
+      "Ajustar servicios y horario",
+      "Conectar tu WhatsApp",
+      "Invitar a tu equipo"
+    ],
+    "tiempo": "Unos 20 minutos."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Primeros pasos con Argoz para agencias y despachos",
+      "metaDescription": "Qué ya viene configurado para tu agencia, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+    },
+    "titulo": "Tu agencia en Argoz, paso a paso.",
+    "intro": "Casi todo ya viene listo. Estos son los pasos para dejarla a tu medida y empezar a agendar asesorías por WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Da de alta tu agencia",
+        "texto": "Crea tu cuenta, escribe el nombre como te conocen tus clientes, elige «Agencias y despachos» y tu especialidad.",
+        "puntos": [
+          "Contabilidad, legal, marketing, fotografía o seguros",
+          "Dinos cuántas personas atienden clientes",
+          "Si tienes página web, ponla: tu asistente la lee y aprende de tu agencia"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/agencia-alta.svg",
+          "alt": "Alta de una agencia en Argoz: especialidad y cuántas personas"
+        }
+      },
+      {
+        "titulo": "Ajusta servicios y paquetes",
+        "texto": "En Mi negocio revisas tus servicios con su duración y si son en oficina o por videollamada, y armas tus paquetes con lo que incluye cada uno.",
+        "puntos": [
+          "Vigencia de tus cotizaciones",
+          "Horario de atención",
+          "Reglas: anticipación mínima y hasta cuándo se cancela"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/agencia-negocio.svg",
+          "alt": "Mi negocio en Argoz: los servicios de un estudio de fotografía"
+        }
+      },
+      {
+        "titulo": "Cuéntale a tu asistente lo que debe saber",
+        "texto": "En Asistente le dices lo que tus clientes preguntan: cómo trabajas, qué incluye cada paquete, formas de pago, tiempos de entrega. Lo que no sepa, no lo inventa: le dice al cliente que en un momento le contesta alguien y te pasa la conversación.",
+        "puntos": [
+          "Prueba tu asistente ahí mismo, escribiéndole como si fueras cliente",
+          "Elige si da precios o solo agenda la asesoría"
+        ]
+      },
+      {
+        "titulo": "Conecta tu WhatsApp",
+        "texto": "Entras con tu Facebook y eliges el número de tu agencia. Tarda un par de minutos y no necesitas códigos ni configuraciones.",
+        "puntos": [
+          "Puede ser un número nuevo o el que ya usas en la app de WhatsApp Business",
+          "Meta te pide una tarjeta para cobrarte los mensajes (ver «Ten en cuenta»)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/agencia-whatsapp.svg",
+          "alt": "Pantalla para conectar el WhatsApp de la agencia en Argoz"
+        }
+      },
+      {
+        "titulo": "Revisa tus mensajes automáticos",
+        "texto": "En Mensajes están la confirmación, el recordatorio, la cotización con su seguimiento y «Ya está lista tu entrega». Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
+        "puntos": [
+          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "También puedes crear los tuyos por etapa del cliente"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/agencia-mensajes.svg",
+          "alt": "Mensaje automático «Tu cotización» en Argoz"
+        }
+      },
+      {
+        "titulo": "Invita a tu equipo y trae a tus clientes",
+        "texto": "En Equipo invitas a quien atiende (hasta 5 accesos) para que vea su agenda y conteste. En Clientes puedes importar tus contactos desde un archivo CSV."
+      },
+      {
+        "titulo": "Pruébalo como cliente",
+        "texto": "Desde otro celular, escríbele a tu agencia y pide una asesoría. Vas a ver la cita en tu agenda y la conversación en Conversaciones. Después manda una cotización de prueba para ver cómo le llega al cliente."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta te pide una tarjeta",
+        "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
+      },
+      {
+        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
+      },
+      {
+        "titulo": "WhatsApp revisa los textos automáticos",
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+      },
+      {
+        "titulo": "Tu mismo número",
+        "texto": "Si ya usas la app de WhatsApp Business en tu celular, ese número sigue funcionando ahí y puedes contestar tú cuando quieras: el asistente se hace a un lado. Si ya tienes WhatsApp API con otro proveedor, elige tu cuenta existente para no perder tus plantillas."
+      },
+      {
+        "titulo": "El seguimiento se detiene solo",
+        "texto": "Cuando el cliente acepta la cotización, Argoz deja de mandarle recordatorios, y nunca le escribe después de que vence. Así no le insistes a quien ya decidió."
+      },
+      {
+        "titulo": "Promociones, solo a quien aceptó",
+        "texto": "Los avisos de cada cita, reserva o pedido le llegan a todos. Lo que vende (ofertas, temporadas, regresa pronto) solo le llega a quien aceptó recibir promociones, y eso queda en su ficha."
+      },
+      {
+        "titulo": "14 días gratis, sin tarjeta",
+        "texto": "Tu asistente incluye 1,500 respuestas al mes y hasta 5 accesos para tu equipo. Si en la prueba no te sirve, no continúas y no pagas nada."
+      }
+    ],
+    "cierre": {
+      "titulo": "Con esto tu agencia ya agenda asesorías por WhatsApp.",
+      "texto": "Si te atoras en algún paso, escríbenos y te ayudamos a dejarla lista."
+    }
+  }
+}

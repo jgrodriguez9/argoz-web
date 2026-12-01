@@ -1,0 +1,168 @@
+{
+  "clave": "eventos",
+  "orden": 11,
+  "slug": "eventos",
+  "nombreMenu": "Eventos",
+  "seo": {
+    "metaTitle": "Fechas, paquetes y anticipos por WhatsApp con IA para salones de eventos | Argoz",
+    "metaDescription": "Argoz contesta por WhatsApp a quien pregunta por una fecha en tu salón o jardín, cotiza paquetes por invitado, pide el anticipo, recuerda el saldo y confirma los detalles un mes antes. 14 días gratis."
+  },
+  "nombre": "Eventos",
+  "singular": "salón",
+  "titulo": "Cada fecha, apartada con su anticipo y sin dobles reservas.",
+  "intro": "Argoz contesta a quien pregunta por una fecha, revisa qué salón está libre, cotiza tus paquetes por invitado, pide el anticipo, recuerda el saldo y un mes antes confirma invitados, menú y horario.",
+  "whatsapp": "Hola, tengo un salón de eventos y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Jardín Los Almendros",
+    "iniciales": "JA",
+    "quien": "Una novia pregunta por una fecha y el asistente propone apartarla",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hola, ¿tienen libre el sábado 12 de diciembre para una boda de 150 personas?",
+        "hora": "8:40 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hola, felicidades. Ese sábado tenemos libre el Jardín principal, con cupo para 200 invitados. Te propongo apartarlo para tu boda; en un momento el equipo te confirma y te comparte la cotización y el anticipo.",
+        "hora": "8:40 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Perfecto, gracias",
+        "hora": "8:42 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Jueves"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Fernanda, te compartimos tu cotización COT-0031 de Jardín Los Almendros: 150 × Paquete Jardín ($103,500). Total: $103,500, vigente hasta el viernes 11 de diciembre. Si tienes dudas o la quieres aceptar, contéstanos por aquí.",
+        "hora": "10:15 am"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Fernanda, para apartar tu evento del sábado 12 de diciembre en Jardín Los Almendros te pedimos un anticipo de $20,000. Por transferencia o en efectivo en el jardín. Cuando pagues, mándanos tu comprobante por aquí.",
+        "hora": "10:32 am"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Fechas",
+      "titulo": "«¿Tienen el sábado?», a las 11 de la noche",
+      "texto": "Quien organiza una boda o unos XV años pregunta en varios lugares. Si contestas al otro día, ya apartó en otro lado."
+    },
+    {
+      "etiqueta": "Anticipos",
+      "titulo": "Fechas «apartadas» que nunca pagaron",
+      "texto": "Le guardas el sábado a alguien que no manda el anticipo, y mientras tanto le dices que no a otro cliente."
+    },
+    {
+      "etiqueta": "Detalles",
+      "titulo": "El número de invitados, una semana antes",
+      "texto": "Sin un aviso a tiempo, los detalles del menú y los invitados llegan tarde y todo se resuelve con prisa."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Fechas",
+      "titulo": "Cada salón, con su cupo y su calendario.",
+      "texto": "Das de alta tus salones o jardines con cuántos invitados caben. El asistente revisa qué está libre ese día y propone apartarlo; tu equipo confirma.",
+      "puntos": [
+        "Bodas, XV años, fiestas infantiles, bautizos y eventos de empresa",
+        "Visitas al salón y degustaciones de menú, con su hora",
+        "Se aparta con al menos 7 días y hasta 18 meses de anticipación"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/eventos-agenda.svg",
+        "alt": "Clientes de un jardín de eventos en Argoz, cada uno con la fecha de su evento"
+      }
+    },
+    {
+      "pill": "Cobra",
+      "titulo": "Cotización, anticipo y saldo, cada uno a tiempo.",
+      "texto": "La cotización sale con tus paquetes por invitado. Al apartar, le llega cuánto es el anticipo y cómo pagar; si no paga en 5 días, la fecha se libera. Antes de que venza el saldo, se lo recuerda.",
+      "puntos": [
+        "Paquetes por invitado con lo que incluye cada uno",
+        "Cotización vigente 15 días, con seguimiento a los 3, 7 y 14 días",
+        "«Te recordamos el pago» 3 días antes de que venza el saldo"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/eventos-mensajes.svg",
+        "alt": "Mensaje automático «Falta un mes» de un jardín de eventos en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada evento, con sus detalles.",
+      "texto": "En el evento ves el salón, los invitados, el paquete y las notas. Un mes antes, al cliente le llega «Falta un mes» para confirmar invitados, menú y horario.",
+      "puntos": [
+        "Etapas: cotizado, fecha apartada, evento realizado",
+        "Recordatorio 72 horas antes con «Confirmo»",
+        "Atiende en inglés a quien escribe en inglés"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/eventos-ficha.svg",
+        "alt": "Detalle de un evento en Argoz con el salón, los invitados y las notas"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para salones y jardines de eventos. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "Al apartar la fecha",
+        "titulo": "Pide el anticipo",
+        "texto": "Hola Fernanda, para apartar tu evento del sábado 12 de diciembre en Jardín Los Almendros te pedimos un anticipo de $20,000. Por transferencia o en efectivo en el jardín. Cuando pagues, mándanos tu comprobante por aquí."
+      },
+      {
+        "cuando": "Un mes antes",
+        "titulo": "Falta un mes",
+        "texto": "Hola Ricardo, falta un mes para tu XV años del sábado 9 de enero en Jardín Los Almendros. Confirmemos los detalles: número final de invitados, menú y horario. Contéstanos por aquí."
+      },
+      {
+        "cuando": "Antes de que venza el saldo",
+        "titulo": "Te recordamos el pago",
+        "texto": "Hola Fernanda, te recordamos el pago de tu boda en Jardín Los Almendros: $83,500, antes del sábado 5 de diciembre. Cómo pagar: por transferencia o en efectivo en el jardín. Mándanos tu comprobante por aquí."
+      },
+      {
+        "cuando": "72 horas antes",
+        "titulo": "Recordatorio",
+        "texto": "Hola Fernanda, te recordamos tu evento en Jardín Los Almendros el sábado 12 de diciembre a las 5:00 pm. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiarlo"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Sirve si tengo varios salones o jardines?",
+      "r": "Sí. Das de alta cada espacio con cuántos invitados caben, y el asistente solo ofrece los que están libres ese día y donde cabe el evento."
+    },
+    {
+      "p": "¿El asistente aparta la fecha solo?",
+      "r": "No: propone la fecha y tu equipo la confirma desde Hoy. Tampoco mueve ni cancela eventos; eso lo ve tu equipo."
+    },
+    {
+      "p": "¿Da precios?",
+      "r": "No por defecto: en eventos viene apagado, porque el precio depende del paquete y de los invitados. Tu equipo manda la cotización con tus paquetes por invitado."
+    },
+    {
+      "p": "¿Qué pasa si no pagan el anticipo?",
+      "r": "El evento queda por confirmar hasta que marcas «Anticipo recibido». Si en 5 días no llega, la fecha se libera para otro cliente."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que ningún sábado se quede vacío por contestar tarde.",
+    "texto": "Pruébalo 14 días gratis con tu salón o jardín. Si en ese tiempo no te ayuda a apartar fechas ni a cobrar anticipos, no continúas y no pagas nada."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "tablet",
+  "orden": 10,
+  "grupo": "organiza",
+  "slug": "front-desk-tablet",
+  "icono": "M6 3h12v18H6zM11 18h2",
+  "nombre": "Front-desk tablet",
+  "corto": "Today’s calendar, with a PIN",
+  "largo": "The day’s calendar at the front desk, with a PIN and no client phone numbers on screen: your team marks who arrived.",
+  "seo": {
+    "metaTitle": "Front-desk tablet | Argoz",
+    "metaDescription": "The day’s calendar at the front desk, with a PIN and no client phone numbers on screen: your team marks who arrived. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Today’s calendar at the front desk, with a PIN.",
+  "beneficios": [
+    {
+      "titulo": "For whoever greets the client",
+      "texto": "The tablet only shows today’s appointments, with big buttons to mark who arrived."
+    },
+    {
+      "titulo": "No phone numbers on screen",
+      "texto": "The front-desk screen doesn’t show your clients’ contact details."
+    },
+    {
+      "titulo": "Everything is logged",
+      "texto": "Each change saves who marked it and at what time."
+    }
+  ],
+  "incluye": [
+    "“Arrived”, “No-show” and “Finished” buttons",
+    "4-digit PIN per person",
+    "Doesn’t use up your team logins",
+    "Works on any tablet with a browser"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/tablet.svg",
+    "alt": "Argoz screen: Front-desk tablet"
+  },
+  "giros": [
+    "restaurante",
+    "salones",
+    "clases",
+    "consultorio"
+  ]
+}

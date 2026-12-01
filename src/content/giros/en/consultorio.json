@@ -1,0 +1,171 @@
+{
+  "clave": "consultorio",
+  "orden": 2,
+  "slug": "clinics",
+  "nombreMenu": "Clinics & practices",
+  "seo": {
+    "metaTitle": "Clinic Appointments on WhatsApp with AI | Argoz",
+    "metaDescription": "Argoz books your patients on WhatsApp with the right professional and service, confirms the day before, asks how they feel after the visit and flags emergencies. 14 days free."
+  },
+  "nombre": "Clinics & practices",
+  "singular": "clinic",
+  "titulo": "Your clinic books on WhatsApp while you see your patient.",
+  "intro": "Argoz replies politely, books with the right professional and service, confirms the day before and, if someone cancels, you find out in time to give the slot to another patient.",
+  "whatsapp": "Hi, I have a clinic and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Clínica Dental Sonrisa",
+    "iniciales": "CD",
+    "quien": "A patient writes with a toothache and the assistant offers the first emergency slot",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Good afternoon, I’ve had a bad toothache since yesterday. Can you see me today?",
+        "hora": "3:05 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Sorry to hear that. Today we have an emergency slot at 5:00 pm with Dr. Elena Márquez. Shall I book it for you?",
+        "hora": "3:05 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Yes, please. Héctor Salinas",
+        "hora": "3:06 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Done, Héctor: your dental emergency appointment is today at 5:00 pm. Please arrive 10 minutes early with your ID.",
+        "hora": "3:06 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Later that day"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Héctor, how have you been feeling since your dental emergency appointment today at Clínica Dental Sonrisa? If you have any questions or discomfort, reply here.",
+        "hora": "7:00 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "In session",
+      "titulo": "Nobody answers while you are with a patient",
+      "texto": "The phone and WhatsApp ring right when you are with a patient. Whoever doesn’t get an answer looks for another clinic."
+    },
+    {
+      "etiqueta": "No-shows",
+      "titulo": "A missed appointment is a lost hour",
+      "texto": "Without confirming the day before, you discover the gap when there is no time left to give it to anyone else."
+    },
+    {
+      "etiqueta": "Follow-up",
+      "titulo": "After the visit, nobody asks how they are doing",
+      "texto": "The patient who felt discomfort doesn’t write again. And whoever was due for a cleaning or check-up forgets."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "Every appointment, with its professional and its service.",
+      "texto": "You add each doctor, dentist or therapist and their services with their length. The assistant books only within your hours, with prep time between patients.",
+      "puntos": [
+        "Split hours: morning and afternoon, plus Saturday mornings",
+        "In-person or online visits with their video call link",
+        "It asks whether the appointment is for the person writing or someone else, and if it is their first time"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/consultorio-agenda.svg",
+        "alt": "Argoz calendar for a dental clinic: the day’s appointments with each dentist"
+      }
+    },
+    {
+      "pill": "Reminders",
+      "titulo": "Confirm the day before and ask how they felt.",
+      "texto": "The reminder arrives with “Confirm” or “I need to change it”. After the visit it asks how they have been feeling: if something isn’t right, you find out on WhatsApp, not in a review.",
+      "puntos": [
+        "Reminder 24 hours before with your instructions (ID, previous tests)",
+        "“How have you been feeling?” 2 hours after the appointment ends",
+        "“Almost time” for cleanings every 6 months or braces adjustments every month"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/consultorio-mensajes.svg",
+        "alt": "Automatic “How have you been feeling?” message for a clinic in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every patient, with their file.",
+      "texto": "Their appointments, stage, date of birth and allergies in one place. It hands emergencies to you right away; it never gives a diagnosis.",
+      "puntos": [
+        "It addresses your patients formally",
+        "For a life-threatening emergency it tells them to call 911 and hands you the conversation",
+        "Internal notes only your team sees"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/consultorio-ficha.svg",
+        "alt": "A patient’s card in Argoz with their dental emergency appointment"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your patient receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for clinics (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "When booked in the app",
+        "titulo": "Confirmation",
+        "texto": "Hi Lucía, your appointment at Clínica Dental Sonrisa is set for Thursday, November 26 at 9:00 am. If you need to change it, reply to this message."
+      },
+      {
+        "cuando": "24 hours before",
+        "titulo": "Reminder",
+        "texto": "Hi Lucía, this is a reminder of your appointment at Clínica Dental Sonrisa on Thursday, November 26 at 9:00 am. Please arrive 10 minutes early with your ID. Can you confirm?",
+        "botones": [
+          "Confirm",
+          "I need to change it"
+        ]
+      },
+      {
+        "cuando": "2 hours after",
+        "titulo": "How have you been feeling?",
+        "texto": "Hi Alberto, how have you been feeling since your root canal appointment on Thursday, November 26 at Clínica Dental Sonrisa? If you have any questions or discomfort, reply here."
+      },
+      {
+        "cuando": "When it’s due",
+        "titulo": "Almost time",
+        "texto": "Hi Lucía, according to our records your last dental cleaning at Clínica Dental Sonrisa was on Thursday, May 28 and you are due again. If you want to book, reply to this message.",
+        "botones": [
+          "Book"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it work for doctors, psychologists or nutritionists?",
+      "r": "Yes. When you sign up you choose your type: general practitioner or specialist, dentist, psychology and therapy, nutrition, physical therapy, aesthetic medicine or podiatry. Each starts with its most common services."
+    },
+    {
+      "p": "Does the assistant diagnose or recommend medication?",
+      "r": "No. It books, confirms and answers what you give it (location, prices, how to prepare). If they describe a life-threatening emergency, it tells them to call 911 or go to the ER and hands you the conversation."
+    },
+    {
+      "p": "Can I offer online visits?",
+      "r": "Yes. Mark the service as online and add your video call link; it goes out in the confirmation and the reminder."
+    },
+    {
+      "p": "Can I ask for a deposit?",
+      "r": "Yes, per service. The appointment stays pending until you mark the payment as received, and the patient gets the payment details."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "Don’t lose a slot in your calendar to an unanswered message.",
+    "texto": "Try it free for 14 days with your clinic. If it doesn’t fill your calendar or save you time, you don’t continue and you pay nothing."
+  }
+}

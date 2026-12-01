@@ -1,0 +1,11 @@
+---
+import FuncionPage from '@/components/funciones/FuncionPage.astro';
+import { getFunciones } from '@/lib/contenido';
+
+export async function getStaticPaths() {
+  return (await getFunciones('es')).map((x) => ({ params: { funcion: x.slug }, props: { clave: x.id } }));
+}
+const { clave } = Astro.props;
+---
+
+<FuncionPage funcion={clave} locale="es" />

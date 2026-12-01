@@ -1,0 +1,251 @@
+---
+/**
+ * Página de una función (/funciones/<funcion>/ y /en/features/<funcion>/). A ella
+ * llevan el menú «Funciones», las tarjetas de «Todo incluido» del inicio y el pie.
+ * Todo el contenido sale de la colección funciones (src/content/funciones).
+ */
+import type { Locale } from '@/lib/tipos';
+import { alternatesFuncion, getFuncion, getFunciones, getGiros, getGruposFunciones, getSitio } from '@/lib/contenido';
+import { ancla, rutaFuncion, rutaGiro } from '@/lib/i18n';
+import Base from '@/layouts/Base.astro';
+import '@/styles/landing.css';
+import '@/styles/giro.css';
+import '@/styles/funcion.css';
+
+interface Props {
+  /** Id de la función: el nombre de su archivo en src/content/funciones/<idioma>/. */
+  funcion: string;
+  locale: Locale;
+}
+const { funcion, locale } = Astro.props;
+const [sitio, f, todas, grupos, girosTodos, alternates] = await Promise.all([
+  getSitio(locale),
+  getFuncion(funcion, locale),
+  getFunciones(locale),
+  getGruposFunciones(locale),
+  getGiros(locale),
+  alternatesFuncion(funcion),
+]);
+const grupo = grupos.find((g) => g.id === f.grupo)!;
+const giros = f.giros.map((clave) => girosTodos.find((g) => g.clave === clave)).filter((g) => !!g);
+const otras = todas.filter((x) => x.id !== f.id && x.grupo === f.grupo);
+const es = locale === 'es';
+const t = es
+  ? {
+      funciones: 'Funciones',
+      prueba: 'Pruébalo gratis por 14 días',
+      escribenos: 'Escríbenos por WhatsApp',
+      confianza: 'No te pedimos tarjeta para iniciar · Cancela cuando quieras · Listo en minutos',
+      porQue: 'Qué ganas',
+      incluye: 'Qué incluye',
+      incluyeTitulo: 'Todo esto ya viene en tu plan.',
+      verInicio: 'Verlo en detalle',
+      giros: 'Por giro',
+      girosTitulo: 'Ya viene armado para tu negocio.',
+      girosTexto: 'Así se usa en los giros donde más se aprovecha.',
+      todosGiros: 'Ver todos los giros',
+      mas: 'Más funciones para',
+      precio: 'Un solo plan',
+      precioTitulo: '3,000 MXN al mes, más IVA.',
+      precioTexto: 'Todo incluido: asistente de IA con 1,500 respuestas al mes, agenda, clientes, mensajes automáticos, estadísticas y hasta 5 accesos para tu equipo. También puedes pagar cada 6 meses o al año con descuento.',
+      verPrecios: 'Ver planes y precios',
+      cierre: 'Pruébalo con tu propio WhatsApp.',
+      cierreTexto: '14 días gratis, sin tarjeta. Si no te sirve, no continúas y no pagas nada.',
+      crear: 'Crear mi cuenta',
+      textoWhatsapp: `Hola, quiero saber más de «${f.nombre}» en Argoz.`,
+      provisional: 'Imagen provisional.',
+    }
+  : {
+      funciones: 'Features',
+      prueba: 'Start your free 14-day trial',
+      escribenos: 'Message us on WhatsApp',
+      confianza: 'No card needed to start · Cancel anytime · Ready in minutes',
+      porQue: 'What you get',
+      incluye: 'What’s included',
+      incluyeTitulo: 'All of this is already in your plan.',
+      verInicio: 'See it in detail',
+      giros: 'By industry',
+      girosTitulo: 'Already set up for your business.',
+      girosTexto: 'How it works in the industries that use it the most.',
+      todosGiros: 'See all industries',
+      mas: 'More features to',
+      precio: 'One plan',
+      precioTitulo: '3,000 MXN a month, plus VAT.',
+      precioTexto: 'Everything included: AI assistant with 1,500 replies a month, calendar, clients, automated messages, insights and up to 5 team logins. You can also pay every 6 months or yearly at a discount.',
+      verPrecios: 'See plans and pricing',
+      cierre: 'Try it with your own WhatsApp.',
+      cierreTexto: '14 days free, no card. If it doesn’t work for you, you don’t continue and you pay nothing.',
+      crear: 'Create my account',
+      textoWhatsapp: `Hi, I’d like to know more about “${f.nombre}” in Argoz.`,
+      provisional: 'Placeholder image.',
+    };
+const registro = sitio.enlaces.registro;
+const whatsapp = `${sitio.enlaces.whatsapp}?text=${encodeURIComponent(t.textoWhatsapp)}`;
+const icono = (d: string, n = 24) =>
+  `<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+---
+
+<Base locale={locale} sitio={sitio} seo={f.seo} alternates={alternates}>
+  <div class="xl xg xf" style="width: 100%">
+    <!-- 1. HERO -->
+    <section class="xa-hero xg-hero" style="background: #2e5076; color: #ffffff">
+      <div class="xa-wrap" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+        <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+          <p class="xg-miga">
+            <a href={ancla('funciones', locale)}>{t.funciones}</a> <span aria-hidden="true">/</span> {grupo.titulo} <span aria-hidden="true">/</span> {f.nombre}
+          </p>
+          <div class="xf-sello">
+            <span class="xf-icono" set:html={icono(f.icono, 28)} />
+            {f.estado && <span class="xa-fn-estado">{sitio.estados[f.estado]}</span>}
+          </div>
+          <h1 class="xg-h1">{f.titular}</h1>
+          <p class="xa-lead" style="max-width: 560px">{f.largo}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 14px">
+            <a href={registro} class="xa-btn">{t.prueba}</a>
+            <a href={whatsapp} target="_blank" rel="noopener" class="xa-btn xa-btn--light">{t.escribenos}</a>
+          </div>
+          <p style="font-size: 14px">{t.confianza}</p>
+        </div>
+        <figure class="xf-captura">
+          <img src={f.captura.src} alt={f.captura.alt} width="1600" height="1000" decoding="async" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. QUÉ GANAS -->
+    <section class="xa-sec" style="padding-bottom: 0">
+      <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
+        <div class="xa-head-c">
+          <p class="xa-pill xa-pill--sky">{t.porQue}</p>
+        </div>
+        <div class="xa-panel">
+          <div class="xa-stack" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+            {
+              f.beneficios.map((b, i) => (
+                <article class="xa-card">
+                  <p class="xa-label" style="color: #cb3561; margin: 0 0 14px">{String(i + 1).padStart(2, '0')}</p>
+                  <h3>{b.titulo}</h3>
+                  <p>{b.texto}</p>
+                </article>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. QUÉ INCLUYE -->
+    <section class="xa-sec">
+      <div class="xa-wrap xa-feat xg-fila">
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+          <p class="xa-pill xa-pill--sky" style="align-self: flex-start">{t.incluye}</p>
+          <h3>{t.incluyeTitulo}</h3>
+          <ul class="xa-checks">
+            {f.incluye.map((p) => <li>{p}</li>)}
+          </ul>
+          {
+            f.anclaInicio && (
+              <a href={ancla(f.anclaInicio, locale)} class="xa-ver-mas" style="align-self: flex-start">
+                {f.anclaTexto ?? t.verInicio}
+              </a>
+            )
+          }
+        </div>
+        <div class="xf-lado">
+          <p class="xa-label" style="color: #2e5076">{grupo.titulo}</p>
+          <p class="xf-lado-sub">{grupo.sub}</p>
+          <p>{f.corto}.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. POR GIRO -->
+    {
+      giros.length > 0 && (
+        <section class="xa-sec" style="padding-top: 0">
+          <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 40px">
+            <div class="xa-head-c">
+              <p class="xa-pill xa-pill--sky">{t.giros}</p>
+              <h2 class="xa-display">{t.girosTitulo}</h2>
+              <p class="xa-lead">{t.girosTexto}</p>
+            </div>
+            <div class="xa-panel xa-panel--mist xf-panel">
+              <ul class="xf-giros">
+                {giros.map((g) => (
+                  <li>
+                    <a href={rutaGiro(g.slug, locale)} class="xf-giro">
+                      <span class="xf-giro-nombre">{g.nombreMenu}</span>
+                      <span class="xf-giro-texto">{g.titulo}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <p style="text-align: center; margin-top: 28px">
+                <a href={ancla('giros', locale)} class="xa-ver-mas">{t.todosGiros}</a>
+              </p>
+            </div>
+          </div>
+        </section>
+      )
+    }
+
+    <!-- 5. MÁS FUNCIONES DEL MISMO GRUPO -->
+    {
+      otras.length > 0 && (
+        <section class="xa-sec" style="padding-top: 0">
+          <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 32px">
+            <div class="xa-head-l">
+              <p class="xa-label" style="color: #cb3561">
+                {t.mas} {grupo.titulo.toLowerCase()}
+              </p>
+              <h2 class="xa-display">{grupo.sub}</h2>
+            </div>
+            <ul class="xf-otras">
+              {otras.map((o) => (
+                <li>
+                  <a href={rutaFuncion(o.slug, locale)} class="xf-otra">
+                    <span class="xf-otra-icono" set:html={icono(o.icono, 22)} />
+                    <span class="xf-otra-txt">
+                      <span class="xf-otra-nombre">
+                        {o.nombre}
+                        {o.estado === 'pronto' && <span class="xa-fn-estado xg-pronto">{sitio.estados.pronto}</span>}
+                      </span>
+                      <span class="xf-otra-corto">{o.corto}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )
+    }
+
+    <!-- 6. PRECIO -->
+    <section class="xa-sec" style="background: #2e5076; color: #ffffff">
+      <div class="xa-wrap" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between">
+        <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 18px">
+          <p class="xa-pill xa-pill--sky" style="align-self: flex-start">{t.precio}</p>
+          <h2 class="xa-display">{t.precioTitulo}</h2>
+          <p class="xa-lead" style="max-width: 620px">{t.precioTexto}</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+          <a href={registro} class="xa-btn">{t.prueba}</a>
+          <a href={ancla('precios', locale)} style="color: #a0e2f9; font-weight: 600">{t.verPrecios}</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CIERRE -->
+    <section class="xa-sec" style="background: #578ec9; color: #ffffff">
+      <div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 26px; align-items: center; text-align: center">
+        <h2 class="xa-display">{t.cierre}</h2>
+        <p style="font-family: 'Barlow', sans-serif; font-weight: 300; font-size: 24px; line-height: 1.4">{t.cierreTexto}</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
+          <a href={registro} class="xa-btn">{t.crear}</a>
+          <a href={whatsapp} target="_blank" rel="noopener" class="xa-btn xa-btn--light">{t.escribenos}</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>

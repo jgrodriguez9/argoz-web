@@ -1,0 +1,191 @@
+{
+  "clave": "clases",
+  "orden": 3,
+  "slug": "clases-y-gimnasios",
+  "nombreMenu": "Clases y gimnasios",
+  "seo": {
+    "metaTitle": "Reservas de clases y gimnasio por WhatsApp con IA | Argoz",
+    "metaDescription": "Argoz aparta lugares en tus clases por WhatsApp, controla el cupo de cada horario, recuerda la clase 3 horas antes y da seguimiento a la clase de prueba. 14 días gratis."
+  },
+  "nombre": "Clases y gimnasios",
+  "singular": "estudio o gimnasio",
+  "titulo": "Tus alumnos apartan su lugar por WhatsApp y nadie llega a una clase llena.",
+  "intro": "Argoz aparta lugares en cada clase hasta su cupo, recuerda la clase 3 horas antes para que quien no va libere su lugar y da seguimiento a la clase de prueba.",
+  "whatsapp": "Hola, tengo un estudio o gimnasio y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Estudio Raíz",
+    "iniciales": "ER",
+    "quien": "Alguien que nunca ha venido pide una clase y el asistente le ofrece la clase de prueba",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hola, ¿qué clases tienen mañana temprano? Nunca he ido",
+        "hora": "9:40 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "¡Hola! Mañana hay yoga a las 7:00 am y pilates reformer a las 8:00 am. Como es tu primera vez, tu clase de prueba es gratis. ¿Cuál te aparto?",
+        "hora": "9:40 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Yoga a las 7. Soy Renata",
+        "hora": "9:41 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Listo, Renata: tu lugar en yoga quedó mañana a las 7:00 am. Trae ropa cómoda y tu tapete (si no tienes, te prestamos uno). Llega 10 minutos antes.",
+        "hora": "9:41 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Al día siguiente"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Renata, ¿cómo te fue en tu clase de prueba de yoga del jueves 26 de noviembre en Estudio Raíz? Si tienes dudas, contesta este mensaje.",
+        "hora": "10:00 am",
+        "botones": [
+          "Tengo dudas"
+        ]
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Cupo",
+      "titulo": "Clases llenas de gente que no llega",
+      "texto": "Apartan su lugar, no vienen y otros se quedaron sin cupo. Sin recordar la clase, el lugar se pierde."
+    },
+    {
+      "etiqueta": "Prueba",
+      "titulo": "La clase de prueba se queda en una sola visita",
+      "texto": "Viene, le gusta, pero nadie le escribe después. Sin seguimiento, el que iba a inscribirse se enfría."
+    },
+    {
+      "etiqueta": "Paquetes",
+      "titulo": "Llevar la cuenta de cada paquete a mano",
+      "texto": "Cuántas clases le quedan, cuándo vence, quién faltó. Todo en una libreta o en la memoria de quien está en recepción."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Cada clase, con su cupo y su instructor.",
+      "texto": "Armas tu semana de clases con su hora, instructor y lugares. El asistente aparta mientras haya cupo y tú ves cuántos van en cada clase.",
+      "puntos": [
+        "Tu tipo de estudio ya trae su semana de clases armada para empezar",
+        "Si la clase se llena, ofrece otra hora o lo anota en lista de espera",
+        "Si es para un niño, pregunta su nombre y edad"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/clases-agenda.svg",
+        "alt": "Agenda de Argoz de un estudio de yoga: las clases del día con cuántos lugares van ocupados"
+      }
+    },
+    {
+      "pill": "Recuerda",
+      "titulo": "Recuerda la clase y da seguimiento a la prueba.",
+      "texto": "Tres horas antes le llega el recordatorio con «Confirmo». Después de su clase de prueba le pregunta cómo le fue, y tu equipo continúa la plática para inscribirlo.",
+      "puntos": [
+        "Clase de prueba gratis, con costo o sin prueba: tú decides",
+        {
+          "texto": "Aviso de sesiones restantes después de cada clase pagada con paquete",
+          "pronto": true
+        },
+        {
+          "texto": "Aviso antes de que venza su paquete, si le quedan clases",
+          "pronto": true
+        }
+      ],
+      "captura": {
+        "src": "/placeholders/giros/clases-mensajes.svg",
+        "alt": "Mensaje automático «¿Qué tal tu clase de prueba?» de un estudio en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada alumno, con su etapa.",
+      "texto": "Nuevo, en clase de prueba, alumno o no siguió: sabes en qué va cada uno y a quién escribirle. Sus clases, en la misma ficha.",
+      "puntos": [
+        "Si quiere inscribirse o pagar su mensualidad, te pasa la conversación",
+        {
+          "texto": "Si tiene paquete y no llega, la clase se descuenta igual (si así lo decides)",
+          "pronto": true
+        },
+        "Notas internas que solo ve tu equipo"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/clases-ficha.svg",
+        "alt": "Ficha de una alumna en Argoz en la etapa «Clase de prueba» con su lugar apartado"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu alumno, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para clases. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "3 horas antes",
+        "titulo": "Recordatorio",
+        "texto": "Hola Andrés, te recordamos tu clase en Estudio Raíz el jueves 26 de noviembre a las 7:00 pm. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiarla"
+        ]
+      },
+      {
+        "cuando": "Después de la clase de prueba",
+        "titulo": "¿Qué tal tu clase de prueba?",
+        "texto": "Hola Lorena, ¿cómo te fue en tu clase de prueba de yoga del jueves 26 de noviembre en Estudio Raíz? Si tienes dudas, contesta este mensaje.",
+        "botones": [
+          "Tengo dudas"
+        ]
+      },
+      {
+        "cuando": "Al registrar su visita",
+        "titulo": "Te quedan 4 sesiones",
+        "pronto": true,
+        "texto": "Hola Elena, registramos tu sesión del jueves 26 de noviembre en Estudio Raíz. Tu paquete de 10 clases: te quedan 4 sesiones.",
+        "botones": [
+          "Agendar la siguiente"
+        ]
+      },
+      {
+        "cuando": "Antes de que venza",
+        "titulo": "Tu paquete vence",
+        "pronto": true,
+        "texto": "Hola Fabiola, te avisamos que tu paquete de 10 clases en Estudio Raíz vence el lunes 30 de noviembre y te quedan 2 sesiones. Si quieres agendar, contesta este mensaje.",
+        "botones": [
+          "Agendar"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Sirve para gimnasio, baile o idiomas?",
+      "r": "Sí. Al darte de alta eliges tu tipo: gimnasio y entrenamiento, yoga y pilates, baile, idiomas y regularización, o música y arte. Cada uno arranca con sus clases y su semana armada."
+    },
+    {
+      "p": "¿Cobra inscripciones o mensualidades?",
+      "r": "No cobra: cuando alguien quiere inscribirse o pagar, el asistente te pasa la conversación. Pronto vas a poder registrar los paquetes en la ficha del alumno para que la app lleve la cuenta de las clases."
+    },
+    {
+      "p": "¿Puedo cambiar el cupo de cada clase?",
+      "r": "Sí. En Mi negocio → Clases cambias la hora, el instructor y los lugares de cada clase de la semana."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que ningún lugar se quede vacío mientras otro se quedó sin cupo.",
+    "texto": "Pruébalo 14 días gratis con tu estudio o gimnasio. Si en ese tiempo no llena tus clases ni te ahorra tiempo, no continúas y no pagas nada."
+  }
+}

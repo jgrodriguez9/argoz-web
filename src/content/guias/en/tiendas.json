@@ -1,0 +1,129 @@
+{
+  "clave": "tiendas",
+  "listo": {
+    "titulo": "Your store or real estate office comes already set up.",
+    "intro": "When you sign up you choose “Store” or “Real estate” and Argoz sets everything up with what is most common. You only review and change what is yours.",
+    "viene": [
+      "Store: order pickup, layaway, appointment visit, exchanges and home delivery",
+      "Store: “We got your payment”, “Ready”, “On the way” and “We delivered your order”",
+      "Real estate: a property catalog with operation, type, area, bedrooms and m²",
+      "Real estate: the assistant qualifies the prospect and proposes the viewing for you to confirm",
+      "Real estate: “Your viewing is today”, “What did you think?” and the formal “usted”",
+      "Answers already loaded for what people ask most (you adjust them)"
+    ],
+    "haces": [
+      "Upload your products or properties",
+      "Add your agents’ names",
+      "Adjust hours",
+      "Connect your WhatsApp"
+    ],
+    "tiempo": "About 30 minutes, depending on your catalog."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Getting started with Argoz for stores and real estate",
+      "metaDescription": "What comes already set up for your store or real estate office, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Argoz guide."
+    },
+    "titulo": "Your store or real estate office on Argoz, step by step.",
+    "intro": "Almost everything comes ready. These are the steps to make it yours and start receiving orders or booking viewings on WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Sign up your business",
+        "texto": "Create your account, type the name your clients know you by and choose “Store” or “Real estate”.",
+        "puntos": [
+          "Tell us how many people serve clients or how many agents you have",
+          "If you have a website, add it: your assistant reads it and learns about your business"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tiendas-alta.svg",
+          "alt": "Signing up a store in Argoz"
+        }
+      },
+      {
+        "titulo": "Upload your catalog",
+        "texto": "Under My business you upload your products with their price, or your properties with operation, type, area, bedrooms and m². It’s what the assistant uses to answer.",
+        "puntos": [
+          "Services and hours",
+          "Rules: minimum notice and cancellation window"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tiendas-negocio.svg",
+          "alt": "My business in Argoz: a store’s services"
+        }
+      },
+      {
+        "titulo": "Tell your assistant what it needs to know",
+        "texto": "Under Assistant you tell it what clients ask: shipping, payment methods, exchanges, rental requirements. Real estate already comes with some answers; adjust them to yours. What it does not know, it does not make up: it tells the client someone will reply shortly and hands you the conversation.",
+        "puntos": [
+          "Test your assistant right there, writing to it as if you were a client"
+        ]
+      },
+      {
+        "titulo": "Connect your WhatsApp",
+        "texto": "You log in with Facebook and pick your business number. It takes a couple of minutes and needs no codes or settings.",
+        "puntos": [
+          "It can be a new number or the one you already use in the WhatsApp Business app",
+          "Meta asks for a card to charge for messages (see “Keep in mind”)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tiendas-whatsapp.svg",
+          "alt": "Screen to connect the business WhatsApp in Argoz"
+        }
+      },
+      {
+        "titulo": "Review your automated messages",
+        "texto": "Under Messages you will find your industry’s updates: the order ones for a store, or “Your viewing is today” and “What did you think?” for real estate. Read each one, edit the text if you want and turn on the ones you will use.",
+        "puntos": [
+          "When you connect WhatsApp, Argoz sends them for approval on its own",
+          "You can also create your own by client stage"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/tiendas-mensajes.svg",
+          "alt": "Automatic “Your viewing is today” message in Argoz"
+        }
+      },
+      {
+        "titulo": "Invite your team and bring your clients",
+        "texto": "Under Team you invite your salespeople or agents (up to 5 team logins). Under Clients you can import your contacts from a CSV file."
+      },
+      {
+        "titulo": "Try it as a client",
+        "texto": "From another phone, write to your business: ask for a product or a property viewing. You’ll see the order or viewing on your calendar; mark it ready or confirm it to see what the client receives."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta asks for a card",
+        "texto": "When you connect your WhatsApp, Meta asks for a card on your WhatsApp Business account. Without it, reminders and updates don’t go out, and your assistant’s replies stop once the month’s 1,000 free messages are used."
+      },
+      {
+        "titulo": "Messages are charged by Meta, separately from Argoz",
+        "texto": "Anything you send to people who wrote to you in the last 24 hours (assistant and team replies, and automated messages) is covered by 1,000 free messages a month per number; after that, about $0.16 MXN each. Reminders and updates to people who haven’t written to you cost about $0.16 MXN, and promotions about $0.73 MXN. You see the monthly estimate under Subscription."
+      },
+      {
+        "titulo": "WhatsApp reviews automated texts",
+        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Argoz handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
+      },
+      {
+        "titulo": "Your same number",
+        "texto": "If you already use the WhatsApp Business app on your phone, that number keeps working there and you can reply whenever you want: the assistant steps aside. If you already have WhatsApp API with another provider, pick your existing account so you keep your templates."
+      },
+      {
+        "titulo": "Your catalog rules",
+        "texto": "The assistant only offers products or properties from your list. Keep it up to date: if something sold or was rented, remove it so it stops being offered."
+      },
+      {
+        "titulo": "Promotions only to those who opted in",
+        "texto": "Messages about each appointment, booking or order reach everyone. Anything that sells (offers, seasons, come back soon) only reaches people who agreed to receive promotions, and that is saved on their card."
+      },
+      {
+        "titulo": "14 days free, no card",
+        "texto": "Your assistant includes 1,500 replies a month and up to 5 team logins. If it does not work for you during the trial, you simply do not continue and pay nothing."
+      }
+    ],
+    "cierre": {
+      "titulo": "With this, your business answers with your catalog on WhatsApp.",
+      "texto": "If you get stuck on any step, message us and we will help you get it ready."
+    }
+  }
+}

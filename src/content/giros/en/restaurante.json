@@ -1,0 +1,176 @@
+{
+  "clave": "restaurante",
+  "orden": 4,
+  "slug": "restaurant",
+  "nombreMenu": "Restaurants",
+  "seo": {
+    "metaTitle": "Restaurant Reservations on WhatsApp with AI | Argoz",
+    "metaDescription": "Argoz takes WhatsApp reservations even at peak hours, seats each party at the right table, confirms the same day and frees the tables of no-shows. 14-day free trial."
+  },
+  "nombre": "Restaurants",
+  "titulo": "Your restaurant takes WhatsApp reservations, even at peak hours.",
+  "intro": "While your team works the floor, Argoz answers every message, holds the right table for each party, confirms the same day and tells you in time who is not coming.",
+  "whatsapp": "Hi, I own a restaurant and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Casa Laurel",
+    "iniciales": "CL",
+    "quien": "A guest writes at 10:47 pm and the assistant books a table for Saturday",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, do you have a table for 4 this Saturday at 8 pm?",
+        "hora": "10:47 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi! Yes, there’s room for 4 on Saturday at 8:00 pm. We also have 7:45 and 8:15. What name should I put it under?",
+        "hora": "10:47 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "8 pm, under Paola",
+        "hora": "10:48 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Done, Paola: your table for 4 is booked for Saturday at 8:00 pm. Are you celebrating anything, or does anyone have an allergy?",
+        "hora": "10:48 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "It’s my mom’s birthday 🎂",
+        "hora": "10:49 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "How nice! I’ll let the team know.",
+        "hora": "10:49 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Peak hours",
+      "titulo": "Nobody answers when most people write",
+      "texto": "Reservation requests arrive between 8 and 10 pm, exactly when your team has no free hands. Whoever gets no reply books somewhere else."
+    },
+    {
+      "etiqueta": "Empty tables",
+      "titulo": "A reserved table, and the party never shows",
+      "texto": "You keep the table, turn another party away, and at 9 it is still empty. Nobody confirmed in the afternoon or asked if they were on their way."
+    },
+    {
+      "etiqueta": "Groups",
+      "titulo": "The party of 10 that fits nowhere",
+      "texto": "Large groups need a different conversation: deposit, menu, tables together. Handled like a table for two, they get lost or charged wrong."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "Every reservation at its table.",
+      "texto": "Tell it how many tables you have and how many seats each one has. The assistant only offers times where the whole party fits, and the table time grows with the party.",
+      "puntos": [
+        "By table or by capacity: “up to 30 guests every half hour”, no table assigned",
+        "90 minutes for two, 105 up to six, 120 for groups (you change it in My business)",
+        "See the day by table and add a phone reservation in seconds"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/restaurante-agenda.svg",
+        "alt": "Argoz calendar for a restaurant: the day’s reservations, each at its table"
+      }
+    },
+    {
+      "pill": "Reminds",
+      "titulo": "Confirms the same day and frees the table in time.",
+      "texto": "Three hours before, the guest gets a reminder with “Confirm” or “I need to change it”. If they have not arrived 10 minutes after their time, it asks if they are on their way while you hold the table.",
+      "puntos": [
+        "“Are you on your way?” within your arrival tolerance (15 minutes)",
+        "When you mark “No-show”, it offers them another time",
+        "If the day is full, it adds them to a waitlist and lets them know if a table opens up"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/restaurante-mensajes.svg",
+        "alt": "Automated messages for a restaurant in Argoz: the reminder with “Confirm” and “I need to change it” buttons"
+      }
+    },
+    {
+      "pill": "Knows",
+      "titulo": "Every guest, with their story.",
+      "texto": "The assistant asks what matters (celebrations, allergies, high chair, terrace) and saves it on the guest card. Your team sees it before they arrive.",
+      "puntos": [
+        "Visits, no-shows and the next reservation of each guest",
+        "Large groups go to your team, with the day and time already asked",
+        "Deposit only for parties of 8 or more, with your payment details"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/restaurante-ficha.svg",
+        "alt": "A group’s card in Argoz with their reservation for 6, allergies and a team note"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your guests receive, without you lifting a finger.",
+    "intro": "Real Argoz texts for restaurants in Mexico (in Spanish). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "When you book from the app",
+        "titulo": "Confirmation",
+        "texto": "Hola Diego, tu reserva en Casa Laurel quedó para el sábado 28 de noviembre a las 2:00 pm. Si necesitas cambiarla, contesta este mensaje."
+      },
+      {
+        "cuando": "3 hours before",
+        "titulo": "Reminder",
+        "texto": "Hola Diego, te recordamos tu reserva en Casa Laurel el sábado 28 de noviembre a las 2:00 pm. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiarla"
+        ]
+      },
+      {
+        "cuando": "10 minutes after their time",
+        "titulo": "Are you on your way?",
+        "texto": "Hola Diego, te esperamos en Casa Laurel desde las 2:00 pm. ¿Vienes en camino? Te guardamos el lugar unos minutos más. Contéstanos por aquí.",
+        "botones": [
+          "Ya voy",
+          "Ya no llego"
+        ]
+      },
+      {
+        "cuando": "When a table opens up",
+        "titulo": "Waitlist",
+        "texto": "Hola Lucía, sobre tu solicitud en la lista de espera de Casa Laurel: ya hay lugar para tu mesa el sábado 28 de noviembre a las 9:00 pm. Para confirmarlo, contesta este mensaje.",
+        "botones": [
+          "Confirmar",
+          "Ya no lo necesito"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Can I work by capacity instead of tables?",
+      "r": "Yes. When you set up your restaurant you choose “by table” or “by capacity”. By capacity you take up to the number of guests you set every half hour, with no table assigned, and private events can sit outside that capacity."
+    },
+    {
+      "p": "What about large groups?",
+      "r": "The assistant only books up to the group size you decide. For larger groups it asks for the day and time and hands the conversation to you. If you take deposits, you can ask for them only from a certain party size."
+    },
+    {
+      "p": "Do I keep my WhatsApp number?",
+      "r": "Yes. You keep your number and can keep replying from your phone. When you write, the assistant steps aside."
+    },
+    {
+      "p": "Can the assistant make things up?",
+      "r": "It only answers with what you give it: your hours, your menu, your policies. If it does not know something, it tells the guest someone will reply shortly and hands the conversation to you."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with a 14-day free trial and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "Never let a table go empty because of an unanswered message.",
+    "texto": "Try it free for 14 days with your restaurant. If it does not fill your tables or save you time, you simply do not continue and pay nothing."
+  }
+}

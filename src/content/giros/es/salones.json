@@ -1,0 +1,183 @@
+{
+  "clave": "salones",
+  "orden": 1,
+  "slug": "salones-y-spas",
+  "nombreMenu": "Salones, barberías y spas",
+  "seo": {
+    "metaTitle": "Citas de salón, barbería y spa por WhatsApp con IA | Argoz",
+    "metaDescription": "Argoz agenda citas de corte, color, uñas y masajes por WhatsApp, elige al profesional que quiere tu cliente, confirma un día antes y avisa cuando se libera un lugar. 14 días gratis."
+  },
+  "nombre": "Salones y spas",
+  "singular": "salón, barbería o spa",
+  "titulo": "Tu salón, barbería o spa agenda por WhatsApp mientras atiendes a quien está en la silla.",
+  "intro": "Argoz contesta cada mensaje, ofrece solo los horarios que le quedan a cada profesional, confirma un día antes y, si alguien cancela, le avisa a quien estaba en lista de espera.",
+  "whatsapp": "Hola, tengo un salón, barbería o spa y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Aluna Spa",
+    "iniciales": "AS",
+    "quien": "Un cliente pide un masaje en pareja y el asistente le pregunta lo que el terapeuta necesita saber",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hola, ¿tienen masaje en pareja para este jueves?",
+        "hora": "9:12 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "¡Hola! Sí, el jueves a las 12:00 pm hay dos terapeutas libres a la misma hora. ¿Lo quieres de 60 o de 90 minutos?",
+        "hora": "9:12 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "De 90, es nuestro aniversario",
+        "hora": "9:13 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Qué bonito. Antes de apartarlo: ¿alguno de los dos tiene una lesión, cirugía reciente o alergia a algún aceite?",
+        "hora": "9:13 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Ella es alérgica a la almendra",
+        "hora": "9:14 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Anotado para el equipo. Quedó su masaje en pareja de 90 minutos el jueves a las 12:00 pm, a nombre de Laura Ortiz.",
+        "hora": "9:14 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Manos ocupadas",
+      "titulo": "Contestas el WhatsApp con las tijeras en la mano",
+      "texto": "Los mensajes llegan mientras atiendes. Para cuando contestas, el cliente ya agendó en otro lado o el horario que querías ofrecer ya se ocupó."
+    },
+    {
+      "etiqueta": "Huecos",
+      "titulo": "La cita que no llega deja una hora vacía",
+      "texto": "Sin un recordatorio con «Confirmo», te enteras de que no viene cuando ya pasó su hora. Ese espacio ya no lo vendes."
+    },
+    {
+      "etiqueta": "Cada quien",
+      "titulo": "Cada cliente quiere a su profesional",
+      "texto": "Unos piden a Mariana, otros solo quieren la primera hora libre. Coordinar agendas de varias personas por chat termina en citas encimadas."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Cada cita, con su profesional y su tiempo.",
+      "texto": "Le das de alta a tu equipo y tus servicios con su duración. El asistente ofrece solo horarios reales, deja el tiempo de limpieza entre citas y, si el cliente pide a alguien, le busca su espacio.",
+      "puntos": [
+        "Duración según el servicio: corte, tinte por largo de cabello, masaje de 60 o 90 minutos",
+        "Masaje en pareja con dos terapeutas a la misma hora",
+        "Si el día se llena, lo anota en lista de espera y le avisa si se libera lugar"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/salones-agenda.svg",
+        "alt": "Agenda de Argoz de un spa: las citas del día, cada una con su terapeuta"
+      }
+    },
+    {
+      "pill": "Recuerda",
+      "titulo": "Confirma un día antes y haz que tus clientes regresen.",
+      "texto": "Le llega el recordatorio con «Confirmo» o «Necesito cambiarla». Si necesita cambiarla, el asistente le ofrece otros horarios por sí solo. Y cuando ya le toca su siguiente corte o retoque, se lo recuerda.",
+      "puntos": [
+        "Recordatorio 24 horas antes, con tus indicaciones («Llega 10 minutos antes»)",
+        "«Ya casi te toca» según cada servicio: corte cada 4 semanas, raíz cada 5",
+        {
+          "texto": "Paquetes de sesiones: le avisa cuántas le quedan y antes de que venzan",
+          "pronto": true
+        }
+      ],
+      "captura": {
+        "src": "/placeholders/giros/salones-mensajes.svg",
+        "alt": "Recordatorio automático de un spa en Argoz con los botones «Confirmo» y «Necesito cambiarla»"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada cliente, con su historia.",
+      "texto": "En la ficha ves sus citas, con quién se atiende y su etapa. El asistente pregunta lo que tu equipo debe saber antes de empezar y lo deja anotado.",
+      "puntos": [
+        "En spa pregunta por embarazo, lesiones o alergias a aceites antes del masaje",
+        "En salón pide foto del corte o color que quiere",
+        "Regalos: agenda a nombre de quien lo recibe"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/salones-ficha.svg",
+        "alt": "Ficha de una pareja en Argoz con su masaje en pareja, las dos terapeutas y su etapa"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para salones y spas. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "24 horas antes",
+        "titulo": "Recordatorio",
+        "texto": "Hola Regina, te recordamos tu cita en Aluna Spa el jueves 26 de noviembre a las 10:30 am. Llega 10 minutos antes. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiarla"
+        ]
+      },
+      {
+        "cuando": "Si se libera un lugar",
+        "titulo": "Lista de espera",
+        "texto": "Hola Sofía, sobre tu solicitud en la lista de espera de Aluna Spa: ya hay lugar para tu facial el jueves 26 de noviembre a las 5:00 pm. Para confirmarlo, contesta este mensaje.",
+        "botones": [
+          "Confirmar",
+          "Ya no lo necesito"
+        ]
+      },
+      {
+        "cuando": "Al registrar su visita",
+        "titulo": "Te quedan 3 sesiones",
+        "pronto": true,
+        "texto": "Hola Gabriela, registramos tu sesión del jueves 26 de noviembre en Aluna Spa. Tu paquete de 5 masajes: te quedan 3 sesiones.",
+        "botones": [
+          "Agendar la siguiente"
+        ]
+      },
+      {
+        "cuando": "Cuando ya le toca",
+        "titulo": "Ya casi te toca",
+        "texto": "Hola Daniela, te avisamos que según nuestro registro tu masaje relajante anterior en Aluna Spa fue el jueves 29 de octubre y ya te corresponde de nuevo. Si quieres agendar, contesta este mensaje.",
+        "botones": [
+          "Agendar"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Sirve para barbería, uñas o cejas y pestañas?",
+      "r": "Sí. Al darte de alta eliges tu tipo de negocio (salón de belleza, barbería, uñas, cejas y pestañas, estética facial, depilación, spa o masajes) y arrancas con sus servicios más comunes. Después cambias nombres, duraciones y precios."
+    },
+    {
+      "p": "¿El cliente puede elegir con quién se atiende?",
+      "r": "Sí. Si pide a alguien, el asistente busca los horarios de esa persona; si no, le ofrece el primero libre de cualquiera del equipo."
+    },
+    {
+      "p": "¿Da precios por WhatsApp?",
+      "r": "Tú decides. En salones viene prendido; en spa viene apagado para que tu equipo cotice. Lo cambias en cada servicio."
+    },
+    {
+      "p": "¿Puedo cobrar anticipo o vender paquetes?",
+      "r": "Sí. Puedes pedir anticipo por servicio (la cita queda por confirmar hasta que marcas que llegó el pago). Los paquetes de sesiones llegan pronto: los vas a vender desde la ficha del cliente y cada «Llegó» descontará una."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que ninguna silla ni cabina se quede vacía por un mensaje sin contestar.",
+    "texto": "Pruébalo 14 días gratis con tu salón, barbería o spa. Si en ese tiempo no llena tu agenda ni te ahorra tiempo, no continúas y no pagas nada."
+  }
+}

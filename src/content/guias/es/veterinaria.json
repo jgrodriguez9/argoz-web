@@ -1,0 +1,131 @@
+{
+  "clave": "veterinaria",
+  "listo": {
+    "titulo": "Tu veterinaria ya viene configurada.",
+    "intro": "Al darte de alta eliges tu tipo de negocio y Argoz arma todo con lo más común. Tú solo revisas y cambias lo tuyo.",
+    "viene": [
+      "Los servicios de tu tipo: consulta, vacunación, cirugía, estudios, baño y corte",
+      "Ficha de cada mascota: especie, raza, tamaño, nacimiento, peso, alergias y última vacuna",
+      "Horario de 9:00 am a 7:00 pm de lunes a sábado",
+      "Recordatorio 24 horas antes y tolerancia de 15 minutos",
+      "«Ya está listo» para avisar cuando pueden pasar por la mascota",
+      "Felicitación de cumpleaños de la mascota, lista para prender"
+    ],
+    "haces": [
+      "Poner el nombre de cada veterinario o estilista",
+      "Ajustar servicios, duraciones y precios",
+      "Conectar tu WhatsApp",
+      "Revisar los textos y prender los que quieras"
+    ],
+    "tiempo": "Unos 20 minutos."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Primeros pasos con Argoz para veterinarias",
+      "metaDescription": "Qué ya viene configurado para tu veterinaria o estética canina, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+    },
+    "titulo": "Tu veterinaria en Argoz, paso a paso.",
+    "intro": "Casi todo ya viene listo. Estos son los pasos para dejarlo a tu medida y empezar a recibir citas por WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Da de alta tu veterinaria",
+        "texto": "Crea tu cuenta, escribe el nombre como te conocen tus clientes, elige «Mascotas» y tu tipo: veterinaria, estética canina y felina, o guardería.",
+        "puntos": [
+          "Dinos cuántas personas atienden citas",
+          "Si tienes página web, ponla: tu asistente la lee y aprende de tu negocio"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/veterinaria-alta.svg",
+          "alt": "Alta de una veterinaria en Argoz: tipo de negocio y cuántas personas atienden"
+        }
+      },
+      {
+        "titulo": "Ajusta tu equipo, servicios y horario",
+        "texto": "En Mi negocio pones el nombre de cada veterinario o estilista y revisas tus servicios: duración, precio y si es en la clínica o a domicilio.",
+        "puntos": [
+          "Duración según tamaño de la mascota",
+          "Indicaciones por servicio («Ayuno de 8 horas»)",
+          "Reglas: tolerancia y hasta cuándo se cancela"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/veterinaria-negocio.svg",
+          "alt": "Mi negocio en Argoz: los servicios de una veterinaria"
+        }
+      },
+      {
+        "titulo": "Cuéntale a tu asistente lo que debe saber",
+        "texto": "En Asistente le dices lo que los dueños preguntan: precios de vacunas, si atienden gatos o exóticos, estacionamiento, formas de pago. Lo que no sepa, no lo inventa: le dice al dueño que en un momento le contesta alguien y te pasa la conversación.",
+        "puntos": [
+          "Prueba tu asistente ahí mismo, escribiéndole como si fueras cliente",
+          "Elige si contesta siempre o solo cuando la clínica está cerrada"
+        ]
+      },
+      {
+        "titulo": "Conecta tu WhatsApp",
+        "texto": "Entras con tu Facebook y eliges el número de tu veterinaria. Tarda un par de minutos y no necesitas códigos ni configuraciones.",
+        "puntos": [
+          "Puede ser un número nuevo o el que ya usas en la app de WhatsApp Business",
+          "Meta te pide una tarjeta para cobrarte los mensajes (ver «Ten en cuenta»)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/veterinaria-whatsapp.svg",
+          "alt": "Pantalla para conectar el WhatsApp de la veterinaria en Argoz"
+        }
+      },
+      {
+        "titulo": "Revisa tus mensajes automáticos",
+        "texto": "En Mensajes están la confirmación, el recordatorio, «Ya está listo», «Te extrañamos» y el cumpleaños de la mascota. Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
+        "puntos": [
+          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "El cumpleaños es de promoción: solo llega a quien aceptó promociones"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/veterinaria-mensajes.svg",
+          "alt": "Mensaje automático «Ya está listo» en Argoz"
+        }
+      },
+      {
+        "titulo": "Invita a tu equipo y trae a tus clientes",
+        "texto": "En Equipo invitas a recepción, veterinarios o estilistas (hasta 5 accesos). En Clientes puedes importar tus contactos desde un archivo CSV de Excel o de Google Contacts."
+      },
+      {
+        "titulo": "Pruébalo como dueño",
+        "texto": "Desde otro celular, escríbele a tu veterinaria y pide una cita para una mascota. Vas a ver la conversación en Conversaciones y la cita, con la mascota, en tu Agenda."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta te pide una tarjeta",
+        "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
+      },
+      {
+        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
+      },
+      {
+        "titulo": "WhatsApp revisa los textos automáticos",
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+      },
+      {
+        "titulo": "Tu mismo número",
+        "texto": "Si ya usas la app de WhatsApp Business en tu celular, ese número sigue funcionando ahí y puedes contestar tú cuando quieras: el asistente se hace a un lado. Si ya tienes WhatsApp API con otro proveedor, elige tu cuenta existente para no perder tus plantillas."
+      },
+      {
+        "titulo": "Nada de diagnósticos",
+        "texto": "El asistente no da diagnósticos ni recomienda medicamentos. Agenda y contesta lo que tú le das; lo demás te lo pasa."
+      },
+      {
+        "titulo": "Promociones, solo a quien aceptó",
+        "texto": "Los avisos de cada cita, reserva o pedido le llegan a todos. Lo que vende (ofertas, temporadas, regresa pronto) solo le llega a quien aceptó recibir promociones, y eso queda en su ficha."
+      },
+      {
+        "titulo": "14 días gratis, sin tarjeta",
+        "texto": "Tu asistente incluye 1,500 respuestas al mes y hasta 5 accesos para tu equipo. Si en la prueba no te sirve, no continúas y no pagas nada."
+      }
+    ],
+    "cierre": {
+      "titulo": "Con esto tu veterinaria ya agenda por WhatsApp.",
+      "texto": "Si te atoras en algún paso, escríbenos y te ayudamos a dejarlo listo."
+    }
+  }
+}

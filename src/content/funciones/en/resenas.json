@@ -1,0 +1,45 @@
+{
+  "id": "resenas",
+  "orden": 4,
+  "grupo": "atiende",
+  "slug": "google-reviews",
+  "icono": "M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z",
+  "nombre": "Google reviews",
+  "corto": "Asks for them after the visit",
+  "largo": "After the visit, the assistant asks the client for a review with a direct link to your business.",
+  "seo": {
+    "metaTitle": "Google reviews | Argoz",
+    "metaDescription": "After the visit, the assistant asks the client for a review with a direct link to your business. Start your free 14-day trial, no card needed."
+  },
+  "titular": "More Google reviews, without having to ask for them yourself.",
+  "beneficios": [
+    {
+      "titulo": "Goes out after the visit",
+      "texto": "The day after you mark the appointment as finished, your client gets the message to leave a review."
+    },
+    {
+      "titulo": "With the direct link",
+      "texto": "One tap and they are writing the review on your business profile, with no searching on Google."
+    },
+    {
+      "titulo": "Without nagging",
+      "texto": "Each client is asked at most once every six months, and always during the day."
+    }
+  ],
+  "incluye": [
+    "Uses the “Ask for reviews” link from your Google profile",
+    "Goes out between 10:00 am and 8:00 pm",
+    "Text already written for your industry",
+    "Turn it on or off whenever you want"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/resenas.svg",
+    "alt": "Argoz screen: Google reviews"
+  },
+  "giros": [
+    "restaurante",
+    "salones",
+    "hotel",
+    "tours"
+  ]
+}

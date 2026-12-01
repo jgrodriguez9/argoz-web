@@ -1,0 +1,44 @@
+{
+  "id": "google-calendar",
+  "orden": 9,
+  "grupo": "organiza",
+  "slug": "google-calendar",
+  "icono": "M4 6h16v14H4zM4 10h16M9 15l2 2 4-4",
+  "estado": "pronto",
+  "nombre": "Google Calendar",
+  "corto": "Your appointments in your calendar, right away",
+  "largo": "Your appointments show up in your Google Calendar within seconds, with no copying by hand.",
+  "seo": {
+    "metaTitle": "Google Calendar | Argoz",
+    "metaDescription": "Your appointments show up in your Google Calendar within seconds, with no copying by hand. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Your appointments in your Google Calendar, right away.",
+  "beneficios": [
+    {
+      "titulo": "No copying by hand",
+      "texto": "Every appointment that comes in on WhatsApp or that you book yourself shows up in your calendar."
+    },
+    {
+      "titulo": "Within seconds",
+      "texto": "Changes and cancellations update on their own too, with no waiting."
+    },
+    {
+      "titulo": "An invite for your client",
+      "texto": "If you want, your client gets the appointment in their own calendar."
+    }
+  ],
+  "incluye": [
+    "Connect it from My business in a couple of clicks",
+    "Disconnect it whenever you want",
+    "Joins your plan at no extra cost"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/google-calendar.svg",
+    "alt": "Argoz screen: Google Calendar"
+  },
+  "giros": [
+    "consultorio",
+    "agencia",
+    "domicilio"
+  ]
+}

@@ -1,0 +1,89 @@
+---
+/**
+ * Página legal (aviso de privacidad, términos, eliminación de datos). El texto está
+ * en Markdown en src/content/legal/<idioma>/. Por ahora solo existe en español.
+ */
+import { getEntry, render } from 'astro:content';
+import type { Locale } from '@/lib/tipos';
+import { getSitio } from '@/lib/contenido';
+import { formatDate, LEGAL } from '@/lib/i18n';
+import Base from '@/layouts/Base.astro';
+
+interface Props {
+  clave: keyof typeof LEGAL;
+  locale?: Locale;
+}
+const { clave, locale = 'es' } = Astro.props;
+const entrada = await getEntry('legal', `${locale}/${clave}`);
+if (!entrada) throw new Error(`Falta src/content/legal/${locale}/${clave}.md`);
+const sitio = await getSitio(locale);
+const { Content } = await render(entrada);
+const d = entrada.data;
+const actualizado = locale === 'es' ? 'Última actualización' : 'Last updated';
+---
+
+<Base locale={locale} sitio={sitio} seo={{ metaTitle: d.titulo, metaDescription: d.intro.slice(0, 300) }} alternates={{ [locale]: LEGAL[clave] }}>
+  <article class="legal wrap">
+    <h1 class="display">{d.titulo}</h1>
+    <p class="fecha">{actualizado}: {formatDate(d.actualizado, locale)}</p>
+    <p class="intro">{d.intro}</p>
+    <div class="content">
+      <Content />
+    </div>
+    <nav class="otras" aria-label="Legal">
+      {sitio.footer.enlacesLegal.filter((l) => l.href !== LEGAL[clave]).map((l) => <a href={l.href}>{l.label}</a>)}
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .legal {
+    max-width: 860px;
+    padding-block: calc(var(--header-h) + clamp(3rem, 6vw, 6rem)) clamp(4rem, 8vw, 8rem);
+    color: var(--navy);
+  }
+  .fecha {
+    margin-top: 1.2em;
+    font-size: 0.9em;
+    opacity: 0.8;
+  }
+  .intro {
+    margin-top: 1.2em;
+    font-size: 1.1em;
+  }
+  .content :global(h2) {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: calc(clamp(1.4rem, 2vw, 1.9rem) * var(--ts));
+    margin: 2.2em 0 0.6em;
+  }
+  .content :global(p + p),
+  .content :global(ul + p),
+  .content :global(ol + p) {
+    margin-top: 0.8em;
+  }
+  .content :global(ul),
+  .content :global(ol) {
+    margin-top: 0.8em;
+    padding-left: 1.2em;
+    list-style: disc;
+    display: grid;
+    gap: 0.4em;
+  }
+  .content :global(a),
+  .otras a {
+    text-decoration: underline;
+  }
+  .content :global(hr) {
+    margin: 2.4em 0 1.4em;
+    border: 0;
+    border-top: 1px solid var(--mist);
+  }
+  .otras {
+    margin-top: 2em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    font-weight: 600;
+  }
+</style>

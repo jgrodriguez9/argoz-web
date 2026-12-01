@@ -1,0 +1,154 @@
+---
+/**
+ * Pie del sitio: mapa de funciones y giros (cada uno a su página), y debajo el
+ * producto, contacto, cuenta y legales. Los textos salen de src/content/sitio.
+ */
+import type { Locale, Sitio } from '@/lib/tipos';
+import { getFunciones, getGiros } from '@/lib/contenido';
+import { ancla, INICIO, rutaFuncion, rutaGiro } from '@/lib/i18n';
+import logo from '@/assets/svg/logo-argoz.svg?raw';
+
+interface Props {
+  sitio: Sitio;
+  locale: Locale;
+}
+const { sitio, locale } = Astro.props;
+const f = sitio.footer;
+const [funciones, giros] = await Promise.all([getFunciones(locale), getGiros(locale)]);
+const waDigitos = sitio.contacto.whatsapp;
+---
+
+<footer class="site-footer">
+  <div class="wrap mapa">
+    <nav aria-labelledby="ft-funciones">
+      <h2 id="ft-funciones">{f.funciones}</h2>
+      <ul class="cols">
+        {funciones.map((x) => <li><a href={rutaFuncion(x.slug, locale)}>{x.nombre}</a></li>)}
+      </ul>
+    </nav>
+    <nav aria-labelledby="ft-giros">
+      <h2 id="ft-giros">{f.giros}</h2>
+      <ul class="cols">
+        {giros.map((g) => <li><a href={rutaGiro(g.slug, locale)}>{g.nombreMenu}</a></li>)}
+      </ul>
+    </nav>
+  </div>
+
+  <div class="wrap grid">
+    <div class="about">
+      <a class="logo" href={INICIO[locale]} aria-label={sitio.nombre}><Fragment set:html={logo} /></a>
+      <p>{sitio.descripcion}</p>
+    </div>
+    <nav class="col" aria-labelledby="ft-producto">
+      <h2 id="ft-producto">{f.producto}</h2>
+      <ul>
+        {f.enlacesProducto.map((l) => <li><a href={ancla(l.ancla, locale)}>{l.label}</a></li>)}
+      </ul>
+    </nav>
+    <div class="col">
+      <h2>{f.contacto}</h2>
+      <ul>
+        <li><a href={sitio.enlaces.whatsapp} target="_blank" rel="noopener">WhatsApp {waDigitos}</a></li>
+        <li><a href={`mailto:${sitio.contacto.email}`}>{sitio.contacto.email}</a></li>
+      </ul>
+    </div>
+    <div class="col">
+      <h2>{f.cuenta}</h2>
+      <ul>
+        <li><a href={sitio.enlaces.registro}>{sitio.menu.prueba}</a></li>
+        <li><a href={sitio.enlaces.entrar}>{sitio.menu.entrar}</a></li>
+      </ul>
+    </div>
+    <nav class="col" aria-labelledby="ft-legal">
+      <h2 id="ft-legal">{f.legal}</h2>
+      <ul>
+        {f.enlacesLegal.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+      </ul>
+    </nav>
+    <p class="legal">{f.copy}</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--navy);
+    color: var(--paper);
+    padding-block: clamp(3.5rem, 6vw, 6rem) clamp(3rem, 6vw, 6rem);
+    font-size: calc(clamp(0.95rem, 1.05vw, 1.15rem) * var(--ts));
+    line-height: 1.45;
+  }
+  .mapa,
+  .grid {
+    width: min(1300px, 100% - 2 * var(--gutter));
+  }
+  .mapa {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(24px, 4vw, 80px);
+    padding-bottom: clamp(2.5rem, 4vw, 4rem);
+    margin-bottom: clamp(2.5rem, 4vw, 4rem);
+    border-bottom: 1px solid rgb(255 255 255 / 0.18);
+  }
+  .cols {
+    display: block;
+    columns: 2;
+    column-gap: 32px;
+  }
+  .cols li {
+    break-inside: avoid;
+    padding-bottom: 0.55em;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1.5fr 0.85fr 1.1fr 0.85fr 1fr;
+    column-gap: clamp(24px, 4vw, 72px);
+    row-gap: 40px;
+  }
+  .logo {
+    display: block;
+    width: clamp(120px, 9vw, 150px);
+    margin-bottom: clamp(20px, 2.4vw, 36px);
+  }
+  .about p {
+    max-width: 31ch;
+  }
+  h2 {
+    font: 600 1em/1.2 var(--font-body);
+    margin-bottom: 0.9em;
+  }
+  ul {
+    display: grid;
+    gap: 0.55em;
+  }
+  a {
+    transition: color 0.2s ease;
+  }
+  a:hover {
+    color: var(--sky);
+  }
+  .legal {
+    grid-column: 1 / -1;
+    margin-top: clamp(8px, 2vw, 32px);
+    opacity: 0.85;
+  }
+
+  @media (max-width: 900px) {
+    .mapa {
+      grid-template-columns: 1fr;
+    }
+    .grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .about {
+      grid-column: 1 / -1;
+    }
+  }
+  @media (max-width: 480px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+    .cols {
+      columns: 1;
+    }
+  }
+</style>

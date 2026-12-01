@@ -1,0 +1,11 @@
+---
+import GiroPage from '@/components/giros/GiroPage.astro';
+import { getGiros } from '@/lib/contenido';
+
+export async function getStaticPaths() {
+  return (await getGiros('en')).map((x) => ({ params: { giro: x.slug }, props: { clave: x.clave } }));
+}
+const { clave } = Astro.props;
+---
+
+<GiroPage giro={clave} locale="en" />

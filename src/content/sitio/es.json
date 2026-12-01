@@ -1,0 +1,130 @@
+{
+  "nombre": "Argoz",
+  "lema": "Tu WhatsApp contesta, agenda y recuerda por ti",
+  "descripcion": "Argoz es el asistente con IA para WhatsApp que contesta, agenda y da seguimiento por tu negocio, a cualquier hora.",
+  "seoInicio": {
+    "metaTitle": "Asistente con IA para WhatsApp que contesta y agenda por ti | Argoz",
+    "metaDescription": "Argoz responde al instante, agenda citas, envía recordatorios y da seguimiento en tu WhatsApp. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "enlaces": {
+    "app": "https://app.argoz.app/",
+    "registro": "https://app.argoz.app/registro",
+    "entrar": "https://app.argoz.app/entrar",
+    "whatsapp": "https://wa.me/520000000000"
+  },
+  "contacto": {
+    "email": "hola@argoz.app",
+    "whatsapp": "+52 000 000 0000"
+  },
+  "plan": {
+    "costoMesConIva": 3480
+  },
+  "nav": [
+    {
+      "label": "Cómo funciona",
+      "ancla": "como-funciona"
+    },
+    {
+      "label": "Giros",
+      "ancla": "giros"
+    },
+    {
+      "label": "Precios",
+      "ancla": "precios"
+    },
+    {
+      "label": "Preguntas",
+      "ancla": "preguntas"
+    }
+  ],
+  "menu": {
+    "funciones": "Funciones",
+    "entrar": "Entrar",
+    "pruebaCorta": "Prueba gratis",
+    "verFunciones": "Ver las funciones de Argoz",
+    "menu": "Menú",
+    "lema": "Tu WhatsApp contesta, agenda y recuerda por ti",
+    "porGiro": "Por giro",
+    "porGiroSub": "Ya viene armado para tu negocio",
+    "plan": "Un solo plan:",
+    "planDetalle": "desde $3,000 + IVA al mes · prueba de 14 días sin tarjeta",
+    "planCorto": "desde $3,000 + IVA al mes",
+    "verPrecios": "Ver precios",
+    "prueba": "Prueba gratis 14 días"
+  },
+  "todoIncluido": {
+    "pill": "Todo incluido",
+    "titulo": "Todo lo que hace Argoz,<br>en un solo plan.",
+    "lead": "Sin módulos extra ni cobros por función. Ya viene armado para tu giro: solo lo usas.",
+    "ctaTitulo": "Todo esto, desde $3,000 + IVA al mes.",
+    "ctaTexto": "Lo marcado como «Pronto» se suma a tu plan sin costo extra. 14 días de prueba gratis, sin tarjeta.",
+    "ctaPrueba": "Prueba gratis",
+    "verPrecios": "Ver precios",
+    "desliza": "Desliza →",
+    "deslizaAria": "Ver la siguiente función",
+    "grupoAria": "Funciones de",
+    "conocer": "Conocer más"
+  },
+  "estados": {
+    "pronto": "Pronto",
+    "personalizado": "Plan personalizado"
+  },
+  "footer": {
+    "producto": "Producto",
+    "funciones": "Funciones",
+    "giros": "Giros",
+    "contacto": "Contacto",
+    "cuenta": "Tu cuenta",
+    "legal": "Legal",
+    "copy": "© 2026 Argoz. Todos los derechos reservados.",
+    "enlacesProducto": [
+      {
+        "label": "Cómo funciona",
+        "ancla": "como-funciona"
+      },
+      {
+        "label": "Todo incluido",
+        "ancla": "funciones"
+      },
+      {
+        "label": "Precios",
+        "ancla": "precios"
+      },
+      {
+        "label": "Preguntas frecuentes",
+        "ancla": "preguntas"
+      }
+    ],
+    "enlacesLegal": [
+      {
+        "label": "Aviso de privacidad",
+        "href": "/aviso-de-privacidad/"
+      },
+      {
+        "label": "Términos y condiciones",
+        "href": "/terminos/"
+      },
+      {
+        "label": "Eliminación de datos",
+        "href": "/eliminar-datos/"
+      }
+    ]
+  },
+  "cookies": {
+    "texto": "Usamos cookies para medir el rendimiento del sitio y mejorar tu experiencia.",
+    "aceptar": "Aceptar",
+    "rechazar": "Rechazar",
+    "mas": {
+      "label": "Aviso de privacidad",
+      "href": "/aviso-de-privacidad/"
+    }
+  },
+  "a11y": {
+    "saltar": "Saltar al contenido",
+    "abrirMenu": "Abrir menú",
+    "cerrarMenu": "Cerrar menú",
+    "navPrincipal": "Navegación principal",
+    "cambiarIdioma": "Cambiar idioma"
+  },
+  "gtmId": null
+}

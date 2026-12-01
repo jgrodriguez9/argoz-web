@@ -1,0 +1,176 @@
+{
+  "clave": "domicilio",
+  "orden": 9,
+  "slug": "servicio-a-domicilio",
+  "nombreMenu": "Servicio a domicilio",
+  "seo": {
+    "metaTitle": "Agenda de servicios a domicilio por WhatsApp con IA | Argoz",
+    "metaDescription": "Argoz agenda visitas a domicilio por WhatsApp con la dirección desde el primer mensaje, deja tiempo de traslado, avisa al cliente cuando el técnico va en camino y da seguimiento a la cotización. 14 días gratis."
+  },
+  "nombre": "Servicio a domicilio",
+  "singular": "negocio",
+  "titulo": "Tus técnicos llegan a la dirección correcta, a la hora acordada.",
+  "intro": "Argoz pide la dirección y lo que pasa desde el primer mensaje, propone la visita con tiempo de traslado entre una y otra, avisa al cliente cuando tu técnico va en camino y da seguimiento a la cotización.",
+  "whatsapp": "Hola, tengo un servicio a domicilio y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Frío Caribe",
+    "iniciales": "FC",
+    "quien": "Un cliente reporta que su minisplit gotea y el asistente propone la visita",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hola, el minisplit de mi recámara está goteando",
+        "hora": "9:30 am"
+      },
+      {
+        "de": "ia",
+        "texto": "Hola, con gusto lo revisamos. Si tienes una foto o video de donde gotea, mándalo por aquí: nos ayuda a preparar la visita. ¿Cuál es tu dirección?",
+        "hora": "9:30 am"
+      },
+      {
+        "de": "cliente",
+        "texto": "SM 15, calle Jaguar 8. Mañana en la mañana puedo",
+        "hora": "9:32 am"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Marco, tu visita de Frío Caribe quedó para el jueves 26 de noviembre a las 11:30 am, en SM 15, calle Jaguar 8. Si necesitas cambiarla, contesta este mensaje.",
+        "hora": "9:40 am"
+      },
+      {
+        "de": "dia",
+        "texto": "Jueves"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Marco, Raúl de Frío Caribe ya va en camino para tu diagnóstico de falla. Llega en unos minutos.",
+        "hora": "11:10 am"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Traslados",
+      "titulo": "Visitas encimadas al otro lado de la ciudad",
+      "texto": "Agendar sin tiempo de traslado termina en técnicos llegando tarde y clientes esperando toda la mañana."
+    },
+    {
+      "etiqueta": "Información",
+      "titulo": "Llegas sin saber qué vas a encontrar",
+      "texto": "Sin una foto o una descripción, el técnico no lleva la pieza correcta y hay que regresar otro día."
+    },
+    {
+      "etiqueta": "Cotizaciones",
+      "titulo": "Cotizaste y nadie volvió a preguntar",
+      "texto": "Mandaste el presupuesto y el cliente no contestó. Sin seguimiento, el trabajo se lo queda otro."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Cada visita, con su dirección y su tiempo de traslado.",
+      "texto": "El asistente pide la dirección al agendar y deja 30 minutos de traslado entre visitas. Tu equipo confirma cada visita.",
+      "puntos": [
+        "Diagnóstico, instalación, mantenimiento, recarga o reparación, cada uno con su duración",
+        "Zonas por técnico: el asistente pregunta en cuál está el cliente y agenda con quien la cubre",
+        "Con al menos 2 horas de anticipación (lo cambias)"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/domicilio-agenda.svg",
+        "alt": "Agenda de Argoz de un servicio de aire acondicionado: las visitas del día con su técnico"
+      }
+    },
+    {
+      "pill": "Avisa",
+      "titulo": "«Ya va en camino», con un toque.",
+      "texto": "Tu técnico toca «Va en camino» en la visita y al cliente le llega quién va y que llega en unos minutos. Después, la cotización con su total y sus seguimientos.",
+      "puntos": [
+        "Recordatorio 24 horas antes con «Confirmo»",
+        "Cotización con vigencia de 7 días, seguimiento a los 2 y 5 días",
+        "Lo urgente (una fuga, se quedó sin luz) te lo pasa de inmediato"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/domicilio-mensajes.svg",
+        "alt": "Mensaje automático «Ya va en camino» de un servicio a domicilio en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada visita, con lo que tu técnico necesita.",
+      "texto": "En la visita ves la dirección, el servicio, el técnico y lo que el cliente contó. Las etapas te dicen a quién visitaste, a quién cotizaste y qué trabajos están agendados.",
+      "puntos": [
+        "Pide foto o video de la falla, una sola vez y sin insistir",
+        "Etapas: visita agendada, cotizado, trabajo agendado, terminado",
+        "Historial de visitas y conversaciones de cada cliente"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/domicilio-ficha.svg",
+        "alt": "Visita a domicilio en Argoz con la dirección, el técnico y la nota del cliente"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para servicios a domicilio. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "24 horas antes",
+        "titulo": "Recordatorio",
+        "texto": "Hola Patricia, te recordamos tu visita de Frío Caribe el jueves 26 de noviembre a las 9:00 am, en Av. Tulum 220, depto. 4. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiarla"
+        ]
+      },
+      {
+        "cuando": "Cuando tu técnico sale",
+        "titulo": "Ya va en camino",
+        "texto": "Hola Silvia, Esteban de Frío Caribe ya va en camino para tu recarga de gas. Llega en unos minutos."
+      },
+      {
+        "cuando": "Al mandar la cotización",
+        "titulo": "Tu cotización",
+        "texto": "Hola Marco, te compartimos tu cotización COT-0018 de Frío Caribe: Cambio de bomba de condensados ($1,450); Limpieza de minisplit ($400). Total: $1,850, vigente hasta el jueves 3 de diciembre. Si tienes dudas o la quieres aceptar, contéstanos por aquí.",
+        "botones": [
+          "La acepto",
+          "Tengo dudas"
+        ]
+      },
+      {
+        "cuando": "2 días después",
+        "titulo": "¿Pudiste revisar tu cotización?",
+        "texto": "Hola Marco, te recordamos que tu cotización COT-0018 de Frío Caribe por $1,850 vence el jueves 3 de diciembre. Si tienes dudas, contesta este mensaje.",
+        "botones": [
+          "La acepto",
+          "Tengo dudas"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Sirve para plomería, electricidad o limpieza?",
+      "r": "Sí. Al darte de alta eliges plomería, electricidad, aire acondicionado y refrigeración, limpieza, fumigación, o jardinería, cerrajería y mantenimiento. Cada uno arranca con sus servicios."
+    },
+    {
+      "p": "¿El asistente da precios?",
+      "r": "No por defecto: en servicios a domicilio viene apagado, porque el precio depende de la visita. Tu equipo arma la cotización desde la ficha del cliente."
+    },
+    {
+      "p": "¿Qué pasa con las urgencias?",
+      "r": "Si el cliente dice que es urgente (una fuga, se quedó sin luz, no puede entrar), el asistente te pasa la conversación de inmediato y no le promete una hora."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que ningún viaje sea en vano.",
+    "texto": "Pruébalo 14 días gratis con tu servicio a domicilio. Si en ese tiempo no ordena tus visitas ni te ahorra tiempo, no continúas y no pagas nada."
+  }
+}

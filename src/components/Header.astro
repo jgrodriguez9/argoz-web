@@ -1,0 +1,294 @@
+---
+/**
+ * Encabezado del sitio: logotipo, «Funciones» con su panel (MenuFunciones), las
+ * secciones del inicio, idioma, «Entrar» y el botón de prueba gratis.
+ * El logotipo es provisional (src/assets/svg/logo-argoz.svg).
+ */
+import type { Locale, Sitio } from '@/lib/tipos';
+import { ancla, INICIO, LOCALES, LOCALE_META } from '@/lib/i18n';
+import logo from '@/assets/svg/logo-argoz.svg?raw';
+import MenuFunciones from './MenuFunciones.astro';
+import { fade } from 'astro:transitions';
+
+interface Props {
+  sitio: Sitio;
+  locale: Locale;
+  /** URL de esta misma página en cada idioma */
+  alternates: Partial<Record<Locale, string>>;
+  /** En el inicio las anclas son locales; en otras páginas apuntan al inicio */
+  enInicio?: boolean;
+}
+const { sitio, locale, alternates, enInicio = false } = Astro.props;
+const inicio = INICIO[locale];
+const hrefDe = (id: string) => (enInicio ? `#${id}` : ancla(id, locale));
+const path = Astro.url.pathname.replace(/\/?$/, '/');
+const enFunciones = /^\/(en\/features|funciones)\//.test(path);
+const enGiros = /^\/(en\/industries|giros)\//.test(path);
+---
+
+<header class="site-header" data-header transition:name="site-header" transition:animate={fade({ duration: '0.25s' })}>
+  <div class="bar">
+    <a class="brand" href={inicio} aria-label={sitio.nombre}>
+      <Fragment set:html={logo} />
+    </a>
+
+    <nav class="nav" aria-label={sitio.a11y.navPrincipal} id="site-nav" data-nav>
+      <ul class="nav-list">
+        <li class="xm-item" data-xm>
+          <a class:list={['nav-link', { 'is-active': enFunciones }]} href={hrefDe('funciones')} data-anchor="funciones" data-text={sitio.menu.funciones}>
+            <span>{sitio.menu.funciones}</span>
+          </a>
+          <MenuFunciones locale={locale} sitio={sitio} />
+        </li>
+        {
+          sitio.nav.map((item) => (
+            <li>
+              <a
+                class:list={['nav-link', { 'is-active': item.ancla === 'giros' && enGiros }]}
+                href={hrefDe(item.ancla)}
+                data-anchor={item.ancla}
+                data-text={item.label}
+              >
+                <span>{item.label}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <div class="lado">
+        <ul class="lang" aria-label={sitio.a11y.cambiarIdioma}>
+          {
+            LOCALES.map((l, i) => (
+              <li>
+                {i > 0 && <span class="lang-sep" aria-hidden="true">/</span>}
+                <a
+                  class:list={['lang-link', { 'is-current': l === locale }]}
+                  href={alternates[l] ?? INICIO[l]}
+                  hreflang={LOCALE_META[l].htmlLang}
+                  lang={LOCALE_META[l].htmlLang}
+                  aria-current={l === locale ? 'page' : undefined}
+                  data-text={LOCALE_META[l].label}
+                >
+                  <span>{LOCALE_META[l].label}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <a class="nav-link entrar" href={sitio.enlaces.entrar} data-text={sitio.menu.entrar}><span>{sitio.menu.entrar}</span></a>
+        <a class="cta" href={sitio.enlaces.registro}>{sitio.menu.pruebaCorta}</a>
+      </div>
+    </nav>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-controls="site-nav"
+      aria-expanded="false"
+      data-menu-toggle
+      data-open-label={sitio.a11y.abrirMenu}
+      data-close-label={sitio.a11y.cerrarMenu}
+    >
+      <span class="sr-only" data-menu-label>{sitio.a11y.abrirMenu}</span>
+      <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 50;
+    color: var(--paper);
+    background: var(--navy);
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.06);
+  }
+  .bar {
+    width: min(1688px, 100% - 2 * var(--gutter));
+    margin-inline: auto;
+    min-height: var(--header-h);
+    display: flex;
+    align-items: center;
+    gap: clamp(16px, 3vw, 64px);
+    padding-block: 14px;
+  }
+  .brand {
+    flex: none;
+    width: clamp(112px, 7.9vw, 140px);
+    color: var(--paper);
+  }
+  .brand :global(svg) {
+    width: 100%;
+    height: auto;
+  }
+
+  .nav {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(16px, 3vw, 64px);
+  }
+  .nav-list {
+    display: flex;
+    align-items: center;
+    gap: clamp(14px, 2.2vw, 44px);
+  }
+  .lado {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 1.6vw, 28px);
+  }
+  .nav-link,
+  .lang-link {
+    display: inline-grid;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: calc(clamp(0.72rem, 0.83vw, 1rem) * var(--ts));
+    letter-spacing: var(--tracking);
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+  }
+  /* reserva el ancho en extrabold para que el menú no se mueva */
+  .nav-link::after,
+  .lang-link::after {
+    content: attr(data-text);
+    font-weight: 800;
+    height: 0;
+    visibility: hidden;
+    overflow: hidden;
+  }
+  .nav-link > span,
+  .nav-link::after,
+  .lang-link > span,
+  .lang-link::after {
+    grid-area: 1 / 1;
+  }
+  .nav-link:hover,
+  .lang-link:hover {
+    color: var(--sky);
+  }
+  .nav-link.is-active,
+  .lang-link.is-current {
+    font-weight: 800;
+  }
+  .lang {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    font-family: var(--font-display);
+    font-size: calc(clamp(0.72rem, 0.83vw, 1rem) * var(--ts));
+  }
+  .lang li {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+  }
+  .cta {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: calc(clamp(0.72rem, 0.8vw, 0.95rem) * var(--ts));
+    letter-spacing: var(--tracking);
+    text-transform: uppercase;
+    white-space: nowrap;
+    line-height: 1.2;
+    padding: 12px 24px 10px;
+    border-radius: 999px;
+    background: var(--pink);
+    color: var(--paper);
+    transition: background-color 0.2s ease;
+  }
+  .cta:hover {
+    background: var(--pink-hover);
+  }
+
+  .menu-toggle {
+    display: none;
+    margin-left: auto;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+  }
+  .burger {
+    display: grid;
+    gap: 6px;
+    width: 26px;
+  }
+  .burger i {
+    display: block;
+    height: 2px;
+    background: currentColor;
+    border-radius: 2px;
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease;
+  }
+  [aria-expanded='true'] .burger i:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  [aria-expanded='true'] .burger i:nth-child(2) {
+    opacity: 0;
+  }
+  [aria-expanded='true'] .burger i:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  /* --- Menú móvil / tablet --- */
+  @media (max-width: 1180px) {
+    .menu-toggle {
+      display: grid;
+      position: relative;
+      z-index: 2;
+    }
+    .nav {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      flex-direction: column;
+      justify-content: center;
+      align-items: stretch;
+      gap: 36px;
+      padding: calc(var(--header-h) + 24px) var(--gutter) 40px;
+      background: var(--navy);
+      opacity: 0;
+      visibility: hidden;
+      transition:
+        opacity 0.3s ease,
+        visibility 0.3s;
+      overflow-y: auto;
+    }
+    .nav.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+    .nav-list {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 18px;
+    }
+    .nav-link {
+      font-size: calc(1.2rem * var(--ts));
+    }
+    .lado {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .lang,
+    .lang-link {
+      font-size: calc(1.1rem * var(--ts));
+    }
+    .cta {
+      align-self: stretch;
+      text-align: center;
+      font-size: calc(1rem * var(--ts));
+      padding: 16px 24px 14px;
+    }
+    .brand {
+      position: relative;
+      z-index: 2;
+    }
+  }
+</style>

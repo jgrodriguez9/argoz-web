@@ -1,0 +1,171 @@
+{
+  "clave": "taller",
+  "orden": 8,
+  "slug": "auto-shops",
+  "nombreMenu": "Auto shops",
+  "seo": {
+    "metaTitle": "Auto Shop and Car Wash Appointments on WhatsApp with AI | Argoz",
+    "metaDescription": "Argoz books car drop-offs on WhatsApp, keeps each vehicle’s profile, sends quotes and progress updates, and lets the client know when their car is ready. 14 days free."
+  },
+  "nombre": "Auto shops",
+  "singular": "shop",
+  "titulo": "Your shop works without interruptions: clients see how their car is doing on WhatsApp.",
+  "intro": "Argoz books when they drop off the car, keeps each vehicle’s profile, sends the client the quote and the updates your team writes, and lets them know when they can pick it up.",
+  "whatsapp": "Hi, I have an auto shop and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Taller Ruedas",
+    "iniciales": "TR",
+    "quien": "A client asks for a brake check and the assistant books the drop-off with the car’s details",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, my car makes a noise when braking. Can you check it tomorrow?",
+        "hora": "7:45 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Sure. Tomorrow we take cars from 8:00 to 10:00 am. What car is it (make, model and year) and what time will you bring it?",
+        "hora": "7:45 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Nissan Versa 2019, gray. At 8",
+        "hora": "7:46 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "I’m proposing a diagnosis tomorrow at 8:00 am for your Nissan Versa. Bring the registration card, leave the keys and take out your valuables. The shop will confirm in a moment.",
+        "hora": "7:46 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Next day"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Ernesto, here’s how your Nissan Versa is doing at Taller Ruedas: we replaced the front brake pads; the alignment is this afternoon. We’ll let you know here when it’s ready.",
+        "hora": "12:30 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Calls",
+      "titulo": "“How’s my car?” every hour",
+      "texto": "Your mechanics put down their tools to answer. Every call to ask is time the job isn’t moving."
+    },
+    {
+      "etiqueta": "Drop-off",
+      "titulo": "Everyone shows up at once",
+      "texto": "Without appointments, mornings fill up with cars at the same time and afternoons sit empty."
+    },
+    {
+      "etiqueta": "Quotes",
+      "titulo": "The quote nobody followed up on",
+      "texto": "You send the estimate on WhatsApp and it gets lost in the chat. If nobody asks, the client goes to another shop."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "Every car, with its drop-off time.",
+      "texto": "Clients drop off within your intake hours and the calendar shows each vehicle with its service and technician.",
+      "puntos": [
+        "Car intake from 8:00 to 10:00 am (you can change it)",
+        "Vehicle profile: make, model, year, color, plates and mileage",
+        "The assistant proposes the appointment and your team confirms it"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/taller-agenda.svg",
+        "alt": "Argoz calendar for an auto shop: the day’s cars with their service and technician"
+      }
+    },
+    {
+      "pill": "Updates",
+      "titulo": "Progress updates and “Ready”, without calls.",
+      "texto": "Your team writes an update on the appointment and the client gets “Here’s how your car is doing”. When they finish, they mark it ready and the client is told to come by.",
+      "puntos": [
+        "Quote with its total and expiry, and follow-up at 2 and 5 days",
+        "“Almost time” for oil changes and tune-ups",
+        "Google review request once you’ve delivered it"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/taller-mensajes.svg",
+        "alt": "Automatic progress update message for an auto shop in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every client, with their car.",
+      "texto": "The appointment shows the vehicle, service, technician and the client’s notes. Stages tell you who has a quote, who is in the shop and whose car you already delivered.",
+      "puntos": [
+        "Stages: new, booked, quoted, in the shop, delivered",
+        "Updates written from the appointment, with history",
+        "A client can have several vehicles"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/taller-ficha.svg",
+        "alt": "A car’s appointment in Argoz with its vehicle, plates, note and the updates box"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your client receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for auto shops (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "When you send the quote",
+        "titulo": "Your quote",
+        "texto": "Hi Jaime, here is your brakes quote from Taller Ruedas: front pads and rotors, labor included. Total: $3,850, valid until Thursday, December 3. If you have questions or want to accept it, reply here.",
+        "botones": [
+          "I accept",
+          "I have questions"
+        ]
+      },
+      {
+        "cuando": "When your team writes an update",
+        "titulo": "Progress update",
+        "texto": "Hi Alejandra, here’s how your Honda CR-V is doing at Taller Ruedas: the tune-up is done; the engine wash is next. We’ll let you know here when it’s ready."
+      },
+      {
+        "cuando": "When you mark “Ready”",
+        "titulo": "Ready for pick-up",
+        "texto": "Hi Rosa, we’re done with your Chevrolet Aveo at Taller Ruedas. You can come pick it up whenever you like."
+      },
+      {
+        "cuando": "When it’s due",
+        "titulo": "Almost time",
+        "texto": "Hi Rosa, according to our records your last oil and filter change at Taller Ruedas was on Thursday, May 28 and you are due again. If you want to book, reply to this message.",
+        "botones": [
+          "Book"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it work for car washes, tires or phone repair?",
+      "r": "Yes. When you sign up you choose mechanic, tires and alignment, body and paint, car wash and detailing, or phone and computer repair. Each starts with its services."
+    },
+    {
+      "p": "Does the assistant quote repairs?",
+      "r": "Not by default: for shops it comes off, because the price depends on the diagnosis. Your team builds the quote from the client’s card and it arrives with its total and expiry."
+    },
+    {
+      "p": "Does the assistant confirm appointments on its own?",
+      "r": "For shops it proposes the appointment and your team confirms it from Today, so you don’t get a car you can’t take in. You can switch it to book on its own."
+    },
+    {
+      "p": "Do I keep my same WhatsApp number?",
+      "r": "Yes. You keep your number and can keep replying from your phone. When you write, the assistant steps aside."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "Let your mechanics work and your clients stay informed on their own.",
+    "texto": "Try it free for 14 days with your shop. If it doesn’t organize your drop-offs or save you calls, you don’t continue and you pay nothing."
+  }
+}

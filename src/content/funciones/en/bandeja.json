@@ -1,0 +1,48 @@
+{
+  "id": "bandeja",
+  "orden": 2,
+  "grupo": "atiende",
+  "slug": "team-inbox",
+  "icono": "M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z",
+  "nombre": "Team inbox",
+  "corto": "Who handles each chat, plus internal notes",
+  "largo": "Your whole team on the same WhatsApp: every chat has an owner and internal notes, and when someone replies, the assistant pauses.",
+  "seo": {
+    "metaTitle": "Team inbox | Argoz",
+    "metaDescription": "Your whole team on the same WhatsApp: every chat has an owner and internal notes, and when someone replies, the assistant pauses. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Your whole team on the same WhatsApp, without stepping on each other.",
+  "beneficios": [
+    {
+      "titulo": "Every chat has an owner",
+      "texto": "Whoever replies first takes the chat, and everyone sees who is handling each conversation."
+    },
+    {
+      "titulo": "Notes the client never sees",
+      "texto": "Leave context for your team inside the chat: what was promised, what’s missing, what they asked for."
+    },
+    {
+      "titulo": "Assistant and team, in sync",
+      "texto": "When someone on your team replies, the assistant pauses. Whenever you want, you ask it to reply again."
+    }
+  ],
+  "incluye": [
+    "Color labels and search",
+    "Quick replies",
+    "Transcribed voice notes",
+    "Photos, documents and audio",
+    "Real-time alerts, with sound",
+    "Works on your phone",
+    "Up to 5 team logins"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/bandeja.svg",
+    "alt": "Argoz screen: Team inbox"
+  },
+  "giros": [
+    "agencia",
+    "tiendas",
+    "domicilio",
+    "taller"
+  ]
+}

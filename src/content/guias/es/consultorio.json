@@ -1,0 +1,132 @@
+{
+  "clave": "consultorio",
+  "listo": {
+    "titulo": "Tu consultorio ya viene configurado.",
+    "intro": "Al darte de alta eliges tu tipo de consultorio y Argoz arma todo con lo más común. Tú solo revisas y cambias lo tuyo.",
+    "viene": [
+      "Los servicios de tu especialidad, con su duración y tiempo de preparación",
+      "Horario partido: 9:00 am a 2:00 pm y 4:00 a 7:00 pm, sábados de 9:00 am a 1:00 pm",
+      "Recordatorio 24 horas antes, con trato de usted",
+      "Un asistente que pregunta para quién es la cita y si es su primera vez",
+      "Ante una emergencia, le dice que llame al 911 y te pasa la conversación",
+      "«¿Cómo se ha sentido?» después de la cita y «Ya casi le toca» para sus controles"
+    ],
+    "haces": [
+      "Poner el nombre de cada profesional",
+      "Ajustar servicios, duraciones y precios",
+      "Conectar tu WhatsApp",
+      "Revisar los textos y prender los que quieras"
+    ],
+    "tiempo": "Unos 20 minutos."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Primeros pasos con Argoz para consultorios",
+      "metaDescription": "Qué ya viene configurado para tu consultorio, qué haces tú después de registrarte y qué tener en cuenta con WhatsApp: guía paso a paso de Argoz."
+    },
+    "titulo": "Tu consultorio en Argoz, paso a paso.",
+    "intro": "Casi todo ya viene listo. Estos son los pasos para dejarlo a tu medida y empezar a recibir citas por WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Da de alta tu consultorio",
+        "texto": "Crea tu cuenta, escribe el nombre como te conocen tus pacientes, elige «Consultorio y clínica» y tu especialidad.",
+        "puntos": [
+          "Médico, dentista, psicología, nutrición, fisioterapia, medicina estética o podología",
+          "Dinos cuántas personas atienden citas",
+          "Si tienes página web, ponla: tu asistente la lee y aprende de tu consultorio"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/consultorio-alta.svg",
+          "alt": "Alta de un consultorio en Argoz: especialidad y cuántas personas atienden"
+        }
+      },
+      {
+        "titulo": "Ajusta profesionales, servicios y horario",
+        "texto": "En Mi negocio pones el nombre de cada profesional, revisas tus servicios (duración, precio, presencial o en línea) y tu horario.",
+        "puntos": [
+          "Indicaciones por servicio: «Si tiene radiografías recientes, tráigalas»",
+          "Cada cuántos días le toca volver (limpieza, control, ajuste)",
+          "Reglas: tolerancia, hasta cuándo se cancela y si pides anticipo"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/consultorio-negocio.svg",
+          "alt": "Mi negocio en Argoz: los servicios de una clínica dental"
+        }
+      },
+      {
+        "titulo": "Cuéntale a tu asistente lo que debe saber",
+        "texto": "En Asistente le dices lo que tus pacientes preguntan: ubicación, estacionamiento, formas de pago, si aceptas seguros. Lo que no sepa, no lo inventa: le dice al paciente que en un momento le contesta alguien y te pasa la conversación.",
+        "puntos": [
+          "Prueba tu asistente ahí mismo, escribiéndole como si fueras paciente",
+          "Elige si contesta siempre o solo cuando el consultorio está cerrado"
+        ]
+      },
+      {
+        "titulo": "Conecta tu WhatsApp",
+        "texto": "Entras con tu Facebook y eliges el número de tu consultorio. Tarda un par de minutos y no necesitas códigos ni configuraciones.",
+        "puntos": [
+          "Puede ser un número nuevo o el que ya usas en la app de WhatsApp Business",
+          "Meta te pide una tarjeta para cobrarte los mensajes (ver «Ten en cuenta»)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/consultorio-whatsapp.svg",
+          "alt": "Pantalla para conectar el WhatsApp del consultorio en Argoz"
+        }
+      },
+      {
+        "titulo": "Revisa tus mensajes automáticos",
+        "texto": "En Mensajes están la confirmación, el recordatorio, «¿Cómo se ha sentido?», la reseña y «Ya casi le toca». Lee cada uno, cambia el texto si quieres y prende los que vas a usar.",
+        "puntos": [
+          "Al conectar tu WhatsApp, Argoz los manda a aprobar solo",
+          "También puedes crear los tuyos por etapa del paciente"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/consultorio-mensajes.svg",
+          "alt": "Mensaje automático «¿Cómo se ha sentido?» en Argoz"
+        }
+      },
+      {
+        "titulo": "Invita a tu equipo y trae a tus pacientes",
+        "texto": "En Equipo invitas a tu recepción o asistentes (hasta 5 accesos). En Clientes puedes importar tus contactos desde un archivo CSV de Excel o de Google Contacts. Los dos son opcionales."
+      },
+      {
+        "titulo": "Pruébalo como paciente",
+        "texto": "Desde otro celular, escríbele a tu consultorio y pide una cita. Vas a ver la conversación en Conversaciones y la cita en tu Agenda."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta te pide una tarjeta",
+        "texto": "Al conectar tu WhatsApp, Meta pide una tarjeta en tu cuenta de WhatsApp Business. Sin ella no salen los recordatorios ni los avisos, y las respuestas de tu asistente se detienen cuando se acaban los 1,000 mensajes gratis del mes."
+      },
+      {
+        "titulo": "Los mensajes los cobra Meta, aparte de Argoz",
+        "texto": "Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios y avisos a quien no te ha escrito cuestan unos $0.16 MXN, y las promociones unos $0.73 MXN. En Suscripción ves el estimado del mes."
+      },
+      {
+        "titulo": "WhatsApp revisa los textos automáticos",
+        "texto": "Los mensajes automáticos a quien no te ha escrito en las últimas 24 horas salen con un texto que WhatsApp revisa antes. Argoz hace ese trámite por ti y puede tardar de minutos a un día; si cambias un texto, mientras se aprueba el nuevo sigue saliendo el anterior. A quien te escribió en las últimas 24 horas le llegan sin esperar, con sus botones."
+      },
+      {
+        "titulo": "Tu mismo número",
+        "texto": "Si ya usas la app de WhatsApp Business en tu celular, ese número sigue funcionando ahí y puedes contestar tú cuando quieras: el asistente se hace a un lado. Si ya tienes WhatsApp API con otro proveedor, elige tu cuenta existente para no perder tus plantillas."
+      },
+      {
+        "titulo": "Nada de diagnósticos",
+        "texto": "El asistente no da diagnósticos ni recomienda medicamentos. Agenda, confirma y contesta lo que tú le das; ante una emergencia le dice que llame al 911 o vaya a urgencias y te pasa la conversación."
+      },
+      {
+        "titulo": "Promociones, solo a quien aceptó",
+        "texto": "Los avisos de cada cita, reserva o pedido le llegan a todos. Lo que vende (ofertas, temporadas, regresa pronto) solo le llega a quien aceptó recibir promociones, y eso queda en su ficha."
+      },
+      {
+        "titulo": "14 días gratis, sin tarjeta",
+        "texto": "Tu asistente incluye 1,500 respuestas al mes y hasta 5 accesos para tu equipo. Si en la prueba no te sirve, no continúas y no pagas nada."
+      }
+    ],
+    "cierre": {
+      "titulo": "Con esto tu consultorio ya agenda por WhatsApp.",
+      "texto": "Si te atoras en algún paso, escríbenos y te ayudamos a dejarlo listo."
+    }
+  }
+}

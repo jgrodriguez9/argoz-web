@@ -1,0 +1,49 @@
+{
+  "id": "agenda",
+  "orden": 6,
+  "grupo": "organiza",
+  "slug": "calendar",
+  "icono": "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4",
+  "nombre": "Calendar for your industry",
+  "corto": "By team member, table, room or space",
+  "largo": "A calendar by team member, table, room or space, set up for your industry. You see who confirmed, who arrived and who didn’t.",
+  "anclaInicio": "como-agenda",
+  "anclaTexto": "See the calendar",
+  "seo": {
+    "metaTitle": "Calendar for your industry | Argoz",
+    "metaDescription": "A calendar by team member, table, room or space, set up for your industry. You see who confirmed, who arrived and who didn’t. Start your free 14-day trial, no card needed."
+  },
+  "titular": "A calendar built for your industry, not a generic one.",
+  "beneficios": [
+    {
+      "titulo": "By person, table, room or space",
+      "texto": "One column for each person who serves or each place that gets booked. You see the whole day at a glance."
+    },
+    {
+      "titulo": "Ready from sign-up",
+      "texto": "You pick your industry, answer one question and Argoz sets up your services, hours and rules. You only adjust what’s yours."
+    },
+    {
+      "titulo": "You know who confirmed and who arrived",
+      "texto": "Each appointment shows whether the client confirmed, asked for a change or hasn’t answered, and your team marks who arrived."
+    }
+  ],
+  "incluye": [
+    "The assistant only offers open times",
+    "Book a phone or walk-in appointment in seconds",
+    "Blocked times and special days",
+    "Filters by person or space",
+    "Arrival tolerance and cancellation rules"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/agenda.svg",
+    "alt": "Argoz screen: Calendar for your industry"
+  },
+  "giros": [
+    "salones",
+    "consultorio",
+    "restaurante",
+    "hotel",
+    "taller"
+  ]
+}

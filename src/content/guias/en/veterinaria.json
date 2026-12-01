@@ -1,0 +1,131 @@
+{
+  "clave": "veterinaria",
+  "listo": {
+    "titulo": "Your vet clinic comes already set up.",
+    "intro": "When you sign up you choose your type of business and Argoz sets everything up with what is most common. You only review and change what is yours.",
+    "viene": [
+      "The services for your type: checkup, vaccines, surgery, tests, bath and grooming",
+      "A profile for each pet: species, breed, size, birth date, weight, allergies and last vaccine",
+      "Hours from 9:00 am to 7:00 pm, Monday to Saturday",
+      "Reminder 24 hours before and a 15-minute grace period",
+      "“Ready for pick-up” to let owners know when to come by",
+      "A birthday greeting for the pet, ready to turn on"
+    ],
+    "haces": [
+      "Add each vet or groomer’s name",
+      "Adjust services, lengths and prices",
+      "Connect your WhatsApp",
+      "Review the texts and turn on the ones you want"
+    ],
+    "tiempo": "About 20 minutes."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Getting started with Argoz for vet clinics",
+      "metaDescription": "What comes already set up for your vet clinic or groomer, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Argoz guide."
+    },
+    "titulo": "Your vet clinic on Argoz, step by step.",
+    "intro": "Almost everything comes ready. These are the steps to make it yours and start taking appointments on WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Sign up your clinic",
+        "texto": "Create your account, type the name your clients know you by, choose “Pets” and your type: vet clinic, dog and cat grooming, or daycare.",
+        "puntos": [
+          "Tell us how many people take appointments",
+          "If you have a website, add it: your assistant reads it and learns about your business"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/veterinaria-alta.svg",
+          "alt": "Signing up a vet clinic in Argoz: type of business and how many people take appointments"
+        }
+      },
+      {
+        "titulo": "Adjust your team, services and hours",
+        "texto": "Under My business you add each vet or groomer’s name and review your services: length, price and whether it’s at the clinic or a house call.",
+        "puntos": [
+          "Length by pet size",
+          "Instructions per service (“Fast for 8 hours”)",
+          "Rules: grace period and cancellation window"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/veterinaria-negocio.svg",
+          "alt": "My business in Argoz: a vet clinic’s services"
+        }
+      },
+      {
+        "titulo": "Tell your assistant what it needs to know",
+        "texto": "Under Assistant you tell it what owners ask: vaccine prices, whether you see cats or exotics, parking, payment methods. What it does not know, it does not make up: it tells the owner someone will reply shortly and hands you the conversation.",
+        "puntos": [
+          "Test your assistant right there, writing to it as if you were a client",
+          "Choose whether it always replies or only when the clinic is closed"
+        ]
+      },
+      {
+        "titulo": "Connect your WhatsApp",
+        "texto": "You log in with Facebook and pick your clinic’s number. It takes a couple of minutes and needs no codes or settings.",
+        "puntos": [
+          "It can be a new number or the one you already use in the WhatsApp Business app",
+          "Meta asks for a card to charge for messages (see “Keep in mind”)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/veterinaria-whatsapp.svg",
+          "alt": "Screen to connect the clinic’s WhatsApp in Argoz"
+        }
+      },
+      {
+        "titulo": "Review your automated messages",
+        "texto": "Under Messages you will find the confirmation, reminder, “Ready for pick-up”, “We miss you” and the pet’s birthday. Read each one, edit the text if you want and turn on the ones you will use.",
+        "puntos": [
+          "When you connect WhatsApp, Argoz sends them for approval on its own",
+          "The birthday greeting is promotional: it only reaches owners who opted in"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/veterinaria-mensajes.svg",
+          "alt": "Automatic “Ready for pick-up” message in Argoz"
+        }
+      },
+      {
+        "titulo": "Invite your team and bring your clients",
+        "texto": "Under Team you invite your front desk, vets or groomers (up to 5 team logins). Under Clients you can import your contacts from a CSV file from Excel or Google Contacts."
+      },
+      {
+        "titulo": "Try it as an owner",
+        "texto": "From another phone, write to your clinic and ask for an appointment for a pet. You will see the conversation under Conversations and the appointment, with the pet, on your calendar."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta asks for a card",
+        "texto": "When you connect your WhatsApp, Meta asks for a card on your WhatsApp Business account. Without it, reminders and updates don’t go out, and your assistant’s replies stop once the month’s 1,000 free messages are used."
+      },
+      {
+        "titulo": "Messages are charged by Meta, separately from Argoz",
+        "texto": "Anything you send to people who wrote to you in the last 24 hours (assistant and team replies, and automated messages) is covered by 1,000 free messages a month per number; after that, about $0.16 MXN each. Reminders and updates to people who haven’t written to you cost about $0.16 MXN, and promotions about $0.73 MXN. You see the monthly estimate under Subscription."
+      },
+      {
+        "titulo": "WhatsApp reviews automated texts",
+        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Argoz handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
+      },
+      {
+        "titulo": "Your same number",
+        "texto": "If you already use the WhatsApp Business app on your phone, that number keeps working there and you can reply whenever you want: the assistant steps aside. If you already have WhatsApp API with another provider, pick your existing account so you keep your templates."
+      },
+      {
+        "titulo": "No diagnoses",
+        "texto": "The assistant does not diagnose or recommend medication. It books and answers what you give it; everything else it hands to you."
+      },
+      {
+        "titulo": "Promotions only to those who opted in",
+        "texto": "Messages about each appointment, booking or order reach everyone. Anything that sells (offers, seasons, come back soon) only reaches people who agreed to receive promotions, and that is saved on their card."
+      },
+      {
+        "titulo": "14 days free, no card",
+        "texto": "Your assistant includes 1,500 replies a month and up to 5 team logins. If it does not work for you during the trial, you simply do not continue and pay nothing."
+      }
+    ],
+    "cierre": {
+      "titulo": "With this, your vet clinic books on WhatsApp.",
+      "texto": "If you get stuck on any step, message us and we will help you get it ready."
+    }
+  }
+}

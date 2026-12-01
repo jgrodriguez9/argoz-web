@@ -1,0 +1,90 @@
+---
+import '@/styles/global.css';
+import { ClientRouter } from 'astro:transitions';
+import type { Locale, Seo, Sitio } from '@/lib/tipos';
+import { LOCALES, LOCALE_META, DEFAULT_LOCALE } from '@/lib/i18n';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import CookieBanner from '@/components/CookieBanner.astro';
+
+interface Props {
+  locale: Locale;
+  sitio: Sitio;
+  seo: Seo;
+  /** URL de esta misma página en cada idioma */
+  alternates: Partial<Record<Locale, string>>;
+  /** En el inicio las anclas del menú son locales y se marca la sección activa */
+  enInicio?: boolean;
+}
+const { locale, sitio, seo, alternates, enInicio = false } = Astro.props;
+const site = Astro.site ?? new URL('https://argoz.app');
+const canonical = new URL(alternates[locale] ?? Astro.url.pathname, site).href;
+const altLocales = LOCALES.filter((l) => alternates[l]);
+const ogImage = seo.ogImage ? new URL(seo.ogImage, site).href : undefined;
+const meta = LOCALE_META[locale];
+/** El sitio no se indexa hasta que se publique de verdad: PUBLIC_INDEXAR=si. */
+const indexar = import.meta.env.PUBLIC_INDEXAR === 'si';
+
+/* Navegación tipo SPA: el contenido sale con un fundido y entra subiendo un poco.
+   Con prefers-reduced-motion el router desactiva las animaciones. */
+const pageIn = { name: 'page-in', duration: '0.45s', easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)', delay: '0.06s', fillMode: 'both' };
+const pageOut = { name: 'page-out', duration: '0.22s', easing: 'ease-in', fillMode: 'both' };
+const pageAnim = { forwards: { old: pageOut, new: pageIn }, backwards: { old: pageOut, new: pageIn } };
+---
+
+<!doctype html>
+<html lang={meta.htmlLang} class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{seo.metaTitle}</title>
+    <meta name="description" content={seo.metaDescription} />
+    {!indexar && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={canonical} />
+    {altLocales.map((l) => <link rel="alternate" hreflang={LOCALE_META[l].htmlLang} href={new URL(alternates[l]!, site).href} />)}
+    {alternates[DEFAULT_LOCALE] && <link rel="alternate" hreflang="x-default" href={new URL(alternates[DEFAULT_LOCALE]!, site).href} />}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={sitio.nombre} />
+    <meta property="og:title" content={seo.metaTitle} />
+    <meta property="og:description" content={seo.metaDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={meta.ogLocale} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="theme-color" content="#2e5076" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script is:inline>
+      document.documentElement.classList.remove('no-js');
+    </script>
+    <ClientRouter />
+    <slot name="head" />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        name: sitio.nombre,
+        url: site.href,
+        applicationCategory: 'BusinessApplication',
+        operatingSystem: 'Web',
+        description: sitio.descripcion,
+      })}
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">{sitio.a11y.saltar}</a>
+    <Header sitio={sitio} locale={locale} alternates={alternates} enInicio={enInicio} />
+    <main id="contenido" transition:name="page" transition:animate={pageAnim}>
+      <slot />
+    </main>
+    <Footer sitio={sitio} locale={locale} />
+    <CookieBanner sitio={sitio} />
+    <script>
+      import '@/scripts/site.ts';
+    </script>
+  </body>
+</html>

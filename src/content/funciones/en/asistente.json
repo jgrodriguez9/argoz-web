@@ -1,0 +1,49 @@
+{
+  "id": "asistente",
+  "orden": 1,
+  "grupo": "atiende",
+  "slug": "ai-assistant",
+  "icono": "M12 3v3M7 9h10a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-4a3 3 0 0 1 3-3zM9 14h.01M15 14h.01",
+  "nombre": "AI assistant",
+  "corto": "Replies and books on WhatsApp, 24/7",
+  "largo": "Replies in your brand’s voice with your business’s real information, understands voice notes and books on its own. If it doesn’t know something or there’s a complaint, it hands the chat to you.",
+  "anclaInicio": "como-contesta",
+  "anclaTexto": "See how it replies",
+  "seo": {
+    "metaTitle": "AI assistant | Argoz",
+    "metaDescription": "Replies in your brand’s voice with your business’s real information, understands voice notes and books on its own. If it doesn’t know something or there’s a complaint, it hands the chat to you. Start your free 14-day trial, no card needed."
+  },
+  "titular": "An AI assistant that replies and books on your WhatsApp, at any hour.",
+  "beneficios": [
+    {
+      "titulo": "Replies instantly",
+      "texto": "It answers in seconds, day and night, with your business’s real information: services, prices, hours and address."
+    },
+    {
+      "titulo": "Books on its own",
+      "texto": "It checks your calendar and only offers open times. It books, moves or cancels appointments based on the permissions you give it."
+    },
+    {
+      "titulo": "Knows when to hand over",
+      "texto": "If there’s a complaint, it doesn’t know something or the client asks for a person, it hands the chat to you and steps aside."
+    }
+  ],
+  "incluye": [
+    "1,500 replies a month included",
+    "Understands voice notes",
+    "Learns from your website and your FAQs",
+    "Permissions per action: does it alone, leaves it to confirm or passes it to your team",
+    "Pauses when you reply and comes back when you ask",
+    "Test chat to see how it replies before turning it on"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/asistente.svg",
+    "alt": "Argoz screen: AI assistant"
+  },
+  "giros": [
+    "salones",
+    "consultorio",
+    "restaurante",
+    "hotel"
+  ]
+}

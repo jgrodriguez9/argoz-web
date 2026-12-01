@@ -1,0 +1,30 @@
+/* Páginas por función (clases xf-, dentro de .xf). Se apoyan en landing.css y giro.css. */
+.xf .xf-sello { display: flex; align-items: center; gap: 12px; }
+.xf .xf-icono { width: 60px; height: 60px; border-radius: 50%; background: #a0e2f9; color: #13263a; display: flex; align-items: center; justify-content: center; flex: none; }
+.xf .xa-fn-estado { font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; padding: 5px 12px 4px; border-radius: 999px; background: #a0e2f9; color: #000000; white-space: nowrap; }
+.xf .xf-captura { flex: 1 1 480px; min-width: 0; margin: 0; background: #18354f; border-radius: 28px; padding: 12px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }
+.xf .xf-captura img { display: block; width: 100%; height: auto; border-radius: 18px; }
+
+.xf .xf-lado { flex: 0 1 380px; background: #cee8ef; color: #18354f; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 12px; }
+.xf .xf-lado-sub { font-family: 'Barlow', sans-serif; font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.05; }
+
+.xf .xa-panel.xf-panel { border-radius: 56px; padding: 48px 64px; }
+.xf .xf-giros { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.xf .xf-giro { display: flex; flex-direction: column; gap: 10px; height: 100%; background: #ffffff; color: #000000; border-radius: 24px; padding: 24px; text-decoration: none; transition: box-shadow .2s ease; }
+.xf .xf-giro:hover, .xf .xf-giro:focus-visible { box-shadow: 0 0 0 2px #2e5076; }
+.xf .xf-giro-nombre { font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: #cb3561; }
+.xf .xf-giro-texto { font-family: 'Barlow', sans-serif; font-size: 20px; font-weight: 500; line-height: 1.15; letter-spacing: -0.015em; }
+
+.xf .xf-otras { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.xf .xf-otra { display: flex; gap: 14px; align-items: flex-start; height: 100%; padding: 18px; border-radius: 20px; background: #eef7fa; color: #000000; text-decoration: none; transition: background-color .15s ease; }
+.xf .xf-otra:hover, .xf .xf-otra:focus-visible { background: #cee8ef; }
+.xf .xf-otra-icono { width: 44px; height: 44px; border-radius: 50%; background: #a0e2f9; color: #13263a; display: flex; align-items: center; justify-content: center; flex: none; }
+.xf .xf-otra-txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.xf .xf-otra-nombre { font-family: 'Barlow', sans-serif; font-size: 19px; font-weight: 600; line-height: 1.15; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.xf .xf-otra-corto { font-size: 14px; line-height: 1.4; color: #3a4a5e; }
+
+@media (max-width: 760px) {
+  .xf .xa-panel.xf-panel { padding: 28px 20px 36px; border-radius: 40px; }
+  .xf .xf-lado { flex-basis: 100%; padding: 28px; }
+  .xf .xf-lado-sub { font-size: 24px; }
+}

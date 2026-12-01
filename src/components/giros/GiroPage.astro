@@ -1,0 +1,317 @@
+---
+/**
+ * Página de un giro (/giros/<giro>/ y /en/industries/<giro>/), para mandarla a un
+ * posible cliente por WhatsApp o correo. Todo el contenido sale de las colecciones
+ * giros y guias (src/content); este archivo solo lo acomoda con el lenguaje visual
+ * del inicio (clases xa- de landing.css y xg- de giro.css).
+ */
+import type { Locale } from '@/lib/tipos';
+import { alternatesGiro, getGiro, getGuia, getSitio } from '@/lib/contenido';
+import { ancla, rutaGuia } from '@/lib/i18n';
+import Base from '@/layouts/Base.astro';
+import '@/styles/landing.css';
+import '@/styles/giro.css';
+
+interface Props {
+  /** Clave del giro: el nombre de su archivo en src/content/giros/<idioma>/. */
+  giro: string;
+  locale: Locale;
+}
+const { giro, locale } = Astro.props;
+const [sitio, c, guia, alternates] = await Promise.all([getSitio(locale), getGiro(giro, locale), getGuia(giro, locale), alternatesGiro(giro)]);
+const listo = guia.listo;
+const es = locale === 'es';
+const t = es
+  ? {
+      volver: 'Giros',
+      prueba: 'Pruébalo gratis por 14 días',
+      escribenos: 'Escríbenos por WhatsApp',
+      confianza: 'No te pedimos tarjeta para iniciar · Cancela cuando quieras · Listo en minutos',
+      dia: 'El día a día',
+      asi: 'Así se ve en Argoz',
+      solos: 'Mensajes automáticos',
+      precio: 'Un solo plan',
+      precioTitulo: '3,000 MXN al mes, más IVA.',
+      precioTexto: 'Todo incluido: asistente de IA con 1,500 respuestas al mes, agenda, clientes, mensajes automáticos, estadísticas y hasta 5 accesos para tu equipo. También puedes pagar cada 6 meses o al año con descuento.',
+      verPrecios: 'Ver planes y precios',
+      preguntas: 'Preguntas frecuentes',
+      preguntasPill: 'Preguntas',
+      crear: 'Crear mi cuenta',
+      otros: 'Argoz se adapta a todos los giros.',
+      verGiros: 'Ver todos los giros',
+      ia: 'IA',
+      ejemplo: 'Datos de ejemplo.',
+      desliza: 'Desliza →',
+      deslizaAria: 'Ver el siguiente mensaje',
+      enCel: 'Captura de Argoz en el celular',
+      listo: 'Listo para usar',
+      viene: 'Ya viene listo',
+      haces: 'Lo que haces tú',
+      guia: 'Ver la guía paso a paso',
+    }
+  : {
+      volver: 'Industries',
+      prueba: 'Start your free 14-day trial',
+      escribenos: 'Message us on WhatsApp',
+      confianza: 'No card needed to start · Cancel anytime · Ready in minutes',
+      dia: 'Day to day',
+      asi: 'How it looks in Argoz',
+      solos: 'Automated messages',
+      precio: 'One plan',
+      precioTitulo: '3,000 MXN a month, plus VAT.',
+      precioTexto: 'Everything included: AI assistant with 1,500 replies a month, calendar, clients, automated messages, insights and up to 5 team logins. You can also pay every 6 months or yearly at a discount.',
+      verPrecios: 'See plans and pricing',
+      preguntas: 'Frequently asked questions',
+      preguntasPill: 'FAQ',
+      crear: 'Create my account',
+      otros: 'Argoz adapts to every type of business.',
+      verGiros: 'See all business types',
+      ia: 'AI',
+      ejemplo: 'Sample data.',
+      desliza: 'Swipe →',
+      deslizaAria: 'Show the next message',
+      enCel: 'Argoz on a phone',
+      listo: 'Ready to use',
+      viene: 'Already set up',
+      haces: 'What you do',
+      guia: 'See the step-by-step guide',
+    };
+const whatsapp = `${sitio.enlaces.whatsapp}?text=${encodeURIComponent(c.whatsapp)}`;
+const registro = sitio.enlaces.registro;
+---
+
+<Base locale={locale} sitio={sitio} seo={c.seo} alternates={alternates}>
+  <div class="xl xg" style="width: 100%">
+    <!-- 1. HERO: el giro y una conversación real del asistente -->
+    <section class="xa-hero xg-hero" style="background: #2e5076; color: #ffffff">
+      <div class="xa-wrap" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+        <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+          <p class="xg-miga"><a href={ancla('giros', locale)}>{t.volver}</a> <span aria-hidden="true">/</span> {c.nombre}</p>
+          <h1 class="xg-h1">{c.titulo}</h1>
+          <p class="xa-lead" style="max-width: 560px">{c.intro}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 14px">
+            <a href={registro} class="xa-btn">{t.prueba}</a>
+            <a href={whatsapp} target="_blank" rel="noopener" class="xa-btn xa-btn--light">{t.escribenos}</a>
+          </div>
+          <p style="font-size: 14px">{t.confianza}</p>
+        </div>
+        <div style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center">
+          <div role="img" aria-label={c.chat.quien} class="xg-tel">
+            <div class="xg-tel-pantalla">
+              <div class="xg-wa-barra">
+                <span class="xg-wa-avatar">{c.chat.iniciales}</span>
+                <span style="display: flex; flex-direction: column"><span style="font-weight: 700; font-size: 15px">{c.chat.negocio}</span><span style="font-size: 12px; opacity: 0.85">{es ? 'en línea' : 'online'}</span></span>
+              </div>
+              <div class="xg-wa-chat">
+                {
+                  c.chat.mensajes.map((m) =>
+                    m.de === 'dia' ? (
+                      <div class="xg-wa-dia">{m.texto}</div>
+                    ) : (
+                      <div class={m.de === 'cliente' ? 'xg-wa-yo' : 'xg-wa-el'}>
+                        {m.texto}{' '}
+                        {m.hora && (
+                          <span class="xg-wa-hora">
+                            {m.hora}
+                            {m.de === 'ia' ? ` · ${t.ia}` : ''}
+                          </span>
+                        )}
+                        {m.botones && (
+                          <span class="xg-wa-botones">
+                            {m.botones.map((b) => (
+                              <span>{b}</span>
+                            ))}
+                          </span>
+                        )}
+                      </div>
+                    ),
+                  )
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EL DÍA A DÍA: lo que se pierde hoy -->
+    <section class="xa-sec" style="padding-bottom: 0">
+      <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
+        <div class="xa-head-c">
+          <p class="xa-pill xa-pill--sky">{t.dia}</p>
+        </div>
+        <div class="xa-panel">
+          <div class="xa-stack" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+            {
+              c.dolores.map((d) => (
+                <article class="xa-card">
+                  <p class="xa-label" style="color: #cb3561; margin: 0 0 14px">{d.etiqueta}</p>
+                  <h3>{d.titulo}</h3>
+                  <p>{d.texto}</p>
+                </article>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ASÍ SE VE: funciones con capturas reales -->
+    <section class="xa-sec" style="padding-bottom: 0">
+      <div class="xa-wrap xa-feat" style="display: flex; flex-direction: column; gap: 112px">
+        <div class="xa-head-c" style="margin-bottom: -48px">
+          <p class="xa-pill xa-pill--sky">{t.asi}</p>
+        </div>
+        {
+          c.funciones.map((f, i) => (
+            <div class={`xg-fila${i % 2 ? ' xg-fila--inv' : ''}`}>
+              <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+                <p class="xa-pill xa-pill--sky" style="align-self: flex-start">{f.pill}</p>
+                <h3>{f.titulo}</h3>
+                <p class="xa-lead">{f.texto}</p>
+                <ul class="xa-checks">
+                  {f.puntos.map((p) =>
+                    typeof p === 'string' ? (
+                      <li>{p}</li>
+                    ) : (
+                      <li>
+                        {p.texto} <span class="xa-fn-estado xg-pronto">{sitio.estados.pronto}</span>
+                      </li>
+                    ),
+                  )}
+                </ul>
+              </div>
+              <figure class="xg-captura">
+                <div class="xg-tel xg-tel--captura">
+                  <img src={f.captura.src} alt={f.captura.alt} width="780" height="1688" loading="lazy" decoding="async" />
+                </div>
+              </figure>
+            </div>
+          ))
+        }
+        <p style="font-size: 13px; text-align: center; margin-top: -64px">{t.ejemplo}</p>
+      </div>
+    </section>
+
+    <!-- 4. LO QUE SALE SOLO: los textos reales de la app -->
+    <section class="xa-sec" style="padding-top: 72px; padding-bottom: 0">
+      <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 40px">
+        <div class="xa-head-c">
+          <p class="xa-pill xa-pill--sky">{t.solos}</p>
+          <h2 class="xa-display">{c.automaticos.titulo}</h2>
+          <p class="xa-lead">{c.automaticos.intro}</p>
+        </div>
+        <div class="xa-panel xa-panel--mist">
+          <ol class="xg-avisos xa-carousel" tabindex="0" aria-label={c.automaticos.titulo}>
+            {
+              c.automaticos.lista.map((a) => (
+                <li class="xg-aviso">
+                  <p class="xa-label xg-aviso-cuando" style="color: #2e5076">
+                    {a.cuando}
+                    {a.pronto && <span class="xa-fn-estado">{sitio.estados.pronto}</span>}
+                  </p>
+                  <p class="xg-aviso-titulo">{a.titulo}</p>
+                  <div class="xg-burbuja">
+                    {a.texto}
+                    {a.botones && (
+                      <span class="xg-wa-botones">
+                        {a.botones.map((b) => (
+                          <span>{b}</span>
+                        ))}
+                      </span>
+                    )}
+                  </div>
+                </li>
+              ))
+            }
+          </ol>
+          <button type="button" class="xa-dots-hint" data-desliza aria-label={t.deslizaAria}>
+            {t.desliza}
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. YA VIENE LISTO: lo que arma el giro y lo poco que haces tú -->
+    <section class="xa-sec">
+      <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 40px">
+        <div class="xa-head-c">
+          <p class="xa-pill xa-pill--sky">{t.listo}</p>
+          <h2 class="xa-display">{listo.titulo}</h2>
+          <p class="xa-lead">{listo.intro}</p>
+        </div>
+        <div class="xg-listo">
+          <div class="xg-listo-viene">
+            <h3>{t.viene}</h3>
+            <ul class="xg-checks">
+              {listo.viene.map((v) => (
+                <li>{v}</li>
+              ))}
+            </ul>
+          </div>
+          <div class="xg-listo-haces">
+            <h3>{t.haces}</h3>
+            <p class="xg-tiempo">{listo.tiempo}</p>
+            <ol class="xg-haces">
+              {listo.haces.map((h) => (
+                <li>{h}</li>
+              ))}
+            </ol>
+            <a href={rutaGuia(c.slug, locale)} class="xa-btn xa-btn--light" style="align-self: flex-start">{t.guia}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PRECIO -->
+    <section class="xa-sec" style="background: #2e5076; color: #ffffff">
+      <div class="xa-wrap" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between">
+        <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 18px">
+          <p class="xa-pill xa-pill--sky" style="align-self: flex-start">{t.precio}</p>
+          <h2 class="xa-display">{t.precioTitulo}</h2>
+          <p class="xa-lead" style="max-width: 620px">{t.precioTexto}</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+          <a href={registro} class="xa-btn">{t.prueba}</a>
+          <a href={ancla('precios', locale)} style="color: #a0e2f9; font-weight: 600">{t.verPrecios}</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PREGUNTAS -->
+    <section class="xa-sec">
+      <div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px">
+        <div class="xa-head-l" style="margin-bottom: 32px">
+          <p class="xa-pill xa-pill--sky">{t.preguntasPill}</p>
+          <h2 class="xa-display">{t.preguntas}</h2>
+        </div>
+        {
+          c.preguntas.map((q, i) => (
+            <details class={`xg-pregunta${i === c.preguntas.length - 1 ? ' xg-pregunta--ultima' : ''}`}>
+              <summary>{q.p}</summary>
+              <p style="margin-top: 12px">{q.r}</p>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- 8. CIERRE -->
+    <section class="xa-sec" style="background: #578ec9; color: #ffffff">
+      <div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 26px; align-items: center; text-align: center">
+        <h2 class="xa-display">{c.cierre.titulo}</h2>
+        <p style="font-family: 'Barlow', sans-serif; font-weight: 300; font-size: 24px; line-height: 1.4">{c.cierre.texto}</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
+          <a href={registro} class="xa-btn">{t.crear}</a>
+          <a href={whatsapp} target="_blank" rel="noopener" class="xa-btn xa-btn--light">{t.escribenos}</a>
+        </div>
+        <p style="font-size: 15px">{t.otros} <a href={ancla('giros', locale)} style="color: #ffffff; font-weight: 600">{t.verGiros}</a></p>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { deslizar } from '@/scripts/desliza';
+  document.addEventListener('astro:page-load', deslizar);
+</script>

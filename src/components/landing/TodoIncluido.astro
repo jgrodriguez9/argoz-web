@@ -1,0 +1,123 @@
+---
+/**
+ * Sección «Todo lo que hace Argoz» del inicio: una tarjeta por función, con su
+ * ancla (/#paquetes…) y el enlace a su página. Los datos salen de las colecciones
+ * funciones y grupos-funciones. En celular, cada grupo es un carrusel como el de
+ * los giros (el «Desliza →» lo maneja Inicio.astro).
+ */
+import type { Locale } from '@/lib/tipos';
+import { getGruposFunciones, getSitio } from '@/lib/contenido';
+import { rutaFuncion } from '@/lib/i18n';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const [sitio, grupos] = await Promise.all([getSitio(locale), getGruposFunciones(locale)]);
+const t = sitio.todoIncluido;
+const prueba = sitio.enlaces.registro;
+const ultimo = grupos.length - 1;
+---
+
+<section id="funciones" class="xa-sec" style="padding-bottom: 0">
+  <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
+    <div class="xa-head-c">
+      <p class="xa-pill xa-pill--navy">{t.pill}</p>
+      <h2 class="xa-display" set:html={t.titulo} />
+      <p class="xa-lead">{t.lead}</p>
+    </div>
+  </div>
+  <div class="xa-panel xa-panel--mist xa-fn-panel" style="margin-top: 56px">
+    <div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
+      {
+        grupos.map((g, gi) => (
+          <div class="xa-fn-grupo">
+            <div class="xa-fn-cabeza xa-stack">
+              <p class="xa-label" style="color: #cb3561">{g.titulo}</p>
+              <p class="xa-fn-sub">{g.sub}</p>
+            </div>
+            <div>
+              <div class="xa-carousel xa-fn-grid" tabindex="0" role="region" aria-label={`${t.grupoAria} ${g.titulo.toLowerCase()}`}>
+                {g.funciones.map((f) => (
+                  <article id={f.id} class="xa-card xa-fn-card">
+                    <div class="xa-fn-top">
+                      <span class="xa-fn-icono" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <path d={f.icono} />
+                        </svg>
+                      </span>
+                      {f.estado && <span class="xa-fn-estado">{sitio.estados[f.estado]}</span>}
+                    </div>
+                    <h3>{f.nombre}</h3>
+                    <p>{f.largo}</p>
+                    <a href={rutaFuncion(f.slug, locale)} class="xa-ver-mas" aria-label={`${t.conocer}: ${f.nombre}`}>
+                      {t.conocer}
+                    </a>
+                  </article>
+                ))}
+                {gi === ultimo && (
+                  <div class="xa-fn-cta">
+                    <h3>{t.ctaTitulo}</h3>
+                    <p>{t.ctaTexto}</p>
+                    <div class="xa-fn-cta-botones">
+                      <a href={prueba} class="xa-btn">{t.ctaPrueba}</a>
+                      <a href="#precios" class="xa-btn xa-btn--light">{t.verPrecios}</a>
+                    </div>
+                  </div>
+                )}
+              </div>
+              <button type="button" class="xa-dots-hint" data-desliza aria-label={t.deslizaAria}>
+                {t.desliza}
+              </button>
+            </div>
+          </div>
+        ))
+      }
+      <div class="xa-fn-cta xa-fn-cta-cel">
+        <h3>{t.ctaTitulo}</h3>
+        <p>{t.ctaTexto}</p>
+        <div class="xa-fn-cta-botones">
+          <a href={prueba} class="xa-btn">{t.ctaPrueba}</a>
+          <a href="#precios" class="xa-btn xa-btn--light">{t.verPrecios}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+  /* Va después de la Demo y antes de una sección blanca: redondeado completo. */
+  .xa-panel.xa-fn-panel { border-radius: 56px; padding: 56px 64px 64px; }
+  .xa-fn-grupo { display: flex; flex-direction: column; gap: 18px; }
+  .xa-fn-cabeza { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
+  .xa-fn-sub { font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 28px; letter-spacing: -0.02em; line-height: 1.1; }
+  .xa-fn-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+  .xa-fn-grid > * { grid-column: span 2; }
+  .xa-fn-grid > :nth-child(n + 4) { grid-column: span 3; }
+  .xa-fn-card { scroll-margin-top: calc(var(--header-h) + 24px); }
+  .xa-fn-card:target { box-shadow: 0 0 0 3px #2e5076; }
+  .xa-fn-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+  .xa-fn-icono { width: 52px; height: 52px; border-radius: 50%; background: #a0e2f9; color: #13263a; display: flex; align-items: center; justify-content: center; flex: none; }
+  .xa-fn-estado { font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; padding: 5px 12px 4px; border-radius: 999px; background: #a0e2f9; color: #000000; white-space: nowrap; }
+  .xa-fn-cta { background: #2e5076; color: #ffffff; border-radius: 24px; padding: 28px 28px 30px; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+  .xa-fn-cta h3 { font-size: 30px; font-weight: 500; line-height: 1.02; letter-spacing: -0.02em; }
+  .xa-fn-cta p { font-size: 15px; }
+  .xa-fn-cta-botones { display: flex; gap: 10px; flex-wrap: wrap; }
+  .xa-fn-cta .xa-btn { padding: 14px 28px 12px; }
+  .xa-fn-cta-cel { display: none; }
+  @media (max-width: 1100px) {
+    .xa-fn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .xa-fn-grid > *,
+    .xa-fn-grid > :nth-child(n + 4) { grid-column: span 1; }
+    .xa-fn-grid > :last-child:nth-child(odd) { grid-column: span 2; }
+  }
+  @media (max-width: 760px) {
+    .xa-panel.xa-fn-panel { padding: 32px 0 40px; border-radius: 40px; }
+    .xa-fn-sub { font-size: 22px; }
+    .xa-fn-cabeza { flex-direction: column; gap: 4px; }
+    .xa-fn-grid .xa-fn-cta { display: none; }
+    .xa-fn-cta.xa-fn-cta-cel { display: flex; margin: 0 20px; padding: 24px 20px; }
+    .xa-fn-cta h3 { font-size: 24px; }
+    .xa-fn-icono { width: 44px; height: 44px; }
+  }
+</style>

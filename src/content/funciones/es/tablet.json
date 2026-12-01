@@ -1,0 +1,45 @@
+{
+  "id": "tablet",
+  "orden": 10,
+  "grupo": "organiza",
+  "slug": "tablet-de-recepcion",
+  "icono": "M6 3h12v18H6zM11 18h2",
+  "nombre": "Tablet de recepción",
+  "corto": "La agenda del día, con PIN",
+  "largo": "La agenda del día en recepción, con PIN y sin mostrar teléfonos de clientes: tu equipo marca quién llegó.",
+  "seo": {
+    "metaTitle": "Tablet de recepción | Argoz",
+    "metaDescription": "La agenda del día en recepción, con PIN y sin mostrar teléfonos de clientes: tu equipo marca quién llegó. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "La agenda del día en recepción, con PIN.",
+  "beneficios": [
+    {
+      "titulo": "Para quien recibe al cliente",
+      "texto": "En la tablet solo se ven las citas de hoy, con botones grandes para marcar quién llegó."
+    },
+    {
+      "titulo": "Sin teléfonos a la vista",
+      "texto": "La pantalla de recepción no muestra los datos de contacto de tus clientes."
+    },
+    {
+      "titulo": "Queda registro",
+      "texto": "Cada cambio guarda quién lo marcó y a qué hora."
+    }
+  ],
+  "incluye": [
+    "Botones «Ya llegó», «No llegó» y «Terminó»",
+    "PIN de 4 números por persona",
+    "No ocupa los accesos de tu equipo",
+    "Funciona en cualquier tablet con navegador"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/tablet.svg",
+    "alt": "Pantalla de Argoz: Tablet de recepción"
+  },
+  "giros": [
+    "restaurante",
+    "salones",
+    "clases",
+    "consultorio"
+  ]
+}

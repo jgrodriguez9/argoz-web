@@ -1,0 +1,168 @@
+{
+  "clave": "tours",
+  "orden": 6,
+  "slug": "tours",
+  "nombreMenu": "Tours",
+  "seo": {
+    "metaTitle": "Reservas de tours por WhatsApp con IA, en español e inglés | Argoz",
+    "metaDescription": "Argoz reserva lugares en tus salidas por WhatsApp, respeta el cupo de cada tour, contesta en inglés y la tarde anterior le manda al viajero el punto de encuentro y qué traer. 14 días gratis."
+  },
+  "nombre": "Tours",
+  "singular": "operadora de tours",
+  "titulo": "Tus viajeros reservan su lugar por WhatsApp, en español o en inglés.",
+  "intro": "Argoz contesta a cualquier hora, reserva lugares en cada salida hasta su cupo y la tarde anterior le manda a cada viajero el punto de encuentro y qué traer, para que tus salidas empiecen a tiempo.",
+  "whatsapp": "Hola, tengo una operadora de tours y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Ruta Maya Tours",
+    "iniciales": "RM",
+    "quien": "Una turista escribe en inglés de noche y el asistente le reserva el tour de cenotes",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi! Do you have the cenotes tour tomorrow morning for 2 people?",
+        "hora": "10:15 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi! Yes, tomorrow at 8:00 am there are spots for 2. It’s $1,100 MXN per person. Can I have the name for the booking?",
+        "hora": "10:15 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Emily Carter",
+        "hora": "10:16 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Done, Emily: 2 spots on the cenotes tour tomorrow at 8:00 am. Bring a swimsuit, a towel, a change of clothes and biodegradable sunscreen (regular sunscreen isn’t allowed in the water).",
+        "hora": "10:16 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Al día siguiente del tour"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Emily, how was your visit to Ruta Maya Tours on Thursday, November 26? You can share your feedback on this visit here: g.page/r/ruta-maya/review Your answer helps us improve.",
+        "hora": "11:00 am"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Otro horario",
+      "titulo": "Te escriben cuando ya cerraste",
+      "texto": "El turista planea su día en la noche, desde el hotel, muchas veces en inglés. Si nadie contesta, reserva con quien sí respondió."
+    },
+    {
+      "etiqueta": "Cupo",
+      "titulo": "La camioneta tiene lugares contados",
+      "texto": "Llevar el cupo de cada salida en libreta o en el chat termina en sobreventas o en salidas medio vacías."
+    },
+    {
+      "etiqueta": "Retrasos",
+      "titulo": "Una salida que espera a quien no sabía dónde era",
+      "texto": "Si el viajero no tiene claro el punto de encuentro y qué traer, el grupo sale tarde y el itinerario no se cumple."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Cada salida, con su cupo.",
+      "texto": "Tus tours salen a sus horas con un número de lugares. El asistente reserva mientras haya cupo y tú ves cuántos van en cada salida.",
+      "puntos": [
+        "Precio por persona y por niño, y mínimo de personas por tour",
+        "Reserva con al menos 12 horas de anticipación (lo cambias)",
+        "Salidas de lunes a domingo; las armas a tu medida"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tours-agenda.svg",
+        "alt": "Agenda de Argoz de una operadora de tours: las salidas del día con sus lugares ocupados"
+      }
+    },
+    {
+      "pill": "Recuerda",
+      "titulo": "«Mañana sales», con el punto de encuentro y qué traer.",
+      "texto": "La tarde anterior, en lugar del recordatorio normal, le llega a cada viajero la hora, el punto de encuentro y lo que debe llevar, con «Confirmo» o «Necesito cambiar».",
+      "puntos": [
+        "De 5 a 9 de la noche del día anterior",
+        "A quien escribe en inglés le llegan en inglés la confirmación, el recordatorio y la reseña",
+        "Si cambia, el asistente le ofrece otra salida"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tours-mensajes.svg",
+        "alt": "Mensaje automático «Mañana sales» de una operadora de tours en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada viajero, en su idioma.",
+      "texto": "En la ficha ves su reserva, cuántas personas son y en qué idioma le llegan los avisos. El asistente contesta en el idioma en que le escriben.",
+      "puntos": [
+        "Confirmación, recordatorio y reseña en inglés para quien escribe en inglés",
+        "Notas de cada reserva: alergias, hotel, edad de los niños",
+        "Reseña en Google al día siguiente del tour"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/tours-ficha.svg",
+        "alt": "Ficha de una viajera en Argoz con su reserva para 2 y los avisos en inglés"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu viajero, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para tours. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "Al reservar desde la app",
+        "titulo": "Confirmación",
+        "texto": "Hola Rubén, tu lugar en Ruta Maya Tours quedó para el jueves 26 de noviembre a las 8:00 am. Si necesitas cambiarlo, contesta este mensaje."
+      },
+      {
+        "cuando": "La tarde anterior",
+        "titulo": "Mañana sales",
+        "texto": "Hola Rubén, mañana es tu tour de cenotes a las 8:00 am. Punto de encuentro: lobby de tu hotel. Qué traer: traje de baño, toalla y bloqueador biodegradable. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiar"
+        ]
+      },
+      {
+        "cuando": "Para quien escribe en inglés",
+        "titulo": "Confirmation",
+        "texto": "Hi Tom, your booking at Ruta Maya Tours is set for Thursday, November 26 at 10:00 am. If you need to change it, just reply to this message."
+      },
+      {
+        "cuando": "Al día siguiente",
+        "titulo": "Reseña en Google",
+        "texto": "Hola Natalia, ¿cómo te fue en tu tour de cenotes del jueves 26 de noviembre en Ruta Maya Tours? Puedes dejarnos tu opinión sobre esta visita aquí: g.page/r/ruta-maya/review Tu respuesta nos ayuda a mejorar."
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Contesta en inglés?",
+      "r": "Sí. Contesta en el idioma en que le escriben y lo guarda en la ficha del viajero; desde ahí le llegan en inglés la confirmación, el recordatorio y la reseña."
+    },
+    {
+      "p": "¿Puedo tener precio de niño y mínimo de personas?",
+      "r": "Sí. Cada tour tiene su precio por persona, su precio de niño y su mínimo de personas para salir. Lo cambias en Mi negocio."
+    },
+    {
+      "p": "¿Se conecta con plataformas como Viator o GetYourGuide?",
+      "r": "No. Argoz maneja las reservas directas que llegan por tu WhatsApp. Lo que vendas en otras plataformas lo apartas en la Agenda para que el cupo cuadre."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que ningún viajero reserve con otro por un mensaje sin contestar.",
+    "texto": "Pruébalo 14 días gratis con tus tours. Si en ese tiempo no llena tus salidas ni te ahorra tiempo, no continúas y no pagas nada."
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "clave": "obras",
+  "orden": 13,
+  "slug": "proyectos-y-obras",
+  "nombreMenu": "Proyectos y obras",
+  "seo": {
+    "metaTitle": "Visitas, cotizaciones y avances de obra por WhatsApp con IA | Argoz",
+    "metaDescription": "Argoz agenda por WhatsApp la visita de diagnóstico o la videollamada, da seguimiento a la cotización y le cuenta al cliente cómo va su obra hasta la entrega. Para albercas, construcción, remodelación, paneles solares y más. 14 días gratis."
+  },
+  "nombre": "Proyectos y obras",
+  "singular": "negocio",
+  "titulo": "De la primera visita a la entrega, con el cliente al tanto.",
+  "intro": "Argoz agenda la visita de diagnóstico o la videollamada, pide fotos del lugar, sigue la cotización hasta que el cliente decide y le cuenta cómo va su obra cada vez que tu equipo escribe un avance.",
+  "whatsapp": "Hola, tengo un negocio de proyectos u obras y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Azul Profundo Albercas",
+    "iniciales": "AP",
+    "quien": "Un cliente pide presupuesto para una alberca y el asistente agenda la visita",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hola, quiero cotizar una alberca para mi casa",
+        "hora": "6:50 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hola, con gusto. Para cotizar primero hacemos una visita de diagnóstico de una hora en tu casa, o una videollamada de 30 minutos. Si tienes fotos del patio, mándalas por aquí. ¿Qué prefieres y qué día te queda?",
+        "hora": "6:50 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "La visita, el jueves en la mañana. Es en Calle 21 #340, Montebello",
+        "hora": "6:53 pm"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Eduardo, tu visita de Azul Profundo Albercas quedó para el jueves 26 de noviembre a las 10:00 am, en Calle 21 #340, Montebello. Si necesitas cambiarla, contesta este mensaje.",
+        "hora": "6:53 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "3 semanas después"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Eduardo, así va tu obra con Azul Profundo Albercas: ya terminamos la excavación y mañana colamos la losa del fondo. Cualquier duda, contéstanos por aquí.",
+        "hora": "5:30 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Visitas",
+      "titulo": "Vas a cotizar sin saber qué hay",
+      "texto": "Sin fotos ni medidas, la primera visita se va en ver lo que pudo resolverse con una videollamada."
+    },
+    {
+      "etiqueta": "Cotizaciones",
+      "titulo": "Presupuestos grandes que se enfrían",
+      "texto": "Una obra se piensa. Si nadie da seguimiento, la cotización vence y el cliente se va con quien sí le escribió."
+    },
+    {
+      "etiqueta": "Avances",
+      "titulo": "«¿Cómo va mi obra?», todos los días",
+      "texto": "El cliente que no sabe cómo va se preocupa y llama. Un avance a tiempo le da confianza y a ti te ahorra la llamada."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Visita en el lugar o videollamada, con fotos de antes.",
+      "texto": "El asistente agenda la visita de diagnóstico en la dirección del cliente o una videollamada, y le pide fotos del lugar una sola vez. Deja 30 minutos de traslado entre visitas.",
+      "puntos": [
+        "Visita de diagnóstico, videollamada, toma de medidas y revisión de obra",
+        "Horario de lunes a viernes de 9:00 am a 6:00 pm, sábados de 9:00 am a 2:00 pm",
+        "Recordatorio 24 horas antes con «Confirmo»"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/obras-agenda.svg",
+        "alt": "Agenda de Argoz de un negocio de albercas: visitas de diagnóstico y revisiones"
+      }
+    },
+    {
+      "pill": "Avances",
+      "titulo": "«Así va tu obra», cada vez que escribes un avance.",
+      "texto": "Tu equipo escribe en la ficha cómo va el trabajo y al cliente le llega por WhatsApp. Antes de empezar la obra, le llega la cotización con su total, vigente 15 días y con seguimiento a los 3, 7 y 14 días.",
+      "puntos": [
+        "Avances desde que empieza la obra hasta que se entrega",
+        "«¿Pudiste revisar tu cotización?», nunca después de que vence",
+        "Mantenimiento cada año con «Ya casi te toca» (albercas y paneles solares)"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/obras-mensajes.svg",
+        "alt": "Mensaje automático «Así va tu obra» de un negocio de albercas en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada proyecto, en qué etapa va.",
+      "texto": "En la visita ves la dirección, las notas y las fotos que mandó el cliente. Las etapas te dicen a quién visitaste, a quién cotizaste, quién pagó anticipo y qué obras están en curso.",
+      "puntos": [
+        "Etapas: visita agendada, cotizado, anticipo pagado, en obra, entregado",
+        "Historial de conversaciones de WhatsApp en un solo lugar",
+        "Importa tus clientes desde un archivo CSV"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/obras-ficha.svg",
+        "alt": "Visita de diagnóstico en Argoz con la dirección y las notas del cliente"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu cliente, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para proyectos y obras. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "Al mandar la cotización",
+        "titulo": "Tu cotización",
+        "texto": "Hola Eduardo, te compartimos tu cotización COT-0007 de Azul Profundo Albercas: Alberca de concreto 6 × 3 m ($285,000); Bomba y filtro ($32,000). Total: $317,000, vigente hasta el viernes 11 de diciembre. Si tienes dudas o la quieres aceptar, contéstanos por aquí.",
+        "botones": [
+          "La acepto",
+          "Tengo dudas"
+        ]
+      },
+      {
+        "cuando": "A los días",
+        "titulo": "¿Pudiste revisar tu cotización?",
+        "texto": "Hola Eduardo, te recordamos que tu cotización COT-0007 de Azul Profundo Albercas por $317,000 vence el viernes 11 de diciembre. Si tienes dudas, contesta este mensaje.",
+        "botones": [
+          "La acepto",
+          "Tengo dudas"
+        ]
+      },
+      {
+        "cuando": "Cuando escribes un avance",
+        "titulo": "Así va tu obra",
+        "texto": "Hola Eduardo, así va tu obra con Azul Profundo Albercas: ya terminamos la excavación y mañana colamos la losa del fondo. Cualquier duda, contéstanos por aquí."
+      },
+      {
+        "cuando": "Cuando le toca",
+        "titulo": "Ya casi te toca",
+        "texto": "Hola Claudia, te avisamos que según nuestro registro tu mantenimiento de alberca anterior en Azul Profundo Albercas fue el 2 de diciembre de 2025 y ya te corresponde de nuevo. Si quieres agendar, contesta este mensaje.",
+        "botones": [
+          "Agendar"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Para qué tipo de obras sirve?",
+      "r": "Al darte de alta eliges albercas, construcción, remodelación, paneles solares, carpintería y cocinas, o herrería. Cada uno arranca con sus visitas y servicios."
+    },
+    {
+      "p": "¿El asistente da precios?",
+      "r": "No por defecto: en proyectos y obras viene apagado, porque el precio depende de la visita. Tu equipo arma la cotización desde la ficha del cliente."
+    },
+    {
+      "p": "¿Cómo le llegan los avances al cliente?",
+      "r": "Tu equipo escribe el avance en la ficha del cliente y le llega por WhatsApp como «Así va tu obra». Sirve desde que empieza la obra hasta que se entrega."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que cada cliente sepa cómo va su obra.",
+    "texto": "Pruébalo 14 días gratis con tu negocio. Si en ese tiempo no te ordena las visitas ni te ayuda a cerrar cotizaciones, no continúas y no pagas nada."
+  }
+}

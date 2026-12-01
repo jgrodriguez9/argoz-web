@@ -1,0 +1,24 @@
+---
+import { getSitio } from '@/lib/contenido';
+import { INICIO } from '@/lib/i18n';
+import Base from '@/layouts/Base.astro';
+import '@/styles/landing.css';
+
+const sitio = await getSitio('es');
+---
+
+<Base locale="es" sitio={sitio} seo={{ metaTitle: 'Página no encontrada | Argoz', metaDescription: 'La página que buscas no existe o cambió de lugar.' }} alternates={{}}>
+  <div class="xl" style="width: 100%">
+    <section class="xa-hero" style="background: #2e5076; color: #ffffff; min-height: 70vh; padding: calc(var(--header-h) + 96px) 32px 112px">
+      <div class="xa-head-c">
+        <p class="xa-pill xa-pill--hero">404</p>
+        <h1 class="xa-display">Esta página no existe.</h1>
+        <p class="xa-lead">Puede que el enlace haya cambiado. / The link may have changed.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
+          <a href={INICIO.es} class="xa-btn xa-btn--light">Ir al inicio</a>
+          <a href={INICIO.en} class="xa-btn xa-btn--light">Go to home</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>

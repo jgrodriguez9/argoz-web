@@ -1,0 +1,78 @@
+---
+/**
+ * Inicio de Argoz (/ y /en/). El cuerpo de cada idioma está en Cuerpo{Es,En}.astro;
+ * los estilos, en src/styles/landing.css (clases con prefijo xa-).
+ */
+import type { Locale } from '@/lib/tipos';
+import { getSitio } from '@/lib/contenido';
+import { INICIO } from '@/lib/i18n';
+import Base from '@/layouts/Base.astro';
+import CuerpoEs from './CuerpoEs.astro';
+import CuerpoEn from './CuerpoEn.astro';
+import '@/styles/landing.css';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const sitio = await getSitio(locale);
+const calc = {
+  locale: locale === 'es' ? 'es-MX' : 'en-US',
+  costo: sitio.plan.costoMesConIva,
+  una: locale === 'es' ? 'cita' : 'appointment',
+  varias: locale === 'es' ? 'citas' : 'appointments',
+};
+---
+
+<Base locale={locale} sitio={sitio} seo={sitio.seoInicio} alternates={INICIO} enInicio>
+  <div class="xl" style="width: 100%" data-calc-datos={JSON.stringify(calc)}>
+    {locale === 'es' ? <CuerpoEs /> : <CuerpoEn />}
+  </div>
+</Base>
+
+<style is:global>
+  /* Hero: deja lugar al encabezado fijo del sitio. */
+  .xl .xa-hero { padding: calc(var(--header-h) + 72px) 32px 112px; }
+  .xl .xa-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .xl [role='region']:focus-visible,
+  .xl .xa-carousel:focus-visible { outline: 2px solid #2e5076; outline-offset: 4px; }
+  @media (max-width: 760px) {
+    .xl .xa-hero { padding: calc(var(--header-h) + 64px) 20px 72px; }
+    .xl .xa-btn { padding: 14px 24px 12px; text-align: center; }
+  }
+</style>
+
+<script>
+  import { deslizar } from '@/scripts/desliza';
+
+  /** Calculadora: pérdida al mes y al día, y cuántas citas pagan Argoz. */
+  function calcular() {
+    const raiz = document.querySelector<HTMLElement>('[data-calc-datos]');
+    if (!raiz || raiz.dataset.calcListo) return;
+    raiz.dataset.calcListo = '1';
+    const d = JSON.parse(raiz.dataset.calcDatos ?? '{}') as { locale: string; costo: number; una: string; varias: string };
+    const avg = raiz.querySelector<HTMLInputElement>('[data-calc="avg"]');
+    const lost = raiz.querySelector<HTMLInputElement>('[data-calc="lost"]');
+    const salida = (k: string) => raiz.querySelector<HTMLElement>(`[data-calc-out="${k}"]`);
+    const pesos = (n: number) => '$' + n.toLocaleString(d.locale);
+    const pintar = () => {
+      const a = Math.max(0, Number(avg?.value) || 0);
+      const l = Math.max(0, Number(lost?.value) || 0);
+      const mes = Math.round(a * l * 4.3);
+      const dia = Math.round(mes / 30.4);
+      const citas = a > 0 ? Math.ceil(d.costo / a) : 0;
+      const loss = salida('loss');
+      const day = salida('day');
+      const needed = salida('needed');
+      if (loss) loss.textContent = pesos(mes);
+      if (day) day.textContent = pesos(dia);
+      if (needed) needed.textContent = `${citas} ${citas === 1 ? d.una : d.varias}`;
+    };
+    avg?.addEventListener('input', pintar);
+    lost?.addEventListener('input', pintar);
+    pintar();
+  }
+  document.addEventListener('astro:page-load', calcular);
+
+  document.addEventListener('astro:page-load', deslizar);
+</script>

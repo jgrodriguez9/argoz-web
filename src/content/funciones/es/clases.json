@@ -1,0 +1,43 @@
+{
+  "id": "clases",
+  "orden": 7,
+  "grupo": "organiza",
+  "slug": "clases-y-tours-con-cupo",
+  "icono": "M9 11a3 3 0 1 0 0-6a3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M17 11a3 3 0 1 0 0-6M21 20a6 6 0 0 0-4-5.6",
+  "nombre": "Clases y tours con cupo",
+  "corto": "Cada quien aparta su lugar",
+  "largo": "Tu horario fijo con cupo: cada cliente aparta su lugar por WhatsApp y tú ves la lista de cada clase o salida.",
+  "seo": {
+    "metaTitle": "Clases y tours con cupo | Argoz",
+    "metaDescription": "Tu horario fijo con cupo: cada cliente aparta su lugar por WhatsApp y tú ves la lista de cada clase o salida. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Clases y salidas con cupo: cada quien aparta su lugar.",
+  "beneficios": [
+    {
+      "titulo": "Tu horario fijo, con cupo",
+      "texto": "Defines tus clases o salidas de la semana y cuántos lugares tiene cada una."
+    },
+    {
+      "titulo": "Apartan por WhatsApp",
+      "texto": "El asistente aparta el lugar de cada cliente y deja de ofrecer la clase cuando se llena."
+    },
+    {
+      "titulo": "Si algo cambia, todos se enteran",
+      "texto": "Cubres la clase con otro instructor o la cancelas, y los inscritos reciben el aviso con opción de otro horario."
+    }
+  ],
+  "incluye": [
+    "Horario semanal sugerido según tu giro",
+    "Lista de inscritos por clase o salida",
+    "Recordatorio con «Confirmo» o «Necesito cambiarla»",
+    "Asistencia marcada desde la tablet de recepción"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/clases.svg",
+    "alt": "Pantalla de Argoz: Clases y tours con cupo"
+  },
+  "giros": [
+    "clases",
+    "tours"
+  ]
+}

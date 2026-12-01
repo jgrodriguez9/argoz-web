@@ -1,0 +1,49 @@
+{
+  "id": "asistente",
+  "orden": 1,
+  "grupo": "atiende",
+  "slug": "asistente-ia",
+  "icono": "M12 3v3M7 9h10a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-4a3 3 0 0 1 3-3zM9 14h.01M15 14h.01",
+  "nombre": "Asistente con IA",
+  "corto": "Contesta y agenda por WhatsApp, 24/7",
+  "largo": "Contesta en la voz de tu marca con la información real de tu negocio, entiende audios y agenda solo. Si no sabe algo o hay una queja, te pasa la conversación.",
+  "anclaInicio": "como-contesta",
+  "anclaTexto": "Ver cómo responde",
+  "seo": {
+    "metaTitle": "Asistente con IA | Argoz",
+    "metaDescription": "Contesta en la voz de tu marca con la información real de tu negocio, entiende audios y agenda solo. Si no sabe algo o hay una queja, te pasa la conversación. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Un asistente con IA que contesta y agenda en tu WhatsApp, a cualquier hora.",
+  "beneficios": [
+    {
+      "titulo": "Contesta al instante",
+      "texto": "Responde en segundos, de día y de noche, con la información real de tu negocio: servicios, precios, horario y dirección."
+    },
+    {
+      "titulo": "Agenda solo",
+      "texto": "Revisa tu agenda y solo ofrece horarios libres. Aparta, mueve o cancela citas según los permisos que tú le das."
+    },
+    {
+      "titulo": "Sabe cuándo pasarte el chat",
+      "texto": "Si hay una queja, no sabe algo o el cliente pide hablar con una persona, te pasa la conversación y se hace a un lado."
+    }
+  ],
+  "incluye": [
+    "1,500 respuestas al mes incluidas",
+    "Entiende notas de voz",
+    "Aprende de tu página web y de tus preguntas frecuentes",
+    "Permisos por acción: lo hace solo, lo deja por confirmar o lo pasa a tu equipo",
+    "Se pausa cuando tú contestas y regresa cuando se lo pides",
+    "Chat de prueba para ver cómo responde antes de activarlo"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/asistente.svg",
+    "alt": "Pantalla de Argoz: Asistente con IA"
+  },
+  "giros": [
+    "salones",
+    "consultorio",
+    "restaurante",
+    "hotel"
+  ]
+}

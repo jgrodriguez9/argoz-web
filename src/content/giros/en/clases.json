@@ -1,0 +1,191 @@
+{
+  "clave": "clases",
+  "orden": 3,
+  "slug": "classes-and-gyms",
+  "nombreMenu": "Classes & gyms",
+  "seo": {
+    "metaTitle": "Class and Gym Bookings on WhatsApp with AI | Argoz",
+    "metaDescription": "Argoz books spots in your classes on WhatsApp, keeps each class within capacity, reminds them 3 hours before and follows up on trial classes. 14 days free."
+  },
+  "nombre": "Classes and gyms",
+  "singular": "studio or gym",
+  "titulo": "Your students book their spot on WhatsApp and nobody shows up to a full class.",
+  "intro": "Argoz books spots in each class up to its capacity, reminds them 3 hours before so whoever can’t make it frees their spot and follows up on trial classes.",
+  "whatsapp": "Hi, I have a studio or gym and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Estudio Raíz",
+    "iniciales": "ER",
+    "quien": "Someone who has never come asks for a class and the assistant offers the trial class",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, what classes do you have early tomorrow? I’ve never been",
+        "hora": "9:40 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi! Tomorrow there’s yoga at 7:00 am and reformer pilates at 8:00 am. Since it’s your first time, your trial class is free. Which one should I book?",
+        "hora": "9:40 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Yoga at 7. I’m Renata",
+        "hora": "9:41 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Done, Renata: your yoga spot is booked for tomorrow at 7:00 am. Bring comfortable clothes and your mat (if you don’t have one, we’ll lend you one). Arrive 10 minutes early.",
+        "hora": "9:41 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "Next day"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Renata, how was your yoga trial class on Thursday, November 26 at Estudio Raíz? If you have any questions, reply to this message.",
+        "hora": "10:00 am",
+        "botones": [
+          "I have questions"
+        ]
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Capacity",
+      "titulo": "Full classes of people who don’t show up",
+      "texto": "They book a spot, don’t come, and others were left out. Without a reminder, the spot is lost."
+    },
+    {
+      "etiqueta": "Trial",
+      "titulo": "The trial class stays a one-time visit",
+      "texto": "They come, they like it, but nobody writes afterwards. Without follow-up, whoever was going to sign up cools off."
+    },
+    {
+      "etiqueta": "Packages",
+      "titulo": "Tracking every package by hand",
+      "texto": "How many classes they have left, when it expires, who missed. All in a notebook or in the front desk’s memory."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "Every class, with its capacity and instructor.",
+      "texto": "You set up your weekly classes with their time, instructor and spots. The assistant books while there is room and you see how many are in each class.",
+      "puntos": [
+        "Your type of studio comes with its weekly schedule already set up",
+        "If the class is full, it offers another time or adds them to the waitlist",
+        "If it’s for a child, it asks for their name and age"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/clases-agenda.svg",
+        "alt": "Argoz calendar for a yoga studio: the day’s classes with how many spots are taken"
+      }
+    },
+    {
+      "pill": "Reminders",
+      "titulo": "Remind them of the class and follow up on the trial.",
+      "texto": "Three hours before, the reminder arrives with “Confirm”. After their trial class it asks how it went, and your team takes the conversation from there to sign them up.",
+      "puntos": [
+        "Free trial class, paid, or no trial: you decide",
+        {
+          "texto": "“Sessions left” after each class paid with a package",
+          "pronto": true
+        },
+        {
+          "texto": "A heads-up before their package expires, if they have classes left",
+          "pronto": true
+        }
+      ],
+      "captura": {
+        "src": "/placeholders/giros/clases-mensajes.svg",
+        "alt": "Automatic “How was your trial class?” message for a studio in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every student, with their stage.",
+      "texto": "New, trial class, student or didn’t continue: you know where each one stands and who to write to. Their classes, on the same card.",
+      "puntos": [
+        "If they want to sign up or pay their membership, it hands you the conversation",
+        {
+          "texto": "If they have a package and don’t show, the class can still count (if you decide so)",
+          "pronto": true
+        },
+        "Internal notes only your team sees"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/clases-ficha.svg",
+        "alt": "A student’s card in Argoz at the “Trial class” stage with her booked spot"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your student receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for classes (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "3 hours before",
+        "titulo": "Reminder",
+        "texto": "Hi Andrés, this is a reminder of your spot at Estudio Raíz on Thursday, November 26 at 7:00 pm. Can you confirm?",
+        "botones": [
+          "Confirm",
+          "I need to change it"
+        ]
+      },
+      {
+        "cuando": "After the trial class",
+        "titulo": "How was your trial class?",
+        "texto": "Hi Lorena, how was your yoga trial class on Thursday, November 26 at Estudio Raíz? If you have any questions, reply to this message.",
+        "botones": [
+          "I have questions"
+        ]
+      },
+      {
+        "cuando": "When their visit is logged",
+        "titulo": "Sessions left",
+        "pronto": true,
+        "texto": "Hi Elena, we logged your session on Thursday, November 26 at Estudio Raíz. Your 10-class package: you have 4 sessions left.",
+        "botones": [
+          "Book the next one"
+        ]
+      },
+      {
+        "cuando": "Before it expires",
+        "titulo": "Your package expires",
+        "pronto": true,
+        "texto": "Hi Fabiola, your 10-class package at Estudio Raíz expires on Monday, November 30 and you have 2 sessions left. If you want to book, reply to this message.",
+        "botones": [
+          "Book"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it work for gyms, dance or language classes?",
+      "r": "Yes. When you sign up you choose your type: gym and training, yoga and pilates, dance, languages and tutoring, or music and art. Each starts with its classes and weekly schedule."
+    },
+    {
+      "p": "Does it collect sign-up fees or memberships?",
+      "r": "It doesn’t charge: when someone wants to sign up or pay, the assistant hands you the conversation. Soon you’ll be able to log packages on the student’s card so the app keeps count of the classes."
+    },
+    {
+      "p": "Can I change each class’s capacity?",
+      "r": "Yes. Under My business → Classes you change the time, instructor and spots of every class in the week."
+    },
+    {
+      "p": "Do I keep my same WhatsApp number?",
+      "r": "Yes. You keep your number and can keep replying from your phone. When you write, the assistant steps aside."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "Don’t let a spot go empty while someone else was left without one.",
+    "texto": "Try it free for 14 days with your studio or gym. If it doesn’t fill your classes or save you time, you don’t continue and you pay nothing."
+  }
+}

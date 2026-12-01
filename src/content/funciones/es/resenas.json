@@ -1,0 +1,45 @@
+{
+  "id": "resenas",
+  "orden": 4,
+  "grupo": "atiende",
+  "slug": "resenas-en-google",
+  "icono": "M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z",
+  "nombre": "Reseñas en Google",
+  "corto": "Las pide después de la visita",
+  "largo": "Después de la visita, el asistente le pide la reseña al cliente con el enlace directo a tu negocio.",
+  "seo": {
+    "metaTitle": "Reseñas en Google | Argoz",
+    "metaDescription": "Después de la visita, el asistente le pide la reseña al cliente con el enlace directo a tu negocio. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Más reseñas en Google, sin tener que pedirlas tú.",
+  "beneficios": [
+    {
+      "titulo": "Sale sola después de la visita",
+      "texto": "Al día siguiente de que marcas la cita como terminada, tu cliente recibe el mensaje para dejar su reseña."
+    },
+    {
+      "titulo": "Con el enlace directo",
+      "texto": "Un toque y ya está escribiendo la reseña en el perfil de tu negocio, sin buscarte en Google."
+    },
+    {
+      "titulo": "Sin molestar",
+      "texto": "A cada cliente se le pide como máximo una vez cada seis meses, y siempre de día."
+    }
+  ],
+  "incluye": [
+    "Usa el enlace de «Pedir reseñas» de tu perfil de Google",
+    "Sale entre 10:00 am y 8:00 pm",
+    "Texto ya escrito para tu giro",
+    "Lo prendes o apagas cuando quieras"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/resenas.svg",
+    "alt": "Pantalla de Argoz: Reseñas en Google"
+  },
+  "giros": [
+    "restaurante",
+    "salones",
+    "hotel",
+    "tours"
+  ]
+}

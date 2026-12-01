@@ -1,0 +1,387 @@
+---
+/**
+ * Cuerpo de la landing de Argoz en español: copy literal del diseño original. Para cambiar un texto, se cambia aquí.
+ */
+import { REGISTRO_URL, WHATSAPP_URL } from '@/lib/enlaces';
+import Laminas from './Laminas.astro';
+import TodoIncluido from './TodoIncluido.astro';
+
+const locale = 'es';
+const CHAT_ALT = 'Conversación de WhatsApp en Argoz con las respuestas del asistente marcadas como IA';
+const WHATSAPP_PLAN = `${WHATSAPP_URL}?text=${encodeURIComponent('Hola, quiero un plan personalizado de Argoz.')}`;
+---
+
+<!-- 1. HERO -->
+<section id="top" class="xa-hero" style="background: #2e5076; color: #ffffff">
+<div class="xa-wrap" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<h1 style="font-size: clamp(40px, 5.2vw, 62px); line-height: .95; font-weight: 300; letter-spacing: -0.03em">Argoz, tu asistente con IA para WhatsApp que contesta y agenda por ti</h1>
+<p class="xa-lead" style="max-width: 540px"><strong>Contestar en menos de 5 minutos multiplica hasta 8 veces tu conversión.</strong> <strong>Argoz</strong> responde al instante, agenda citas, envía recordatorios y da seguimiento para que ninguna venta se enfríe.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href={REGISTRO_URL} class="xa-btn">Pruébalo gratis por 14 días</a>
+<a href={WHATSAPP_URL} target="_blank" rel="noopener" class="xa-btn xa-btn--light">Escríbenos por WhatsApp</a>
+</div>
+<p style="font-size: 14px; color: #ffffff">No te pedimos tarjeta para iniciar · Cancela cuando quieras · Listo en minutos</p>
+</div>
+<div class="xa-escenario" style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center">
+<div role="img" aria-label="Conversación de WhatsApp: un cliente de la barbería pregunta a las 11:40 pm y el asistente le agenda una cita" style="width: 330px; background: #18354f; border-radius: 36px; padding: 12px; box-shadow: 0 24px 60px rgba(0,0,0,0.35)">
+<div style="background: #ece5dd; border-radius: 26px; overflow: hidden">
+<div style="background: #075e54; color: #ffffff; padding: 14px 16px; display: flex; align-items: center; gap: 10px">
+<span style="width: 34px; height: 34px; border-radius: 50%; background: #ffffff; color: #075e54; font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 14px">BN</span>
+<div style="display: flex; flex-direction: column"><span style="font-weight: 700; font-size: 15px">Barbería Norte</span><span style="font-size: 12px; opacity: 0.85">en línea</span></div>
+</div>
+<div style="padding: 16px 12px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.35; color: #000000">
+<div style="align-self: flex-end; background: #dcf8c6; padding: 8px 10px; border-radius: 10px 10px 2px 10px; max-width: 80%">Hola, ¿tienen lugar mañana para corte y barba? <span style="font-size: 11px; color: #5b6b5b">11:40 pm</span></div>
+<div style="align-self: flex-start; background: #ffffff; padding: 8px 10px; border-radius: 10px 10px 10px 2px; max-width: 85%">¡Hola! Mañana hay lugar a las 11:00 con Toño o a las 4:30 con Andrés. ¿Cuál prefieres? <span style="font-size: 11px; color: #6b6f80">11:40 pm · IA</span></div>
+<div style="align-self: flex-end; background: #dcf8c6; padding: 8px 10px; border-radius: 10px 10px 2px 10px; max-width: 80%">A las 11 con Toño</div>
+<div style="align-self: flex-start; background: #ffffff; padding: 8px 10px; border-radius: 10px 10px 10px 2px; max-width: 85%">Listo, quedó tu cita: mañana 11:00 con Toño. Te mando recordatorio unas horas antes. <span style="font-size: 11px; color: #6b6f80">11:41 pm · IA</span></div>
+<div style="align-self: center; background: #e1f2fb; color: #5b6b7b; font-size: 11px; padding: 3px 10px; border-radius: 8px">Mañana</div>
+<div style="align-self: flex-start; background: #ffffff; padding: 8px 10px; border-radius: 10px 10px 10px 2px; max-width: 85%">Te recordamos tu cita hoy a las 11:00 con Toño en Barbería Norte. <span style="font-size: 11px; color: #6b6f80">8:00 am</span><span style="display: flex; gap: 6px; margin-top: 8px"><span style="flex: 1; text-align: center; color: #3674b4; font-weight: 600; font-size: 13px; border-top: 1px solid #e6e6e6; padding-top: 6px">Confirmo</span><span style="flex: 1; text-align: center; color: #3674b4; font-weight: 600; font-size: 13px; border-top: 1px solid #e6e6e6; padding-top: 6px">Necesito cambiarla</span></span></div>
+<div style="align-self: flex-end; background: #dcf8c6; padding: 8px 10px; border-radius: 10px 10px 2px 10px; max-width: 80%">Confirmo <span style="font-size: 11px; color: #5b6b5b">8:04 am</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 2. CONFIANZA -->
+<section aria-label="Confianza" style="background: #285076; color: #ffffff; padding: 28px 32px">
+<div class="xa-wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; font-size: 14px">
+<div style="display: flex; gap: 12px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a0e2f9" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Integración oficial con WhatsApp Business</div>
+<div style="display: flex; gap: 12px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a0e2f9" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Conserva tu número y sigue contestando desde tu celular</div>
+<div style="display: flex; gap: 12px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a0e2f9" stroke-width="2" aria-hidden="true"><path d="M8 11V6a2 2 0 014 0v5M12 10V5a2 2 0 014 0v6M16 10a2 2 0 014 0v3a8 8 0 01-8 8h-1a7 7 0 01-6-3l-2.5-4a1.8 1.8 0 013-2L8 15"/></svg>Tú tomas el control cuando quieras</div>
+<div style="display: flex; gap: 12px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a0e2f9" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>Acompañamiento personalizado por WhatsApp</div>
+</div>
+</section>
+
+<!-- 3. PROBLEMA -->
+<section class="xa-sec" style="padding-bottom: 0">
+<div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div class="xa-head-c">
+<p class="xa-pill xa-pill--sky">El problema</p>
+<h2 class="xa-display">Un WhatsApp desatendido es una fuga de dinero.</h2>
+</div>
+<div class="xa-panel">
+<div class="xa-stack" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<article class="xa-card"><p class="xa-label" style="color: #cb3561; margin: 0 0 14px">Fuera de horario</p><h3>Un cliente que escribe a deshoras</h3><p>Pasadas las 11 de la noche, alguien te escribe por primera vez para reservar. Cuando lo ves en la mañana, ya agendó con la competencia.</p></article>
+<article class="xa-card"><p class="xa-label" style="color: #cb3561; margin: 0 0 14px">Preguntas frecuentes</p><h3>Una pregunta que nunca deja de aparecer</h3><p>¿Cuánto cuesta? ¿Dónde están ubicados? ¿Abren el domingo? Respondes lo mismo varias veces al día mientras el cliente frente a ti espera.</p></article>
+<article class="xa-card"><p class="xa-label" style="color: #cb3561; margin: 0 0 14px">Citas olvidadas</p><h3>Una cita que nadie recuerda</h3><p>Apartas el horario, rechazas a otro cliente por él y nunca llega. Nadie confirmó su asistencia el día anterior y esa hora ya no se recupera.</p></article>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 4. CALCULADORA -->
+<section aria-labelledby="calc-title" class="xa-sec" style="background: #2e5076; color: #ffffff">
+<div class="xa-wrap" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<p class="xa-pill xa-pill--sky" style="align-self: flex-start">Calculadora</p>
+<h2 id="calc-title" class="xa-display">¿Cuánto te está costando no contestar a tiempo?</h2>
+<p class="xa-lead">Ingresa tus números en pesos mexicanos y descúbrelo en menos de 10 segundos.</p>
+<label for="calc-avg" style="font-size: 16px; font-weight: 600; margin-top: 8px">¿Cuánto cobras en promedio por servicio o visita? (MXN)</label>
+<input id="calc-avg" type="number" min="1" value="250" data-calc="avg" style="font-family: 'Barlow', sans-serif; font-size: 24px; padding: 12px 24px; border-radius: 999px; border: 0; color: #000000; max-width: 280px">
+<label for="calc-lost" style="font-size: 16px; font-weight: 600; margin-top: 8px">¿Cuántas citas pierdes a la semana? <span style="font-weight: 400">No llegaron o nunca se agendaron porque nadie respondió a tiempo</span></label>
+<input id="calc-lost" type="number" min="0" value="7" data-calc="lost" style="font-family: 'Barlow', sans-serif; font-size: 24px; padding: 12px 24px; border-radius: 999px; border: 0; color: #000000; max-width: 280px">
+</div>
+<div class="xa-card" style="flex: 1 1 400px; min-width: 0; padding: 40px; display: flex; flex-direction: column; gap: 18px; color: #000000" aria-live="polite" data-calc-card>
+<p class="xa-label" style="margin: 0">Pierdes cerca de</p>
+<p style="font-family: 'Barlow', sans-serif; font-size: clamp(52px, 7vw, 72px); font-weight: 500; line-height: .9; letter-spacing: -0.03em; color: #cb3561"><span data-calc-out="loss">$7,525</span> <span style="font-size: 22px; letter-spacing: 0">al mes</span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div style="flex: 1 1 160px; background: #fbe6ec; border-radius: 20px; padding: 18px 20px"><p class="xa-label" style="font-size: 11px">Pierdes al día</p><p style="font-family: 'Barlow', sans-serif; font-size: 40px; font-weight: 500; color: #cb3561; line-height: 1.1"><span data-calc-out="day">$248</span></p></div>
+<div style="flex: 1 1 160px; background: #cee8ef; border-radius: 20px; padding: 18px 20px"><p class="xa-label" style="font-size: 11px">Argoz cuesta al día</p><p style="font-family: 'Barlow', sans-serif; font-size: 40px; font-weight: 500; color: #2e5076; line-height: 1.1">$99 <span style="font-family: 'Poppins', sans-serif; font-size: 13px">más IVA</span></p></div>
+</div>
+<p style="font-size: 16px">Recuperando <strong><span data-calc-out="needed">14 citas</span> al mes</strong>, Argoz se paga sola.</p>
+<p style="font-size: 13px; color: #2e5076">Estimación basada en tus números. Los resultados reales varían en cada negocio.</p>
+<a href={REGISTRO_URL} class="xa-btn" style="align-self: flex-start">Quiero detener esta fuga</a>
+</div>
+</div>
+</section>
+
+<!-- 5. SOLUCIÓN -->
+<section id="como-funciona" class="xa-sec">
+<div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div class="xa-head-c">
+<p class="xa-pill xa-pill--sky">La solución</p>
+<h2 class="xa-display">Con Argoz, lo que antes se perdía en tu WhatsApp ahora llega a tu agenda.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #000000; padding-top: 22px"><span style="font-size: 13px">(01)</span><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em">Contesta 24/7</h3><p>Responde en la voz de tu marca y solo con la información real de tu negocio, sin sonar a robot ni inventar nada. Si no sabe algo, te pasa la conversación a ti.</p></div>
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #000000; padding-top: 22px"><span style="font-size: 13px">(02)</span><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em">Agenda</h3><p>Es el asistente más organizado que has tenido: aparta y confirma cada cita en tu agenda, respeta tus horarios y tu cliente agenda en minutos, sin complicaciones.</p></div>
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #000000; padding-top: 22px"><span style="font-size: 13px">(03)</span><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em">Recuerda</h3><p>Manda recordatorios en el momento justo para que ninguna cita se olvide. Y cada mañana te dice a quién deberías escribirle para darle seguimiento.</p></div>
+</div>
+</div>
+</section>
+
+<!-- 9. POR GIRO -->
+<section id="giros" class="xa-sec" style="padding-bottom: 0">
+<div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div class="xa-head-c">
+<p class="xa-pill xa-pill--sky">Por giro</p>
+<h2 class="xa-display">Cada negocio es distinto, pero todos los clientes quieren lo mismo.</h2>
+<p class="xa-lead">Una respuesta rápida, una atención impecable y una cita sin complicaciones. Argoz se adapta a cómo trabajas para dárselas, mientras tú te enfocas en hacer crecer tu negocio.</p>
+</div>
+<div class="xa-panel">
+<div class="xa-carousel xa-giros-grid" tabindex="0" role="region" aria-label="Giros, desliza para ver más">
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(-14 32 32)"><g class="cut"><path class="w" d="M23 43 L50 12 L27 47 Z"/><path class="w" d="M41 43 L14 12 L37 47 Z"/><circle class="s" cx="18" cy="49" r="8"/><circle class="w" cx="18" cy="49" r="3.2"/><circle class="s" cx="46" cy="49" r="8"/><circle class="w" cx="46" cy="49" r="3.2"/><circle class="k" cx="32" cy="32" r="2"/></g><g class="obj"><path class="w" d="M23 43 L50 12 L27 47 Z"/><path class="w" d="M41 43 L14 12 L37 47 Z"/><circle class="s" cx="18" cy="49" r="8"/><circle class="w" cx="18" cy="49" r="3.2"/><circle class="s" cx="46" cy="49" r="8"/><circle class="w" cx="46" cy="49" r="3.2"/><circle class="k" cx="32" cy="32" r="2"/></g></g></svg><h3>Salones, barberías y spas</h3><p>En temporada alta, informa tu política de anticipo y cancelación y confirma cada cita antes, para que ningún espacio quede vacío.</p><a href="/giros/salones-y-spas/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para salones, barberías y spas">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(6 32 32)"><g class="cut"><rect class="w" x="15" y="11" width="34" height="44" rx="4"/><rect class="s" x="24" y="7" width="16" height="9" rx="2.5"/><path class="s" d="M28 25h8v7h7v8h-7v7h-8v-7h-7v-8h7z"/></g><g class="obj"><rect class="w" x="15" y="11" width="34" height="44" rx="4"/><rect class="s" x="24" y="7" width="16" height="9" rx="2.5"/><path class="s" d="M28 25h8v7h7v8h-7v7h-8v-7h-7v-8h7z"/></g></g></svg><h3>Consultorios</h3><p>Confirma a cada paciente con anticipación. Si alguien cancela, lo sabes a tiempo para darle el espacio a quien está en lista de espera.</p><a href="/giros/consultorios/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para consultorios">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(-12 32 32)"><g class="cut"><rect class="w" x="18" y="29" width="28" height="6" rx="2"/><rect class="s" x="5" y="22" width="7" height="20" rx="2.5"/><rect class="s" x="11" y="15" width="9" height="34" rx="2.5"/><rect class="s" x="44" y="15" width="9" height="34" rx="2.5"/><rect class="s" x="52" y="22" width="7" height="20" rx="2.5"/></g><g class="obj"><rect class="w" x="18" y="29" width="28" height="6" rx="2"/><rect class="s" x="5" y="22" width="7" height="20" rx="2.5"/><rect class="s" x="11" y="15" width="9" height="34" rx="2.5"/><rect class="s" x="44" y="15" width="9" height="34" rx="2.5"/><rect class="s" x="52" y="22" width="7" height="20" rx="2.5"/></g></g></svg><h3>Clases y gimnasios</h3><p>Recuerda a cada alumno su clase para que nadie aparte un lugar que luego queda vacío mientras otros se quedaron sin cupo.</p><a href="/giros/clases-y-gimnasios/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para clases y gimnasios">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(5 32 32)"><g class="cut"><path class="n" d="M25 13 q3 -4 0 -8 M32 13 q3 -4 0 -8 M39 13 q3 -4 0 -8"/><path class="s" d="M11 44 a21 21 0 0 1 42 0 z"/><circle class="w" cx="32" cy="21" r="3.5"/><path class="n" d="M19 38 a14 14 0 0 1 8 -11"/><rect class="w" x="6" y="44" width="52" height="6" rx="3"/></g><g class="obj"><path class="n" d="M25 13 q3 -4 0 -8 M32 13 q3 -4 0 -8 M39 13 q3 -4 0 -8"/><path class="s" d="M11 44 a21 21 0 0 1 42 0 z"/><circle class="w" cx="32" cy="21" r="3.5"/><path class="n" d="M19 38 a14 14 0 0 1 8 -11"/><rect class="w" x="6" y="44" width="52" height="6" rx="3"/></g></g></svg><h3>Restaurantes</h3><p>Toma reservas aun en plena hora pico y confirma el mismo día, para liberar a tiempo las mesas de quien ya no va a llegar.</p><a href="/giros/restaurante/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para restaurantes">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(-6 32 32)"><g class="cut"><rect class="s" x="13" y="16" width="38" height="41" rx="2"/><rect class="w" x="19" y="6" width="26" height="11" rx="2.5"/><rect class="w" x="18" y="22" width="7" height="7" rx="1"/><rect class="w" x="28.5" y="22" width="7" height="7" rx="1"/><rect class="w" x="39" y="22" width="7" height="7" rx="1"/><rect class="w" x="18" y="33" width="7" height="7" rx="1"/><rect class="w" x="39" y="33" width="7" height="7" rx="1"/><rect class="w" x="27" y="43" width="10" height="14" rx="1.5"/></g><g class="obj"><rect class="s" x="13" y="16" width="38" height="41" rx="2"/><rect class="w" x="19" y="6" width="26" height="11" rx="2.5"/><text x="32" y="14.6" text-anchor="middle" class="k" style="font: 700 7.5px Barlow, sans-serif; letter-spacing: .5px; stroke: none">HOTEL</text><rect class="w" x="18" y="22" width="7" height="7" rx="1"/><rect class="w" x="28.5" y="22" width="7" height="7" rx="1"/><rect class="w" x="39" y="22" width="7" height="7" rx="1"/><rect class="w" x="18" y="33" width="7" height="7" rx="1"/><rect class="w" x="39" y="33" width="7" height="7" rx="1"/><rect class="w" x="27" y="43" width="10" height="14" rx="1.5"/></g></g></svg><h3>Hoteles</h3><p>Responde a huéspedes de cualquier zona horaria y convierte sus dudas en reservas directas, sin pagar comisión a plataformas.</p><a href="/giros/hotel/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para hoteles">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(7 32 32)"><g class="cut"><path class="w" d="M7 19 L23 13 L40 19 L56 13 V48 L40 54 L23 48 L7 54 Z"/><path class="n" d="M23 13 V48 M40 19 V54"/><path class="n" d="M12 45 q9 -3 13 -11 t16 -9" style="stroke-dasharray: 3 3.5"/><path class="s" d="M46 35 c-6 -8 -9 -11 -9 -15 a9 9 0 0 1 18 0 c0 4 -3 7 -9 15 z"/><circle class="w" cx="46" cy="20" r="3.2"/></g><g class="obj"><path class="w" d="M7 19 L23 13 L40 19 L56 13 V48 L40 54 L23 48 L7 54 Z"/><path class="n" d="M23 13 V48 M40 19 V54"/><path class="n" d="M12 45 q9 -3 13 -11 t16 -9" style="stroke-dasharray: 3 3.5"/><path class="s" d="M46 35 c-6 -8 -9 -11 -9 -15 a9 9 0 0 1 18 0 c0 4 -3 7 -9 15 z"/><circle class="w" cx="46" cy="20" r="3.2"/></g></g></svg><h3>Tours</h3><p>Resuelve punto de encuentro, qué llevar y horarios de salida, y recuerda a cada viajero su tour para que tus itinerarios se cumplan.</p><a href="/giros/tours/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para tours">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(-8 32 32)"><g class="cut"><ellipse class="s" cx="32" cy="42" rx="14" ry="12"/><circle class="s" cx="15" cy="27" r="6"/><circle class="s" cx="25" cy="16" r="6"/><circle class="s" cx="39" cy="16" r="6"/><circle class="s" cx="49" cy="27" r="6"/><path class="n" d="M26 40 a7 7 0 0 1 6 -5"/></g><g class="obj"><ellipse class="s" cx="32" cy="42" rx="14" ry="12"/><circle class="s" cx="15" cy="27" r="6"/><circle class="s" cx="25" cy="16" r="6"/><circle class="s" cx="39" cy="16" r="6"/><circle class="s" cx="49" cy="27" r="6"/><path class="n" d="M26 40 a7 7 0 0 1 6 -5"/></g></g></svg><h3>Veterinarias</h3><p>Guarda la ficha de cada mascota y recuérdale a su dueño cada cita, para que siempre regrese.</p><a href="/giros/veterinarias/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para veterinarias">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(6 32 32)"><g class="cut"><g transform="rotate(40 32 32)"><rect class="w" x="27.5" y="20" width="9" height="40" rx="4.5"/><path class="s" d="M22 4 v11 a10 10 0 0 0 20 0 v-11 l-5 0 v8 h-10 v-8 z"/><circle class="k" cx="32" cy="53" r="1.6"/></g></g><g class="obj"><g transform="rotate(40 32 32)"><rect class="w" x="27.5" y="20" width="9" height="40" rx="4.5"/><path class="s" d="M22 4 v11 a10 10 0 0 0 20 0 v-11 l-5 0 v8 h-10 v-8 z"/><circle class="k" cx="32" cy="53" r="1.6"/></g></g></g></svg><h3>Talleres</h3><p>Avisa al cliente cuando su auto está listo, para que tus mecánicos trabajen sin interrupciones de quien llama a preguntar cómo va.</p><a href="/giros/talleres/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para talleres">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(-5 32 32)"><g class="cut"><rect class="w" x="41" y="12" width="7" height="13" rx="1"/><rect class="s" x="15" y="29" width="34" height="26" rx="1.5"/><path class="w" d="M7 32 L32 10 L57 32 Z"/><rect class="w" x="28" y="40" width="9" height="15" rx="1.5"/><rect class="w" x="19" y="35" width="6" height="6" rx="1"/><circle class="k" cx="34.5" cy="48" r="1"/></g><g class="obj"><rect class="w" x="41" y="12" width="7" height="13" rx="1"/><rect class="s" x="15" y="29" width="34" height="26" rx="1.5"/><path class="w" d="M7 32 L32 10 L57 32 Z"/><rect class="w" x="28" y="40" width="9" height="15" rx="1.5"/><rect class="w" x="19" y="35" width="6" height="6" rx="1"/><circle class="k" cx="34.5" cy="48" r="1"/></g></g></svg><h3>Servicio a domicilio</h3><p>Pide dirección y zona desde el primer contacto, para que no agendes fuera de tu cobertura ni hagas viajes en vano.</p><a href="/giros/servicio-a-domicilio/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para servicio a domicilio">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(6 32 32)"><g class="cut"><rect class="w" x="11" y="11" width="42" height="30" rx="3.5"/><rect class="s" x="15" y="15" width="34" height="22" rx="1.5"/><circle class="w" cx="32" cy="23" r="4.2"/><path class="w" d="M23.5 37 a8.5 8.5 0 0 1 17 0 z"/><path class="s" d="M5 45 h54 l-5 7 h-44 z"/></g><g class="obj"><rect class="w" x="11" y="11" width="42" height="30" rx="3.5"/><rect class="s" x="15" y="15" width="34" height="22" rx="1.5"/><circle class="w" cx="32" cy="23" r="4.2"/><path class="w" d="M23.5 37 a8.5 8.5 0 0 1 17 0 z"/><path class="s" d="M5 45 h54 l-5 7 h-44 z"/></g></g></svg><h3>Agencias</h3><p>Resuelve las preguntas iniciales y agenda la reunión con el enlace listo, para que tu equipo llegue a cada llamada con contexto.</p><a href="/giros/agencias/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para agencias">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(-10 32 32)"><g class="cut"><path class="s" d="M10 55 L20 27 L38 45 Z"/><path class="n" d="M15 41 l10 10 M18 33 l14 14"/><path class="n" d="M29 23 l4 -9 M38 30 l9 -4 M41 39 l9 2"/><circle class="s" cx="45" cy="14" r="3"/><circle class="w" cx="52" cy="29" r="2.4"/><rect class="s" x="24" y="8" width="5" height="5" rx="1" transform="rotate(25 26 10)"/><path class="w" d="M52 46 l1.6 3.2 3.4 .5 -2.5 2.4 .6 3.4 -3.1 -1.6 -3.1 1.6 .6 -3.4 -2.5 -2.4 3.4 -.5 z"/></g><g class="obj"><path class="s" d="M10 55 L20 27 L38 45 Z"/><path class="n" d="M15 41 l10 10 M18 33 l14 14"/><path class="n" d="M29 23 l4 -9 M38 30 l9 -4 M41 39 l9 2"/><circle class="s" cx="45" cy="14" r="3"/><circle class="w" cx="52" cy="29" r="2.4"/><rect class="s" x="24" y="8" width="5" height="5" rx="1" transform="rotate(25 26 10)"/><path class="w" d="M52 46 l1.6 3.2 3.4 .5 -2.5 2.4 .6 3.4 -3.1 -1.6 -3.1 1.6 .6 -3.4 -2.5 -2.4 3.4 -.5 z"/></g></g></svg><h3>Eventos</h3><p>Atiende las solicitudes de informes por ti, para que dediques tu tiempo a los clientes que ya apartaron su fecha con anticipo.</p><a href="/giros/eventos/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para eventos">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(5 32 32)"><g class="cut"><rect class="s" x="12" y="26" width="40" height="29" rx="1.5"/><path class="w" d="M12 13 h40 l5 11 h-50 z"/><path class="s" d="M7 24 q4.2 7 8.3 0 q4.2 7 8.3 0 q4.2 7 8.4 0 q4.2 7 8.3 0 q4.2 7 8.4 0 q4.1 7 8.3 0 z"/><rect class="w" x="35" y="37" width="12" height="18" rx="1.5"/><rect class="w" x="17" y="36" width="13" height="10" rx="1.5"/><circle class="k" cx="44" cy="46" r="1"/></g><g class="obj"><rect class="s" x="12" y="26" width="40" height="29" rx="1.5"/><path class="w" d="M12 13 h40 l5 11 h-50 z"/><path class="s" d="M7 24 q4.2 7 8.3 0 q4.2 7 8.3 0 q4.2 7 8.4 0 q4.2 7 8.3 0 q4.2 7 8.4 0 q4.1 7 8.3 0 z"/><rect class="w" x="35" y="37" width="12" height="18" rx="1.5"/><rect class="w" x="17" y="36" width="13" height="10" rx="1.5"/><circle class="k" cx="44" cy="46" r="1"/></g></g></svg><h3>Tiendas e inmobiliarias</h3><p>Guarda lo que busca cada cliente, como zona, presupuesto o talla, para escribirle en cuanto llegue algo que le interese.</p><a href="/giros/tiendas-e-inmobiliarias/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para tiendas e inmobiliarias">Ver más</a></div>
+<div class="xa-card"><svg class="xa-stk" viewBox="-4 -4 72 72" aria-hidden="true"><g transform="rotate(-7 32 32)"><g class="cut"><path class="s" d="M10 42 a22 21 0 0 1 44 0 z"/><path class="w" d="M27 22 h10 v20 h-10 z"/><rect class="w" x="4" y="42" width="56" height="8" rx="4"/></g><g class="obj"><path class="s" d="M10 42 a22 21 0 0 1 44 0 z"/><path class="w" d="M27 22 h10 v20 h-10 z"/><rect class="w" x="4" y="42" width="56" height="8" rx="4"/></g></g></svg><h3>Proyectos y obras</h3><p>Agenda la visita técnica y arma la cotización desde la plataforma, para que tu propuesta llegue antes que la de la competencia.</p><a href="/giros/proyectos-y-obras/" class="xa-ver-mas" aria-label="Ver más sobre Argoz para proyectos y obras">Ver más</a></div>
+<div class="xa-giro-cierre"><p>Si tus clientes te escriben por WhatsApp, <strong>Argoz es para tu negocio, sea cual sea tu giro.</strong><br>Escríbenos para imaginar tu negocio, automatizado.</p><a href={WHATSAPP_URL} target="_blank" rel="noopener" class="xa-btn xa-btn--navy">Escríbenos por WhatsApp</a></div>
+</div>
+<button type="button" class="xa-dots-hint" data-desliza aria-label="Ver el siguiente giro">Desliza →</button>
+<p class="xa-giro-cierre-cel" style="margin-top: 32px; text-align: center; padding: 0 24px">Si tus clientes te escriben por WhatsApp, <strong>Argoz es para tu negocio, sea cual sea tu giro.</strong><br>Escríbenos para imaginar tu negocio, automatizado.</p>
+<p class="xa-giro-cierre-cel" style="margin-top: 22px; text-align: center; padding: 0 24px"><a href={WHATSAPP_URL} target="_blank" rel="noopener" class="xa-btn xa-btn--navy">Escríbenos por WhatsApp</a></p>
+</div>
+</div>
+</section>
+
+
+<!-- 6. PRESENTACIÓN -->
+<section class="xa-sec" style="background-color: #578ec9; color: #ffffff">
+<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; align-items: center; text-align: center">
+<p class="xa-pill xa-pill--navy">Demo</p>
+<h2 class="xa-display">Míralo en acción.</h2>
+<p class="xa-lead">Configura ⮕ Conecta ⮕ Recibe tu primera cita</p>
+<Laminas locale={locale} />
+<p style="font-size: 13px">Datos de ejemplo.</p>
+</div>
+</section>
+
+<!-- 6b. TODO LO QUE HACE ARGOZ: el índice de funciones, justo después de la Demo.
+     Sus «Ver…» bajan al detalle de cada función. -->
+<TodoIncluido locale="es" />
+
+<!-- 7. FUNCIONES -->
+<section class="xa-sec">
+<div class="xa-wrap xa-feat" style="display: flex; flex-direction: column; gap: 112px">
+
+<div id="como-contesta" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center; scroll-margin-top: calc(var(--header-h) + 24px)">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p class="xa-pill xa-pill--sky" style="align-self: flex-start">Contesta</p>
+<h3>Responde como lo harías tú, a las 3 de la tarde o a las 11 de la noche.</h3>
+<ul class="xa-checks">
+<li>Entiende notas de voz</li>
+<li>Responde con naturalidad, sin «marque 1, marque 2»</li>
+<li>Cada respuesta está identificada como IA, con total transparencia</li>
+<li>Si hay una queja o alguien pide hablar con una persona, pasa la conversación a tu equipo</li>
+</ul>
+</div>
+<div class="xa-visual" style="flex: 1 1 420px; min-width: 0; padding: 24px"><img src="/placeholders/inicio/chat-ia-2.svg" alt={CHAT_ALT} width="640" height="945" loading="lazy" decoding="async" style="width: 100%; max-width: 320px; height: auto; display: block; margin: 0 auto; border-radius: 16px"></div>
+</div>
+
+<div id="como-agenda" style="display: flex; flex-wrap: wrap-reverse; gap: 64px; align-items: center; scroll-margin-top: calc(var(--header-h) + 24px)">
+<div role="img" aria-label="Agenda del día con tres columnas de barberos y citas por estado" class="xa-visual" style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 8px"><span class="xa-label" style="font-size: 12px">Toño</span><span style="background: #3674b4; color: #ffffff; border-radius: 12px; padding: 10px; font-size: 13px">11:00 Corte y barba · Confirmada</span><span style="background: #ffe2c4; border-radius: 12px; padding: 10px; font-size: 13px">13:00 Fade · Por confirmar</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span class="xa-label" style="font-size: 12px">Andrés</span><span style="background: #d8f0dc; border-radius: 12px; padding: 10px; font-size: 13px">10:00 Corte · Ya llegó</span><span style="background: #3674b4; color: #ffffff; border-radius: 12px; padding: 10px; font-size: 13px">16:30 Afeitado · Confirmada</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span class="xa-label" style="font-size: 12px">Luis</span><span style="background: #ffffff; border-radius: 12px; padding: 10px; font-size: 13px">9:30 Barba · Terminó</span><span style="background: #fbe0e0; border-radius: 12px; padding: 10px; font-size: 13px">12:00 Corte · No llegó</span></div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p class="xa-pill xa-pill--sky" style="align-self: flex-start">Agenda</p>
+<h3>Una sola agenda para todo tu equipo, siempre al día.</h3>
+<ul class="xa-checks">
+<li>Organizado según tu giro: por colaborador, mesa, habitación o espacio</li>
+<li>Se actualiza sola, sin capturas manuales</li>
+<li>Lleva el control de cada cita: si el cliente llegó, si ya se atendió o si no se presentó</li>
+<li>Cuida la privacidad: la tablet de recepción entra con PIN y nunca muestra los teléfonos de tus clientes</li>
+</ul>
+</div>
+</div>
+
+<div id="a-quien-escribir" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center; scroll-margin-top: calc(var(--header-h) + 24px)">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p class="xa-pill xa-pill--sky" style="align-self: flex-start">Clientes</p>
+<h3>Cada mañana tienes una lista de a quién escribirle.</h3>
+<ul class="xa-checks">
+<li>Las conversaciones que pasaron a tu equipo y siguen pendientes</li>
+<li>Quién no llegó a su cita</li>
+<li>Quién tiene tiempo sin venir</li>
+<li>Quién preguntó pero no agendó</li>
+</ul>
+</div>
+<div role="img" aria-label="Lista de clientes por atender con botones para escribirles" class="xa-visual" style="flex: 1 1 420px; min-width: 0; background: #a0e2f9; display: flex; flex-direction: column; gap: 10px">
+<div class="xa-card" style="padding: 16px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 15px"><span><strong>Mario R.</strong> · escribió y nadie contestó</span><span class="xa-btn xa-btn--ejemplo" style="padding: 8px 18px 6px; font-size: 11px">Contestar</span></div>
+<div class="xa-card" style="padding: 16px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 15px"><span><strong>Jorge P.</strong> · no llegó a su cita</span><span class="xa-btn xa-btn--ejemplo" style="padding: 8px 18px 6px; font-size: 11px">Escribirle</span></div>
+<div class="xa-card" style="padding: 16px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 15px"><span><strong>Alan L.</strong> · hace 30 días que no viene</span><span class="xa-btn xa-btn--ejemplo" style="padding: 8px 18px 6px; font-size: 11px">Escribirle</span></div>
+</div>
+</div>
+
+<div id="antes-y-despues" style="display: flex; flex-wrap: wrap-reverse; gap: 64px; align-items: center; scroll-margin-top: calc(var(--header-h) + 24px)">
+<div role="img" aria-label="Recordatorio de WhatsApp con botones Confirmo y Necesito cambiarla, y mensaje de agradecimiento después de la cita con enlace para dejar reseña en Google" class="xa-visual" style="flex: 1 1 420px; min-width: 0; background: #ece5dd; display: flex; flex-direction: column; gap: 8px">
+<div style="background: #ffffff; border-radius: 12px; padding: 14px; font-size: 15px; line-height: 1.4; max-width: 360px">Hola Mario, te recordamos tu cita mañana a las 11:00 con Toño en Barbería Norte.</div>
+<div style="display: flex; gap: 8px; max-width: 360px"><span style="flex: 1; background: #ffffff; border-radius: 10px; padding: 10px; text-align: center; color: #3674b4; font-weight: 600; font-size: 14px">Confirmo</span><span style="flex: 1; background: #ffffff; border-radius: 10px; padding: 10px; text-align: center; color: #3674b4; font-weight: 600; font-size: 14px">Necesito cambiarla</span></div>
+<div style="align-self: center; background: #e1f2fb; color: #5b6b7b; font-size: 12px; padding: 4px 12px; border-radius: 8px; margin: 10px 0 2px; max-width: 360px">Después de su cita</div>
+<div style="background: #ffffff; border-radius: 12px; padding: 6px; font-size: 15px; line-height: 1.4; max-width: 360px"><div style="background: #f0f2f5; border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 14px">Barbería Norte</strong><span style="font-size: 13px; color: #5b6b7b">Deja tu reseña en nuestro perfil de Google</span><span style="font-size: 12px; color: #5b6b7b; margin-top: 4px">g.page</span></div><p style="padding: 8px 8px 4px">Mario, gracias por venir hoy a Barbería Norte. Si tienes un momento, nos ayudaría mucho conocer tu experiencia.<br><span style="color: #3674b4; text-decoration: underline; word-break: break-all">g.page/r/barberianorte/review</span></p></div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p class="xa-pill xa-pill--sky" style="align-self: flex-start">Mensajes automáticos</p>
+<h3>Comunicación impecable antes y después de cada cita.</h3>
+<ul class="xa-checks">
+<li>Confirmación al agendar</li>
+<li>Recordatorios para confirmar o cambiar la cita fácilmente</li>
+<li>Agradecimiento después de la visita y petición de reseña en Google</li>
+<li>Los mensajes automáticos se pausan de 9 p.m. a 8 a.m.</li>
+</ul>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- 8. CONTROL -->
+<section class="xa-sec" style="background: #2e5076; color: #ffffff">
+<div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div class="xa-head-l">
+<p class="xa-pill xa-pill--sky">Control</p>
+<h2 class="xa-display">Argoz trabaja para ti.<br>Tú sigues al mando, siempre.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px">
+<div style="border-top: 1px solid rgba(255,255,255,.5); padding-top: 22px; display: flex; flex-direction: column; gap: 12px"><h3 style="font-size: 24px; font-weight: 500">Tú pones las reglas del juego</h3><p style="font-size: 15px">Elige si el asistente agenda directo, deja la cita por confirmar o te la pasa a ti. Puedes cambiarlo cuando quieras.</p></div>
+<div style="border-top: 1px solid rgba(255,255,255,.5); padding-top: 22px; display: flex; flex-direction: column; gap: 12px"><h3 style="font-size: 24px; font-weight: 500">Tú defines cuándo entra tu equipo</h3><p style="font-size: 15px">Configura las palabras que activan una notificación. Si un cliente las usa o presenta una queja, el asistente se detiene y te avisa.</p></div>
+<div style="border-top: 1px solid rgba(255,255,255,.5); padding-top: 22px; display: flex; flex-direction: column; gap: 12px"><h3 style="font-size: 24px; font-weight: 500">Tú escribes y el asistente se pausa</h3><p style="font-size: 15px">Cuando alguien de tu equipo responde un chat, el asistente deja de contestar inmediatamente para evitar respuestas dobles o confusas.</p></div>
+<div style="border-top: 1px solid rgba(255,255,255,.5); padding-top: 22px; display: flex; flex-direction: column; gap: 12px"><h3 style="font-size: 24px; font-weight: 500">Tus datos son solo tuyos</h3><p style="font-size: 15px">Las conversaciones y la información de tus clientes te pertenecen, y solo tu equipo puede verlas desde su propio acceso.</p></div>
+</div>
+</div>
+</section>
+
+<!-- 8B. ESTADÍSTICAS -->
+<section id="estadisticas" class="xa-sec">
+<div class="xa-wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div class="xa-head-c">
+<p class="xa-pill xa-pill--sky">Estadísticas</p>
+<h2 class="xa-display">Tu negocio en un solo panel: datos claros para decisiones claras</h2>
+<p class="xa-lead">Sin reportes complicados ni hojas de cálculo. El panel de Argoz reúne en una sola pantalla lo que necesitas para entender cómo va tu negocio, conocer a tus clientes, detectar patrones y tomar decisiones basadas en datos.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div class="xa-feat" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<ul style="list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 18px; line-height: 1.55">
+<li><strong>Entiende tu operación:</strong> qué servicios te dejan más, cuánto gasta cada cliente por visita y cuánto dinero ya tienes agendado para los próximos días.</li>
+<li><strong>Anticipa tus temporadas:</strong> qué días y horas se llenan y cuáles se quedan vacíos. Compara periodos para detectar tus temporadas altas y bajas, y ajusta horarios, personal y promociones a tiempo.</li>
+<li><strong>Fideliza a tus clientes:</strong> quiénes te visitan más, quiénes te dejan más dinero, cuántos regresan y a quién conviene escribirle para que vuelva.</li>
+<li><strong>Mide lo que hace tu asistente:</strong> cuántas citas agendó, cuánto dinero representan y cuántas llegaron mientras tu negocio estaba cerrado.</li>
+</ul>
+</div>
+<div class="xa-visual" style="flex: 1 1 560px; min-width: 0; padding: 24px"><img src="/placeholders/inicio/estadisticas.svg" alt="Pantalla de estadísticas de Argoz con ingresos, citas atendidas, clientes nuevos y citas agendadas por el asistente" width="1600" height="1000" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block; border-radius: 16px"></div>
+</div>
+</div>
+</section>
+
+<!-- 10. VALOR CONTRA PRECIO -->
+<section class="xa-sec">
+<div style="max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div class="xa-head-c">
+<p class="xa-pill xa-pill--sky">Inversión</p>
+<h2 class="xa-display" style="font-size: clamp(32px, 4.4vw, 44px)">¿Cuánto le pagarías a un asistente que nunca duerme, nunca falta y nunca olvida una cita?</h2>
+</div>
+<div tabindex="0" role="region" aria-label="Comparación sin y con Argoz" style="overflow-x: auto; border-radius: 24px; background: #ffffff; box-shadow: 0 0 0 1px #cee8ef">
+<table style="width: 100%; border-collapse: collapse; font-size: 16px; min-width: 560px">
+<thead><tr><th scope="col" style="text-align: left; padding: 20px 24px; border-bottom: 1px solid #cee8ef"><span class="xa-oculto">Concepto</span></th><th scope="col" class="xa-label" style="text-align: left; padding: 20px 24px; border-bottom: 1px solid #cee8ef; font-weight: 500">Sin Argoz</th><th scope="col" class="xa-label" style="text-align: left; padding: 20px 24px; background: #2e5076; color: #ffffff; font-weight: 500">Con Argoz</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 18px 24px; border-bottom: 1px solid #cee8ef; font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 17px">Horario de atención</th><td style="padding: 18px 24px; border-bottom: 1px solid #cee8ef">Solo mientras alguien tenga el celular en la mano</td><td style="padding: 18px 24px; border-bottom: 1px solid #ffffff; background: #cee8ef; font-weight: 600">365 días del año, a cualquier hora</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 24px; border-bottom: 1px solid #cee8ef; font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 17px">Tiempo de respuesta</th><td style="padding: 18px 24px; border-bottom: 1px solid #cee8ef">Minutos u horas, según la carga de trabajo</td><td style="padding: 18px 24px; border-bottom: 1px solid #ffffff; background: #cee8ef; font-weight: 600">Segundos</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 24px; border-bottom: 1px solid #cee8ef; font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 17px">Recordatorios</th><td style="padding: 18px 24px; border-bottom: 1px solid #cee8ef">A mano, cuando alguien se acuerda</td><td style="padding: 18px 24px; border-bottom: 1px solid #ffffff; background: #cee8ef; font-weight: 600">Automáticos, con botones para confirmar o cambiar</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 24px; border-bottom: 1px solid #cee8ef; font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 17px">Seguimiento</th><td style="padding: 18px 24px; border-bottom: 1px solid #cee8ef">Nadie lleva un registro de quién regresa</td><td style="padding: 18px 24px; border-bottom: 1px solid #ffffff; background: #cee8ef; font-weight: 600">Una lista diaria de a quién escribirle para seguir llenando la agenda</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 24px; border-bottom: 1px solid #cee8ef; font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 17px">Reseñas en Google</th><td style="padding: 18px 24px; border-bottom: 1px solid #cee8ef">Te da pena pedirlas</td><td style="padding: 18px 24px; border-bottom: 1px solid #ffffff; background: #cee8ef; font-weight: 600">Se piden automáticamente después de cada visita, junto con un mensaje de agradecimiento</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 24px; border-bottom: 1px solid #cee8ef; font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 17px">Inversión</th><td style="padding: 18px 24px; border-bottom: 1px solid #cee8ef">Una persona en recepción gana cerca de 10,000 MXN al mes, más prestaciones</td><td style="padding: 18px 24px; border-bottom: 1px solid #ffffff; background: #cee8ef; font-weight: 600">3,000 MXN al mes, más IVA: ¡solo 99 pesos al día!</td></tr>
+</tbody>
+</table>
+</div>
+<p class="xa-lead" style="text-align: center">Argoz no llega para reemplazar a tu equipo, sino para <strong>liberarlo</strong> de las preguntas repetitivas y darle tiempo para atender a tus clientes en persona y hacer crecer el negocio.</p>
+</div>
+</section>
+
+<!-- 11. CÓMO EMPEZAR -->
+<section id="empezar" class="xa-sec" style="padding-top: 0">
+<div class="xa-wrap" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div class="xa-head-l" style="flex: 1 1 380px; min-width: 0">
+<p class="xa-pill xa-pill--sky">Cómo empezar</p>
+<h2 class="xa-display">Listo en minutos, sin instalar nada.</h2>
+<p class="xa-lead">Creamos un <strong>manual</strong> para que configures todo con total claridad, <strong>aun si nunca has usado un asistente con IA</strong>. Si en algún momento necesitas ayuda, recibirás asesoría por WhatsApp.</p>
+<p style="font-size: 18px; font-weight: 600">Y listo: tienes un nuevo integrante en tu equipo, disponible las 24 horas.</p>
+</div>
+<ol style="flex: 1 1 520px; min-width: 0; margin: 0; padding: 40px 44px; list-style: none; background: #285076; border-radius: 56px 56px 0 0; color: #ffffff; display: flex; flex-direction: column">
+<li style="display: flex; gap: 24px; padding: 0 0 24px; border-bottom: 1px solid rgba(255,255,255,.35)"><span style="font-size: 13px; min-width: 40px; padding-top: 4px">(01)</span><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 26px; font-weight: 500">Configura tu negocio</h3><p style="font-size: 15px; color: #ffffff">Elige tu giro y responde un par de preguntas.</p></div></li>
+<li style="display: flex; gap: 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,.35)"><span style="font-size: 13px; min-width: 40px; padding-top: 4px">(02)</span><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 26px; font-weight: 500">Conecta tu WhatsApp</h3><p style="font-size: 15px; color: #ffffff">Desde tu cuenta de Facebook, sin códigos y con tu mismo número. Meta pide una tarjeta para cobrar sus mensajes directamente.</p></div></li>
+<li style="display: flex; gap: 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,.35)"><span style="font-size: 13px; min-width: 40px; padding-top: 4px">(03)</span><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 26px; font-weight: 500">Prueba tu asistente</h3><p style="font-size: 15px; color: #ffffff">Escríbele como si fueras un cliente y ajusta lo que quieras hasta que responda justo como tú lo harías.</p></div></li>
+<li style="display: flex; gap: 24px; padding: 24px 0 0"><span style="font-size: 13px; min-width: 40px; padding-top: 4px">(04)</span><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 26px; font-weight: 500">Invita a tu equipo</h3><p style="font-size: 15px; color: #ffffff">Suma hasta 5 personas para que atiendan contigo desde la computadora o el celular.</p></div></li>
+</ol>
+</div>
+</section>
+
+<!-- 12. PRECIOS -->
+<section id="precios" class="xa-sec" style="background: #cee8ef">
+<div class="xa-wrap" style="display: flex; flex-direction: column; gap: 48px">
+<div class="xa-head-c">
+<p class="xa-pill xa-pill--navy">Plan de pago</p>
+<h2 class="xa-display">Elige cómo pagar, no qué funciones tener.<br>Un solo plan, 3 opciones de pago.</h2>
+<p class="xa-lead">Cancela cuando quieras.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; align-items: stretch">
+<div class="xa-card" style="padding: 36px; display: flex; flex-direction: column; gap: 14px">
+<p class="xa-label">Mensual</p>
+<p style="font-family: 'Barlow', sans-serif; font-size: clamp(44px, 5vw, 56px); font-weight: 500; line-height: .95; letter-spacing: -0.03em">$3,000<span style="font-size: 18px; letter-spacing: 0">MXN</span> <span style="font-family: 'Poppins', sans-serif; font-size: 15px; letter-spacing: 0; white-space: nowrap">al mes</span></p>
+<p style="font-size: 15px">Se cobra automáticamente cada mes.</p>
+</div>
+<div class="xa-card" style="padding: 36px; display: flex; flex-direction: column; gap: 14px">
+<p class="xa-label">Semestral</p>
+<p style="font-family: 'Barlow', sans-serif; font-size: clamp(44px, 5vw, 56px); font-weight: 500; line-height: .95; letter-spacing: -0.03em">$16,200<span style="font-size: 18px; letter-spacing: 0">MXN</span> <span style="font-family: 'Poppins', sans-serif; font-size: 15px; letter-spacing: 0; white-space: nowrap">cada 6 meses</span></p>
+<p style="font-size: 15px">Ahorras 10% · Hasta 3 meses sin intereses</p>
+</div>
+<div class="xa-card xa-plan-anual" style="padding: 36px; display: flex; flex-direction: column; gap: 14px; background: #2e5076; color: #ffffff">
+<p class="xa-pill xa-pill--sky" style="align-self: flex-start">Recomendado</p>
+<p class="xa-label">Anual</p>
+<p style="font-family: 'Barlow', sans-serif; font-size: clamp(44px, 5vw, 56px); font-weight: 500; line-height: .95; letter-spacing: -0.03em">$30,000<span style="font-size: 18px; letter-spacing: 0">MXN</span> <span style="font-family: 'Poppins', sans-serif; font-size: 15px; letter-spacing: 0; white-space: nowrap">al año</span></p>
+<p style="font-size: 15px">2,500 MXN al mes · 2 meses gratis<br>Equivale a 82 MXN al día · Hasta 6 meses sin intereses</p>
+</div>
+</div>
+<div class="xa-card" style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 16px"><strong>Todos los planes de pago incluyen:</strong> administración de 1 negocio dentro de Argoz con hasta 5 accesos para tu equipo, asistente de IA para WhatsApp con 1,500 respuestas al mes, módulos de agenda, clientes, mensajes automáticos y estadísticas, tablet de recepción y factura de cada pago.</p>
+<div style="background: #fbe6ec; border-radius: 16px; padding: 16px 20px; font-size: 16px"><strong>¿Tienes más de un negocio o sucursal, necesitas más de 5 accesos o estás fuera de México?</strong><span style="display: block; margin-top: 8px">Si tu negocio crece, Argoz también.</span><a href={WHATSAPP_PLAN} target="_blank" rel="noopener" class="xa-btn xa-btn--light" style="padding: 10px 24px 8px; font-size: 12px; margin-top: 10px">Pide tu plan personalizado</a></div>
+<details><summary style="font-size: 14px; font-weight: 600; color: #3674b4">Ver más</summary><p style="font-size: 14px; line-height: 1.6; margin-top: 10px">Precios en pesos, más IVA. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta. Lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número. Ves el estimado del mes dentro de la app. Respuestas extra del asistente: 500 por 390 MXN o 1,500 por 890 MXN, más IVA, sin vencimiento. Si cancelas, tu plan sigue hasta el último día pagado.</p></details>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px">
+<a href={REGISTRO_URL} class="xa-btn">Empieza tus 14 días gratis</a>
+<p style="font-size: 14px">No te pedimos tarjeta para iniciar · Cancela cuando quieras</p>
+</div>
+</div>
+</section>
+
+<!-- 13. PREGUNTAS -->
+<section id="preguntas" class="xa-sec">
+<div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px">
+<div class="xa-head-l" style="margin-bottom: 32px">
+<p class="xa-pill xa-pill--sky">Preguntas</p>
+<h2 class="xa-display">Preguntas frecuentes</h2>
+</div>
+<details style="border-top: 1px solid #000000; padding: 22px 0"><summary style="font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500">¿Puedo seguir usando WhatsApp en mi celular?</summary><p style="margin-top: 12px">Sí. Conectas el mismo número de WhatsApp Business y lo que contestes desde el celular también aparece en Argoz.</p></details>
+<details style="border-top: 1px solid #000000; padding: 22px 0"><summary style="font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500">¿El asistente de IA para WhatsApp se puede equivocar?</summary><p style="margin-top: 12px">Sí, como cualquier persona nueva en tu equipo. Por eso tú decides qué hace solo, puedes dejar cada cita por confirmar y, si hay una queja, te pasa la conversación. Por eso conviene probarlo antes y ajustar sus respuestas hasta que conteste como tú.</p></details>
+<details style="border-top: 1px solid #000000; padding: 22px 0"><summary style="font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500">¿Cuánto me cobra Meta?</summary><p style="margin-top: 12px">Meta cobra por mensaje, directo a tu tarjeta. Lo que le mandas a quien te escribió en las últimas 24 horas (respuestas del asistente y de tu equipo, y mensajes automáticos) entra en 1,000 mensajes gratis al mes por número; después, unos $0.16 MXN cada uno. Los recordatorios a quien no te ha escrito cuestan unos $0.16 MXN y las promociones unos $0.73 MXN. Ves el estimado del mes en la app.</p></details>
+<details style="border-top: 1px solid #000000; padding: 22px 0"><summary style="font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500">¿Necesito saber de tecnología?</summary><p style="margin-top: 12px">No. Se conecta con tu Facebook, sin códigos, y el manual te guía paso a paso. Si te surgen dudas, soporte te ayuda por WhatsApp.</p></details>
+<details style="border-top: 1px solid #000000; padding: 22px 0"><summary style="font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500">¿Qué pasa si se me acaban las 1,500 respuestas?</summary><p style="margin-top: 12px">Antes de que se terminen, te llega un correo. Con un clic entras a tu cuenta y compras respuestas extra. Los paquetes no vencen y solo se usan cuando se terminan las de tu plan. Si no compras, el asistente deja de contestar hasta el siguiente mes y tu equipo atiende como siempre. Tu WhatsApp, tu agenda y tus mensajes automáticos siguen funcionando.</p></details>
+<details style="border-top: 1px solid #000000; padding: 22px 0"><summary style="font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500">¿Quién ve los datos de mis clientes?</summary><p style="margin-top: 12px">Solo tu equipo. Ningún otro negocio puede verlos y no se venden ni se comparten.</p></details>
+<details style="border-top: 1px solid #000000; padding: 22px 0"><summary style="font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500">¿Me dan factura?</summary><p style="margin-top: 12px">Sí. Guardas tus datos fiscales una vez y cada pago se factura solo, con PDF y XML.</p></details>
+<details style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; padding: 22px 0"><summary style="font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500">¿Puedo cancelar?</summary><p style="margin-top: 12px">Sí, con un clic y sin plazos forzosos. Tu plan sigue hasta el último día pagado. No hay reembolsos por días no usados.</p></details>
+<p style="font-size: 12px; color: #5b6b7b; margin-top: 24px">Dato del encabezado: InsideSales, Lead Response Study 2021.</p>
+</div>
+</section>
+
+<!-- 14. CIERRE -->
+<section id="whatsapp" class="xa-sec" style="background: #578ec9; color: #ffffff">
+<div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 26px; align-items: center; text-align: center">
+<h2 class="xa-display">Garantía: ve los resultados antes de pagar un solo peso</h2>
+<p style="font-family: 'Barlow', sans-serif; font-weight: 300; font-size: 24px; line-height: 1.4">Usa Argoz 14 días gratis. No te pediremos tarjeta. Si en esos 14 días no te ahorra horas ni llena tu agenda, simplemente no continúas y no pagas nada.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
+<a href={REGISTRO_URL} class="xa-btn">Crear mi cuenta</a>
+<a href={WHATSAPP_URL} target="_blank" rel="noopener" class="xa-btn xa-btn--light">Escríbenos por WhatsApp</a>
+</div>
+</div>
+</section>

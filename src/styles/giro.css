@@ -1,0 +1,88 @@
+/* Páginas por giro y guías de Argoz (clases xg-, dentro de .xg). */
+.xg .xg-hero { padding: calc(var(--header-h) + 72px) 32px 112px; }
+.xg .xg-miga { font-size: 13px; letter-spacing: .08em; opacity: .9; }
+.xg .xg-miga a { color: #a0e2f9; text-decoration: none; font-weight: 600; }
+.xg .xg-h1 { font-size: clamp(38px, 5vw, 58px); line-height: .98; font-weight: 300; letter-spacing: -0.03em; }
+
+/* Teléfono: el mismo marco del hero de la landing, para el chat y las capturas. */
+.xg .xg-tel { width: 330px; max-width: 100%; background: #18354f; border-radius: 36px; padding: 12px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }
+.xg .xg-tel-pantalla { background: #ece5dd; border-radius: 26px; overflow: hidden; }
+.xg .xg-tel--captura { width: 300px; padding: 10px; box-shadow: 0 24px 50px rgba(46, 80, 118, 0.28); }
+.xg .xg-tel--captura img { display: block; width: 100%; height: auto; border-radius: 26px; }
+.xg .xg-wa-barra { background: #075e54; color: #ffffff; padding: 14px 16px; display: flex; align-items: center; gap: 10px; }
+.xg .xg-wa-avatar { width: 34px; height: 34px; border-radius: 50%; background: #ffffff; color: #075e54; font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+.xg .xg-wa-chat { padding: 16px 12px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.35; color: #000000; }
+.xg .xg-wa-yo { align-self: flex-end; background: #dcf8c6; padding: 8px 10px; border-radius: 10px 10px 2px 10px; max-width: 80%; }
+.xg .xg-wa-el { align-self: flex-start; background: #ffffff; padding: 8px 10px; border-radius: 10px 10px 10px 2px; max-width: 85%; }
+.xg .xg-wa-hora { font-size: 11px; color: #6b6f80; white-space: nowrap; }
+.xg .xg-wa-dia { align-self: center; background: #e1f2fb; color: #5b6b7b; font-size: 11px; padding: 3px 10px; border-radius: 8px; }
+.xg .xg-wa-botones { display: flex; gap: 6px; margin-top: 8px; }
+.xg .xg-wa-botones span { flex: 1; text-align: center; color: #3674b4; font-weight: 600; font-size: 13px; border-top: 1px solid #e6e6e6; padding-top: 6px; }
+
+/* Funciones: texto y captura, alternando lado. */
+.xg .xg-fila { display: flex; flex-wrap: wrap; gap: 64px; align-items: center; }
+.xg .xg-fila--inv { flex-direction: row-reverse; }
+.xg .xg-captura { flex: 0 1 340px; margin: 0 auto; display: flex; justify-content: center; }
+
+/* Mensajes automáticos: cada uno con cuándo sale y su burbuja de WhatsApp. */
+.xg .xg-avisos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.xg .xg-aviso { background: #ffffff; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.xg .xg-aviso-titulo { font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500; line-height: 1.05; letter-spacing: -0.02em; }
+.xg .xg-burbuja { background: #ece5dd; border-radius: 14px; padding: 12px; font-size: 14px; line-height: 1.4; }
+
+.xg .xg-pregunta { border-top: 1px solid #000000; padding: 22px 0; }
+.xg .xg-pregunta--ultima { border-bottom: 1px solid #000000; }
+.xg .xg-pregunta summary { font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 500; }
+
+/* Ya viene listo: lo que arma el giro (izquierda) y lo que haces tú (derecha). */
+.xg .xg-listo { display: grid; grid-template-columns: 1.35fr 1fr; gap: 20px; }
+.xg .xg-listo-viene, .xg .xg-listo-haces { border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 18px; }
+.xg .xg-listo-viene { background: #cee8ef; color: #18354f; }
+.xg .xg-listo-haces { background: #2e5076; color: #ffffff; }
+.xg .xg-listo h3 { font-family: 'Barlow', sans-serif; font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.05; }
+.xg .xg-checks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.xg .xg-checks li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.45; }
+.xg .xg-checks li::before { content: ''; position: absolute; left: 0; top: 2px; width: 22px; height: 22px; border-radius: 50%; background: #2e5076 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center / 13px no-repeat; }
+.xg .xg-tiempo { font-family: 'Barlow', sans-serif; font-size: 20px; font-weight: 300; color: #a0e2f9; margin-top: -8px; }
+.xg .xg-haces { list-style: decimal; margin: 0 0 8px; padding-left: 22px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.45; }
+.xg .xg-haces li::marker { color: #a0e2f9; font-weight: 700; }
+
+/* Guía: pasos numerados con su captura y «Ten en cuenta». */
+.xg .xg-pasos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 96px; counter-reset: paso; }
+.xg .xg-paso { counter-increment: paso; }
+.xg .xg-paso-num { width: 52px; height: 52px; border-radius: 50%; background: #cb3561; color: #ffffff; font-family: 'Barlow', sans-serif; font-size: 24px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+.xg .xg-paso-num::before { content: counter(paso); }
+/* Pasos sin captura: texto centrado a unos 640 px para no dejar un hueco a la derecha. */
+.xg .xg-paso--sola { max-width: 640px; margin: 0 auto; text-align: center; }
+.xg .xg-paso--sola > div { align-items: center; }
+.xg .xg-paso--sola .xa-checks { text-align: left; }
+.xg .xg-cuenta { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.xg .xg-cuenta li:last-child:nth-child(3n + 1) { grid-column: 1 / -1; } /* La última, sola en su fila: a lo ancho, como cierre. */
+.xg .xg-cuenta li { background: #ffffff; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+.xg .xg-cuenta h3 { font-family: 'Barlow', sans-serif; font-size: 22px; font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; color: #2e5076; }
+.xg .xg-cuenta p { font-size: 15px; line-height: 1.5; }
+
+@media (max-width: 760px) {
+  .xg .xg-hero { padding: calc(var(--header-h) + 64px) 20px 72px; }
+  .xg .xg-fila, .xg .xg-fila--inv { flex-direction: column; gap: 32px; align-items: stretch; }
+  .xg .xa-panel .xg-avisos, .xg .xa-panel .xg-cuenta { padding: 0 20px; }
+  .xg .xg-pregunta summary { font-size: 20px; }
+  .xg .xg-listo { grid-template-columns: 1fr; }
+  .xg .xg-listo-viene, .xg .xg-listo-haces { padding: 28px 22px; }
+  .xg .xg-pasos { gap: 64px; }
+}
+
+/* Etiqueta «Pronto»: lo que todavía no está en la app (igual que en «Todo incluido»). */
+.xg .xa-fn-estado { font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; padding: 5px 12px 4px; border-radius: 999px; background: #a0e2f9; color: #000000; white-space: nowrap; line-height: 1; }
+.xg .xg-pronto { display: inline-block; margin-left: 6px; vertical-align: 2px; }
+.xg .xg-aviso-cuando { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* Los paneles celestes de las subpáginas y guías terminan contra fondo blanco:
+   esquinas redondeadas arriba y abajo (en la landing se juntan con la sección
+   azul marino de abajo y por eso allá solo van arriba). */
+.xg .xa-panel { border-radius: 56px; padding-bottom: 64px; }
+@media (max-width: 760px) {
+  .xg .xa-panel { border-radius: 40px; padding-bottom: 32px; }
+  /* «Lo que le llega a tu cliente» en celular: carrusel con «Desliza →». */
+  .xg .xa-panel .xg-avisos.xa-carousel { padding: 0 20px 8px; scroll-padding: 0 20px; }
+}

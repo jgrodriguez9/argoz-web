@@ -1,0 +1,176 @@
+{
+  "clave": "restaurante",
+  "orden": 4,
+  "slug": "restaurante",
+  "nombreMenu": "Restaurantes",
+  "seo": {
+    "metaTitle": "Reservas de restaurante por WhatsApp con IA | Argoz",
+    "metaDescription": "Argoz toma reservas por WhatsApp aun en hora pico, asigna la mesa según cuántas personas son, confirma el mismo día y libera las mesas de quien ya no llega. 14 días gratis."
+  },
+  "nombre": "Restaurantes",
+  "titulo": "Tu restaurante toma reservas por WhatsApp, aun en plena hora pico.",
+  "intro": "Mientras tu equipo atiende el piso, Argoz contesta cada mensaje, aparta la mesa que le queda a cada grupo, confirma el mismo día y te avisa a tiempo de quién ya no va a llegar.",
+  "whatsapp": "Hola, tengo un restaurante y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Casa Laurel",
+    "iniciales": "CL",
+    "quien": "Un comensal escribe a las 10:47 de la noche y el asistente le aparta mesa para el sábado",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hola, ¿tienen mesa para 4 este sábado a las 8 pm?",
+        "hora": "10:47 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "¡Hola! Sí hay lugar para 4 el sábado a las 8:00 pm. También hay a las 7:45 y a las 8:15. ¿A nombre de quién la aparto?",
+        "hora": "10:47 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "A las 8, a nombre de Paola",
+        "hora": "10:48 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Listo, Paola: tu mesa para 4 quedó el sábado a las 8:00 pm. ¿Celebran algo o alguien tiene alguna alergia?",
+        "hora": "10:48 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Es el cumpleaños de mi mamá 🎂",
+        "hora": "10:49 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "¡Qué gusto! Lo anoto para que el equipo lo sepa.",
+        "hora": "10:49 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Hora pico",
+      "titulo": "Nadie contesta cuando más te escriben",
+      "texto": "Entre las 8 y las 10 de la noche llegan los mensajes para reservar, justo cuando tu equipo no tiene manos. Quien no recibe respuesta reserva en otro lado."
+    },
+    {
+      "etiqueta": "Mesas vacías",
+      "titulo": "Una mesa apartada que nunca llega",
+      "texto": "Guardas la mesa, rechazas a otro grupo y a las 9 sigue vacía. Nadie confirmó en la tarde ni preguntó si venían en camino."
+    },
+    {
+      "etiqueta": "Grupos",
+      "titulo": "El grupo de 10 que no cabe en ningún lado",
+      "texto": "Los grupos grandes necesitan otra plática: anticipo, menú y mesas juntas. Si se resuelven igual que una mesa para dos, se pierden o se cobran mal."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Cada reserva, en su mesa.",
+      "texto": "Le dices cuántas mesas tienes y de cuántos lugares. El asistente solo ofrece horarios donde el grupo cabe completo y el tiempo que se queda en la mesa crece con el grupo.",
+      "puntos": [
+        "Por mesa o por cupo: «hasta 30 personas cada media hora», sin asignar mesa",
+        "90 minutos para dos, 105 hasta seis, 120 para grupos (lo cambias en Mi negocio)",
+        "Tú ves el día por mesa y apartas una reserva por teléfono en segundos"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/restaurante-agenda.svg",
+        "alt": "Agenda de Argoz de un restaurante: las reservas del día, cada una en su mesa"
+      }
+    },
+    {
+      "pill": "Recuerda",
+      "titulo": "Confirma el mismo día y libera la mesa a tiempo.",
+      "texto": "Tres horas antes le llega el recordatorio con «Confirmo» o «Necesito cambiarla». Si a los 10 minutos no ha llegado, le pregunta si viene en camino mientras le guardas el lugar.",
+      "puntos": [
+        "«¿Vienes en camino?» dentro de tu tolerancia de llegada (15 minutos)",
+        "Si marcas «No llegó», le ofrece otro horario",
+        "Si el día está lleno, lo anota en lista de espera y le avisa si se libera lugar"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/restaurante-mensajes.svg",
+        "alt": "Mensajes automáticos de un restaurante en Argoz: el recordatorio con los botones «Confirmo» y «Necesito cambiarla»"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada comensal, con su historia.",
+      "texto": "El asistente pregunta lo que importa (si celebran algo, alergias, silla para bebé, terraza) y lo deja en la ficha. Tu equipo lo ve antes de que lleguen.",
+      "puntos": [
+        "Visitas, no llegadas y la siguiente reserva de cada comensal",
+        "Los grupos grandes los pasa a tu equipo, con el día y la hora ya preguntados",
+        "Anticipo solo para grupos de 8 o más, con tus datos de pago"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/restaurante-ficha.svg",
+        "alt": "Ficha de un grupo en Argoz con su reserva para 6, alergias y una nota del equipo"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu comensal, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para restaurantes. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "Al apartar desde la app",
+        "titulo": "Confirmación",
+        "texto": "Hola Diego, tu reserva en Casa Laurel quedó para el sábado 28 de noviembre a las 2:00 pm. Si necesitas cambiarla, contesta este mensaje."
+      },
+      {
+        "cuando": "3 horas antes",
+        "titulo": "Recordatorio",
+        "texto": "Hola Diego, te recordamos tu reserva en Casa Laurel el sábado 28 de noviembre a las 2:00 pm. ¿Nos confirmas?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiarla"
+        ]
+      },
+      {
+        "cuando": "10 minutos después de la hora",
+        "titulo": "¿Vienes en camino?",
+        "texto": "Hola Diego, te esperamos en Casa Laurel desde las 2:00 pm. ¿Vienes en camino? Te guardamos el lugar unos minutos más. Contéstanos por aquí.",
+        "botones": [
+          "Ya voy",
+          "Ya no llego"
+        ]
+      },
+      {
+        "cuando": "Si se libera una mesa",
+        "titulo": "Lista de espera",
+        "texto": "Hola Lucía, sobre tu solicitud en la lista de espera de Casa Laurel: ya hay lugar para tu mesa el sábado 28 de noviembre a las 9:00 pm. Para confirmarlo, contesta este mensaje.",
+        "botones": [
+          "Confirmar",
+          "Ya no lo necesito"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Puedo trabajar por cupo en vez de mesas?",
+      "r": "Sí. Al dar de alta tu restaurante eliges «por mesa» o «por cupo». Por cupo recibes hasta las personas que digas cada media hora, sin asignar mesa, y los eventos privados pueden ir aparte del cupo."
+    },
+    {
+      "p": "¿Qué pasa con los grupos grandes?",
+      "r": "El asistente aparta solo hasta el tamaño de grupo que tú decidas. Para grupos más grandes pregunta el día y la hora y te pasa la conversación. Si cobras anticipo, puedes pedirlo solo a partir de cierto número de personas."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿El asistente puede inventar algo?",
+      "r": "Contesta solo con lo que tú le das: tu horario, tu menú, tus políticas. Si no sabe algo, le dice al comensal que en un momento le responde alguien y te pasa la conversación."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que ninguna mesa se quede vacía por un mensaje sin contestar.",
+    "texto": "Pruébalo 14 días gratis con tu restaurante. Si en ese tiempo no llena tus mesas ni te ahorra tiempo, no continúas y no pagas nada."
+  }
+}

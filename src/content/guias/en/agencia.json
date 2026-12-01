@@ -1,0 +1,132 @@
+{
+  "clave": "agencia",
+  "listo": {
+    "titulo": "Your agency comes already set up.",
+    "intro": "When you sign up you choose your specialty and Argoz sets everything up with what is most common. You only review and change what is yours.",
+    "viene": [
+      "The services for your specialty: initial consultation, sessions, reviews and deliveries",
+      "Package quotes valid for 15 days",
+      "Quote follow-up at 3, 7 and 14 days",
+      "Monday to Friday, 9:00 am to 6:00 pm",
+      "“Your delivery is ready” with its link, to let clients know when you upload it",
+      "Stages: consultation booked, proposal sent, client"
+    ],
+    "haces": [
+      "Add your packages and what each one includes",
+      "Adjust services and hours",
+      "Connect your WhatsApp",
+      "Invite your team"
+    ],
+    "tiempo": "About 20 minutes."
+  },
+  "guia": {
+    "seo": {
+      "metaTitle": "Getting started with Argoz for agencies and firms",
+      "metaDescription": "What comes already set up for your agency, what you do after signing up and what to keep in mind with WhatsApp: a step-by-step Argoz guide."
+    },
+    "titulo": "Your agency on Argoz, step by step.",
+    "intro": "Almost everything comes ready. These are the steps to make it yours and start booking consultations on WhatsApp.",
+    "pasos": [
+      {
+        "titulo": "Sign up your agency",
+        "texto": "Create your account, type the name your clients know you by, choose “Agencies and firms” and your specialty.",
+        "puntos": [
+          "Accounting, legal, marketing, photography or insurance",
+          "Tell us how many people serve clients",
+          "If you have a website, add it: your assistant reads it and learns about your agency"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/agencia-alta.svg",
+          "alt": "Signing up an agency in Argoz: specialty and how many people"
+        }
+      },
+      {
+        "titulo": "Adjust services and packages",
+        "texto": "Under My business you review your services with their length and whether they are at your office or by video call, and build your packages with what each one includes.",
+        "puntos": [
+          "How long your quotes are valid",
+          "Business hours",
+          "Rules: minimum notice and cancellation window"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/agencia-negocio.svg",
+          "alt": "My business in Argoz: a photography studio’s services"
+        }
+      },
+      {
+        "titulo": "Tell your assistant what it needs to know",
+        "texto": "Under Assistant you tell it what clients ask: how you work, what each package includes, payment methods, delivery times. What it does not know, it does not make up: it tells the client someone will reply shortly and hands you the conversation.",
+        "puntos": [
+          "Test your assistant right there, writing to it as if you were a client",
+          "Choose whether it quotes prices or only books the consultation"
+        ]
+      },
+      {
+        "titulo": "Connect your WhatsApp",
+        "texto": "You log in with Facebook and pick your agency’s number. It takes a couple of minutes and needs no codes or settings.",
+        "puntos": [
+          "It can be a new number or the one you already use in the WhatsApp Business app",
+          "Meta asks for a card to charge for messages (see “Keep in mind”)"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/agencia-whatsapp.svg",
+          "alt": "Screen to connect the agency’s WhatsApp in Argoz"
+        }
+      },
+      {
+        "titulo": "Review your automated messages",
+        "texto": "Under Messages you will find the confirmation, reminder, the quote with its follow-up and “Your delivery is ready”. Read each one, edit the text if you want and turn on the ones you will use.",
+        "puntos": [
+          "When you connect WhatsApp, Argoz sends them for approval on its own",
+          "You can also create your own by client stage"
+        ],
+        "captura": {
+          "src": "/placeholders/giros/agencia-mensajes.svg",
+          "alt": "Automatic “Your quote” message in Argoz"
+        }
+      },
+      {
+        "titulo": "Invite your team and bring your clients",
+        "texto": "Under Team you invite the people who serve clients (up to 5 team logins) so they see their schedule and reply. Under Clients you can import your contacts from a CSV file."
+      },
+      {
+        "titulo": "Try it as a client",
+        "texto": "From another phone, write to your agency and ask for a consultation. You’ll see it on your calendar and the conversation under Conversations. Then send a test quote to see how the client receives it."
+      }
+    ],
+    "cuenta": [
+      {
+        "titulo": "Meta asks for a card",
+        "texto": "When you connect your WhatsApp, Meta asks for a card on your WhatsApp Business account. Without it, reminders and updates don’t go out, and your assistant’s replies stop once the month’s 1,000 free messages are used."
+      },
+      {
+        "titulo": "Messages are charged by Meta, separately from Argoz",
+        "texto": "Anything you send to people who wrote to you in the last 24 hours (assistant and team replies, and automated messages) is covered by 1,000 free messages a month per number; after that, about $0.16 MXN each. Reminders and updates to people who haven’t written to you cost about $0.16 MXN, and promotions about $0.73 MXN. You see the monthly estimate under Subscription."
+      },
+      {
+        "titulo": "WhatsApp reviews automated texts",
+        "texto": "Automated messages to people who haven’t written to you in the last 24 hours go out with a text WhatsApp reviews first. Argoz handles that for you and it can take from minutes to a day; if you edit a text, the previous one keeps going out until the new one is approved. People who wrote to you in the last 24 hours get them right away, with their buttons."
+      },
+      {
+        "titulo": "Your same number",
+        "texto": "If you already use the WhatsApp Business app on your phone, that number keeps working there and you can reply whenever you want: the assistant steps aside. If you already have WhatsApp API with another provider, pick your existing account so you keep your templates."
+      },
+      {
+        "titulo": "Follow-up stops on its own",
+        "texto": "When the client accepts the quote, Argoz stops sending reminders, and it never writes after the quote expires. That way you don’t chase someone who already decided."
+      },
+      {
+        "titulo": "Promotions only to those who opted in",
+        "texto": "Messages about each appointment, booking or order reach everyone. Anything that sells (offers, seasons, come back soon) only reaches people who agreed to receive promotions, and that is saved on their card."
+      },
+      {
+        "titulo": "14 days free, no card",
+        "texto": "Your assistant includes 1,500 replies a month and up to 5 team logins. If it does not work for you during the trial, you simply do not continue and pay nothing."
+      }
+    ],
+    "cierre": {
+      "titulo": "With this, your agency books consultations on WhatsApp.",
+      "texto": "If you get stuck on any step, message us and we will help you get it ready."
+    }
+  }
+}

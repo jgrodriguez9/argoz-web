@@ -1,0 +1,45 @@
+{
+  "id": "instagram",
+  "orden": 5,
+  "grupo": "atiende",
+  "slug": "instagram",
+  "icono": "M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zM12 8a4 4 0 1 0 0 8a4 4 0 0 0 0-8zM17.5 6.5h.01",
+  "estado": "pronto",
+  "nombre": "Instagram",
+  "corto": "Tus mensajes de Direct, en la misma bandeja",
+  "largo": "Los mensajes de Direct llegan a la misma bandeja, y el asistente pide el WhatsApp para mandar los recordatorios.",
+  "seo": {
+    "metaTitle": "Instagram | Argoz",
+    "metaDescription": "Los mensajes de Direct llegan a la misma bandeja, y el asistente pide el WhatsApp para mandar los recordatorios. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Tus mensajes de Instagram, en la misma bandeja.",
+  "beneficios": [
+    {
+      "titulo": "Una sola bandeja",
+      "texto": "Los mensajes de Direct llegan junto a los de WhatsApp, cada uno con el ícono de su canal."
+    },
+    {
+      "titulo": "El asistente también contesta ahí",
+      "texto": "Responde las dudas con la misma información de tu negocio y con los mismos permisos."
+    },
+    {
+      "titulo": "Los recordatorios, por WhatsApp",
+      "texto": "El asistente le pide su WhatsApp al cliente para mandarle la confirmación y el recordatorio."
+    }
+  ],
+  "incluye": [
+    "Mismo equipo, mismas notas y etiquetas",
+    "Sabes por qué canal llegó cada cliente",
+    "Se suma a tu plan sin costo extra cuando esté disponible"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/instagram.svg",
+    "alt": "Pantalla de Argoz: Instagram"
+  },
+  "giros": [
+    "salones",
+    "tiendas",
+    "clases",
+    "eventos"
+  ]
+}

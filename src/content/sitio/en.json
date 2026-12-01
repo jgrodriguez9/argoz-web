@@ -1,0 +1,130 @@
+{
+  "nombre": "Argoz",
+  "lema": "Your WhatsApp replies, books and reminds for you",
+  "descripcion": "Argoz is the AI assistant for WhatsApp that answers, books and follows up for your business, at any hour.",
+  "seoInicio": {
+    "metaTitle": "AI WhatsApp Assistant That Answers and Books for You | Argoz",
+    "metaDescription": "Argoz replies instantly, books appointments, sends reminders and follows up on your WhatsApp. Start your free 14-day trial, no card needed."
+  },
+  "enlaces": {
+    "app": "https://app.argoz.app/",
+    "registro": "https://app.argoz.app/registro",
+    "entrar": "https://app.argoz.app/entrar",
+    "whatsapp": "https://wa.me/520000000000"
+  },
+  "contacto": {
+    "email": "hola@argoz.app",
+    "whatsapp": "+52 000 000 0000"
+  },
+  "plan": {
+    "costoMesConIva": 3480
+  },
+  "nav": [
+    {
+      "label": "How it works",
+      "ancla": "como-funciona"
+    },
+    {
+      "label": "Industries",
+      "ancla": "giros"
+    },
+    {
+      "label": "Pricing",
+      "ancla": "precios"
+    },
+    {
+      "label": "FAQ",
+      "ancla": "preguntas"
+    }
+  ],
+  "menu": {
+    "funciones": "Features",
+    "entrar": "Log in",
+    "pruebaCorta": "Free trial",
+    "verFunciones": "See Argoz features",
+    "menu": "Menu",
+    "lema": "Your WhatsApp replies, books and reminds for you",
+    "porGiro": "By industry",
+    "porGiroSub": "Already set up for your business",
+    "plan": "One plan:",
+    "planDetalle": "from $3,000 MXN + VAT a month · 14-day free trial, no card",
+    "planCorto": "from $3,000 MXN + VAT a month",
+    "verPrecios": "See pricing",
+    "prueba": "Free 14-day trial"
+  },
+  "todoIncluido": {
+    "pill": "All included",
+    "titulo": "Everything Argoz does,<br>in a single plan.",
+    "lead": "No add-ons and no per-feature fees. It comes set up for your industry: you just use it.",
+    "ctaTitulo": "All of this, from $3,000 MXN + VAT a month.",
+    "ctaTexto": "Anything marked “Coming soon” joins your plan at no extra cost. 14-day free trial, no card needed.",
+    "ctaPrueba": "Start free trial",
+    "verPrecios": "See pricing",
+    "desliza": "Swipe →",
+    "deslizaAria": "Show the next feature",
+    "grupoAria": "Features to",
+    "conocer": "Learn more"
+  },
+  "estados": {
+    "pronto": "Coming soon",
+    "personalizado": "Custom plan"
+  },
+  "footer": {
+    "producto": "Product",
+    "funciones": "Features",
+    "giros": "Industries",
+    "contacto": "Contact",
+    "cuenta": "Your account",
+    "legal": "Legal",
+    "copy": "© 2026 Argoz. All rights reserved.",
+    "enlacesProducto": [
+      {
+        "label": "How it works",
+        "ancla": "como-funciona"
+      },
+      {
+        "label": "All included",
+        "ancla": "funciones"
+      },
+      {
+        "label": "Pricing",
+        "ancla": "precios"
+      },
+      {
+        "label": "FAQ",
+        "ancla": "preguntas"
+      }
+    ],
+    "enlacesLegal": [
+      {
+        "label": "Privacy notice (Spanish)",
+        "href": "/aviso-de-privacidad/"
+      },
+      {
+        "label": "Terms and conditions (Spanish)",
+        "href": "/terminos/"
+      },
+      {
+        "label": "Data deletion (Spanish)",
+        "href": "/eliminar-datos/"
+      }
+    ]
+  },
+  "cookies": {
+    "texto": "We use cookies to measure site performance and improve your experience.",
+    "aceptar": "Accept",
+    "rechazar": "Decline",
+    "mas": {
+      "label": "Privacy notice",
+      "href": "/aviso-de-privacidad/"
+    }
+  },
+  "a11y": {
+    "saltar": "Skip to content",
+    "abrirMenu": "Open menu",
+    "cerrarMenu": "Close menu",
+    "navPrincipal": "Main navigation",
+    "cambiarIdioma": "Change language"
+  },
+  "gtmId": null
+}

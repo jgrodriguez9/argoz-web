@@ -1,0 +1,167 @@
+{
+  "clave": "hotel",
+  "orden": 5,
+  "slug": "hotel",
+  "nombreMenu": "Hoteles",
+  "seo": {
+    "metaTitle": "Reservas directas de hotel por WhatsApp con IA | Argoz",
+    "metaDescription": "Argoz contesta a huéspedes en español e inglés a cualquier hora, revisa disponibilidad por noches y convierte sus dudas en reservas directas, sin comisión de plataformas. 14 días gratis."
+  },
+  "nombre": "Hoteles",
+  "titulo": "Tu hotel contesta a huéspedes de cualquier país, a cualquier hora.",
+  "intro": "Argoz responde en el idioma de cada huésped, revisa qué habitación está libre esas noches y aparta la reserva directa en tu WhatsApp, sin pagar comisión a una plataforma.",
+  "whatsapp": "Hola, tengo un hotel y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Hotel Sendero",
+    "iniciales": "HS",
+    "quien": "Una huésped de Canadá escribe a las 2:13 de la mañana y el asistente le contesta en inglés y aparta su habitación",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi! Do you have a room for 2 adults, arriving Dec 12 for 3 nights?",
+        "hora": "2:13 am"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi! Yes, we have a Double Room for 2 adults, arriving Friday, December 12 and checking out Monday, December 15 (3 nights). Would you like me to book it?",
+        "hora": "2:13 am"
+      },
+      {
+        "de": "cliente",
+        "texto": "Yes please, under Emma Thompson",
+        "hora": "2:15 am"
+      },
+      {
+        "de": "ia",
+        "texto": "Thanks, Emma! I’ve sent your booking to the team and they’ll confirm it shortly. Check-in is from 3:00 pm and check-out at 12:00 pm. Just reply here if you need anything.",
+        "hora": "2:15 am"
+      },
+      {
+        "de": "dia",
+        "texto": "Dec 11"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Emma, your stay at Hotel Sendero starts tomorrow; check-in is from 3:00 pm. What time do you expect to arrive? Just reply to this message.",
+        "hora": "6:00 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Zona horaria",
+      "titulo": "El huésped pregunta mientras tú duermes",
+      "texto": "Quien viaja desde otro país escribe a la hora que le acomoda. Si la respuesta llega horas después, ya reservó en una plataforma que contesta al instante."
+    },
+    {
+      "etiqueta": "Comisiones",
+      "titulo": "La reserva que pudo ser directa",
+      "texto": "Muchos huéspedes te encuentran en Instagram o Google y te escriben primero. Si nadie responde, terminan reservando por una plataforma que se queda con su comisión."
+    },
+    {
+      "etiqueta": "Llegadas",
+      "titulo": "No sabes a qué hora llega cada huésped",
+      "texto": "Recepción se entera de la hora de llegada cuando el huésped ya está en la puerta, y nadie le preguntó si todo iba bien durante su estancia."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Disponibilidad",
+      "titulo": "Busca por noches, no por horas.",
+      "texto": "El huésped dice cuándo llega, cuántas noches y cuántas personas. El asistente revisa qué habitación está libre todas esas noches y, si compartes precios, le da el total.",
+      "puntos": [
+        "Tipos de habitación: estándar, doble, suite, familiar, casa completa",
+        "Entrada a las 3:00 pm y salida a las 12:00 pm (las cambias en Mi negocio)",
+        "Bloqueas noches que vendiste por otro lado y el asistente ya no las ofrece"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/hotel-agenda.svg",
+        "alt": "Agenda de Argoz de un hotel: las estancias de la semana, por habitación"
+      }
+    },
+    {
+      "pill": "Idiomas",
+      "titulo": "Contesta en el idioma de cada huésped.",
+      "texto": "Si te escriben en inglés, contesta en inglés y guarda ese idioma en la ficha. Desde ahí, la confirmación, el recordatorio, el aviso del día anterior y la reseña también le llegan en inglés.",
+      "puntos": [
+        "Detecta el idioma solo; tu equipo lo puede cambiar en la ficha",
+        "Plantillas en inglés aprobadas por WhatsApp, sin que hagas nada",
+        "Notas de voz: también las entiende"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/hotel-ficha.svg",
+        "alt": "Ficha de un huésped en Argoz con su estancia y el idioma de sus avisos en inglés"
+      }
+    },
+    {
+      "pill": "Estancia",
+      "titulo": "Acompaña al huésped de la reserva a la salida.",
+      "texto": "Un día antes le pregunta a qué hora llega. Ya hospedado, le escribe para saber si todo está bien. Si necesita algo, la conversación le llega a tu equipo.",
+      "puntos": [
+        "«Te esperamos mañana» con su hora de entrada",
+        "«¿Todo bien con tu estancia?» con «Todo bien» o «Necesito algo»",
+        "Anticipo para apartar y regla de cancelación por noches"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/hotel-mensajes.svg",
+        "alt": "Mensajes automáticos de un hotel en Argoz: «Te esperamos mañana» y «¿Todo bien?»"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu huésped, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para hoteles, en español y en inglés para quien te escribe en inglés. Puedes cambiarlos o apagarlos. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "Al apartar desde la app",
+        "titulo": "Confirmación",
+        "texto": "Hola Carlos, tu reservación en Hotel Sendero quedó para el viernes 12 de diciembre a las 3:00 pm. Si necesitas cambiarla, contesta este mensaje."
+      },
+      {
+        "cuando": "Un día antes de llegar",
+        "titulo": "Te esperamos mañana",
+        "texto": "Hola Carlos, tu reservación en Hotel Sendero empieza mañana; la entrada es a partir de las 3:00 pm. ¿A qué hora crees que llegas? Contesta este mensaje."
+      },
+      {
+        "cuando": "Durante la estancia",
+        "titulo": "¿Todo bien?",
+        "texto": "Hola Carlos, ¿todo bien con tu estancia en Hotel Sendero? Si necesitas algo, escríbenos por aquí y lo resolvemos.",
+        "botones": [
+          "Todo bien",
+          "Necesito algo"
+        ]
+      },
+      {
+        "cuando": "Para quien escribe en inglés",
+        "titulo": "Confirmation",
+        "texto": "Hi Emma, your booking at Hotel Sendero is set for Friday, December 12 at 3:00 pm. If you need to change it, just reply to this message."
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Se conecta con Booking, Airbnb o mi channel manager?",
+      "r": "No. Argoz lleva las reservas directas que llegan por tu WhatsApp. Las noches que vendas por otro lado las bloqueas en la agenda para que el asistente no las ofrezca."
+    },
+    {
+      "p": "¿Contesta en inglés de verdad?",
+      "r": "Sí. Contesta en el idioma en el que le escriben y guarda ese idioma en la ficha del huésped para mandarle sus avisos en inglés."
+    },
+    {
+      "p": "¿Puede dar precios?",
+      "r": "Si tú lo permites, da el precio por noche y el total de la estancia. Si no, le dice al huésped que tu equipo le confirma el precio."
+    },
+    {
+      "p": "¿Sigo usando mi mismo número de WhatsApp?",
+      "r": "Sí. Conservas tu número y puedes seguir contestando desde tu celular. Cuando tú escribes, el asistente se hace a un lado."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Cada mensaje sin contestar es una reserva que se va a una plataforma.",
+    "texto": "Pruébalo 14 días gratis con tu hotel. Si en ese tiempo no te trae reservas directas ni te ahorra tiempo, no continúas y no pagas nada."
+  }
+}

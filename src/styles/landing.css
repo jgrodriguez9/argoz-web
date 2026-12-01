@@ -1,0 +1,95 @@
+
+.xl{font-family:'Poppins',system-ui,sans-serif;color:#000000;font-size:16px;line-height:1.5}
+.xl a{color:#3674b4}
+.xl h1,.xl h2,.xl h3{font-family:'Barlow',system-ui,sans-serif;margin:0}
+.xl p{margin:0}
+.xa-wrap{max-width:1200px;margin:0 auto}
+.xa-sec{padding:112px 32px}
+.xa-display{font-size:50px;line-height:.95;font-weight:500;letter-spacing:-0.025em}
+.xa-lead{font-size:18px;line-height:1.5}
+.xa-head-c{display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;max-width:820px;margin:0 auto}
+.xa-head-l{display:flex;flex-direction:column;align-items:flex-start;gap:22px;max-width:820px}
+.xa-pill{display:inline-block;font-family:'Barlow',sans-serif;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:7px 16px 6px;border-radius:999px;line-height:1.2;align-self:inherit}
+.xa-pill--blue{background:#3d77b6;color:#ffffff}
+.xa-pill--blue-strong{background:#3674b4;color:#ffffff}
+.xa-pill--navy{background:#2e5076;color:#ffffff}
+.xa-pill--sky{background:#a0e2f9;color:#000000}
+.xa-pill--outline{border:1px solid #000000;color:#000000}
+.xa-pill--hero{border:1px solid #ffffff;color:#ffffff;background:rgba(0,0,0,.08);font-size:11px}
+.xa-btn{display:inline-block;font-family:'Barlow',sans-serif;font-weight:500;font-size:14px;letter-spacing:.2em;text-transform:uppercase;padding:14px 46px 12px;border-radius:999px;text-decoration:none;background:#cb3561;color:#ffffff !important;line-height:1.2}
+.xa-btn:hover{background:#b42a53}
+.xa-btn--light{background:#afe1f7;color:#364f73 !important}
+.xa-btn--light:hover{background:#a0e2f9}
+.xa-panel{background:#a0e2f9;border-radius:56px 56px 0 0;padding:48px 64px 96px}
+.xa-panel--mist{background:#cee8ef}
+.xa-card{background:#ffffff;border-radius:24px;padding:28px 28px 32px;box-shadow:0 1px 0 rgba(46,80,118,.08)}
+.xa-card h3{font-size:26px;font-weight:500;line-height:1.05;letter-spacing:-0.02em}
+.xa-card p{font-size:15px;line-height:1.5;margin-top:14px}
+.xa-label{font-family:'Barlow',sans-serif;font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+.xa-feat h3{font-size:36px;font-weight:500;line-height:1;letter-spacing:-0.025em}
+.xa-feat ul{margin:0;padding-left:20px;font-size:16px;line-height:1.8}
+.xa-visual{border-radius:56px 56px 0 0;background:#cee8ef;padding:32px}
+
+.xl details summary{cursor:pointer;list-style:none}
+
+.xl details summary::-webkit-details-marker{display:none}
+
+.xl input:focus{outline:2px solid #cb3561;outline-offset:2px}
+.xa-stk{width:84px;height:84px;margin:-6px 0 12px -6px;display:block;overflow:visible}
+.xa-stk .cut *{fill:#a0e2f9 !important;stroke:#a0e2f9 !important;stroke-width:11px !important;stroke-dasharray:none !important;stroke-linejoin:round}
+.xa-stk .obj *{stroke:#13263a;stroke-width:2.6px;stroke-linejoin:round;stroke-linecap:round}
+.xa-stk .s{fill:#a0e2f9}.xa-stk .w{fill:#ffffff}.xa-stk .n{fill:none}.xa-stk .k{fill:#13263a}
+.xa-dots-hint{display:none}
+@media (max-width: 760px){
+.xa-sec{padding:72px 20px}
+.xa-display{font-size:38px}
+.xa-panel{padding:28px 0 56px;border-radius:40px 40px 0 0}
+.xa-stack{padding:0 20px}
+.xa-carousel{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px !important;padding:0 24px 8px;scroll-padding:0 24px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.xa-carousel::-webkit-scrollbar{display:none}
+.xa-carousel > *{flex:0 0 78%;scroll-snap-align:start}
+.xa-dots-hint{display:block;margin:18px auto 0;padding:8px 12px;background:none;border:0;cursor:pointer;color:#13263a;font-family:'Barlow',sans-serif;font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;text-decoration:underline;text-underline-offset:5px}
+}
+/* «Ver más» de las tarjetas de giro que ya tienen su página. */
+.xa-card{display:flex;flex-direction:column}
+.xa-ver-mas{margin-top:auto;padding-top:18px;font-family:'Barlow',sans-serif;font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#3674b4;text-decoration:underline;text-underline-offset:4px}
+.xa-ver-mas:hover{color:#2e5076}
+
+/* Botones: rosa solo para registro; azul claro (xa-btn--light) sobre navy o blanco;
+   navy (xa-btn--navy) sobre fondo celeste. Los del ejemplo de Clientes son de muestra. */
+.xa-btn--navy{background:#2e5076;color:#ffffff !important}
+.xa-btn--navy:hover{background:#24405f}
+.xa-btn--ejemplo,.xa-btn--ejemplo:hover{background:#3674b4}
+
+/* Listas de funciones con el mismo check azul de las páginas por giro. */
+.xl ul.xa-checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;line-height:1.5}
+.xl ul.xa-checks li{position:relative;padding-left:34px}
+.xl ul.xa-checks li::before{content:'';position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:#2e5076 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center / 13px no-repeat}
+
+/* Por giro: 13 tarjetas; el cierre ocupa los espacios que deja la última fila. */
+.xa-giros-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.xa-giro-cierre{grid-column:span 3;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:20px;padding:12px 28px;font-size:18px;line-height:1.5}
+.xa-giro-cierre-cel{display:none}
+.xa-giros-grid .xa-card{position:relative}
+.xa-giros-grid .xa-ver-mas::after{content:'';position:absolute;inset:0;border-radius:24px}
+.xa-giros-grid .xa-card:has(.xa-ver-mas:hover){box-shadow:0 0 0 2px #2e5076}
+.xa-giros-grid .xa-ver-mas:focus-visible{outline:none}
+.xa-giros-grid .xa-card:has(.xa-ver-mas:focus-visible){outline:3px solid #2e5076;outline-offset:2px}
+@media (max-width: 1100px){
+.xa-giros-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.xa-giro-cierre{grid-column:span 2}
+}
+@media (max-width: 760px){
+.xa-giro-cierre{display:none}
+.xa-giro-cierre-cel{display:block}
+.xa-plan-anual{order:-1}
+}
+
+/* Celular (menos de 480 px): botones a todo el ancho, texto centrado y menos
+   espacio entre letras para que quepan en una línea; si aun así no caben, se
+   parten centrados. Los botones de muestra (xa-btn--ejemplo) se quedan como están. */
+.xa-solo-ancho{display:inline}
+@media (max-width:479px){
+  .xa-btn:not(.xa-btn--ejemplo){display:block;width:100%;box-sizing:border-box;text-align:center;letter-spacing:.1em;padding-left:18px;padding-right:18px;align-self:stretch !important}
+  .xa-solo-ancho{display:none}
+}

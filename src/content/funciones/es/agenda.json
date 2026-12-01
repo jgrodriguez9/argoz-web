@@ -1,0 +1,49 @@
+{
+  "id": "agenda",
+  "orden": 6,
+  "grupo": "organiza",
+  "slug": "agenda",
+  "icono": "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4",
+  "nombre": "Agenda para tu giro",
+  "corto": "Por colaborador, mesa, habitación o espacio",
+  "largo": "Una agenda por colaborador, mesa, habitación o espacio, armada según tu giro. Ves quién confirmó, quién llegó y quién no.",
+  "anclaInicio": "como-agenda",
+  "anclaTexto": "Ver la agenda",
+  "seo": {
+    "metaTitle": "Agenda para tu giro | Argoz",
+    "metaDescription": "Una agenda por colaborador, mesa, habitación o espacio, armada según tu giro. Ves quién confirmó, quién llegó y quién no. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Una agenda armada para tu giro, no una genérica.",
+  "beneficios": [
+    {
+      "titulo": "Por persona, mesa, habitación o espacio",
+      "texto": "Una columna por cada quien atiende o por cada lugar que se reserva. Ves el día completo de un vistazo."
+    },
+    {
+      "titulo": "Lista desde el alta",
+      "texto": "Eliges tu giro, contestas una pregunta y Argoz arma tus servicios, tu horario y tus reglas. Tú solo ajustas lo tuyo."
+    },
+    {
+      "titulo": "Sabes quién confirmó y quién llegó",
+      "texto": "Cada cita muestra si el cliente confirmó, pidió cambio o no ha contestado, y tu equipo marca quién llegó."
+    }
+  ],
+  "incluye": [
+    "El asistente solo ofrece horarios libres",
+    "Apartas una cita por teléfono o en persona en segundos",
+    "Bloqueo de horarios y días especiales",
+    "Filtros por persona o por espacio",
+    "Tolerancia de llegada y reglas de cancelación"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/agenda.svg",
+    "alt": "Pantalla de Argoz: Agenda para tu giro"
+  },
+  "giros": [
+    "salones",
+    "consultorio",
+    "restaurante",
+    "hotel",
+    "taller"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "sucursales",
+  "orden": 14,
+  "grupo": "crece",
+  "slug": "varias-sucursales",
+  "icono": "M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6",
+  "estado": "personalizado",
+  "nombre": "Varias sucursales",
+  "corto": "Cada sucursal con su agenda",
+  "largo": "Cada sucursal ve su agenda y sus chats; tú ves todo el negocio desde un solo lugar.",
+  "seo": {
+    "metaTitle": "Varias sucursales | Argoz",
+    "metaDescription": "Cada sucursal ve su agenda y sus chats; tú ves todo el negocio desde un solo lugar. Pruébalo gratis por 14 días, sin tarjeta."
+  },
+  "titular": "Varias sucursales, un solo lugar para verlas.",
+  "beneficios": [
+    {
+      "titulo": "Cada sucursal con lo suyo",
+      "texto": "Su agenda, sus chats, su horario y su equipo, sin mezclarse con las demás."
+    },
+    {
+      "titulo": "Tú ves todo",
+      "texto": "Como dueño ves el negocio completo y cambias de sucursal con un clic."
+    },
+    {
+      "titulo": "A tu medida",
+      "texto": "Va en un plan personalizado: nos escribes, vemos cuántas sucursales y personas son y lo dejamos listo."
+    }
+  ],
+  "incluye": [
+    "Una sola bandeja, filtrada por sucursal",
+    "Respuestas rápidas por sucursal",
+    "Horario y reglas propias en cada una",
+    "La sucursal nueva copia la configuración de la primera"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/sucursales.svg",
+    "alt": "Pantalla de Argoz: Varias sucursales"
+  },
+  "giros": [
+    "restaurante",
+    "salones",
+    "consultorio",
+    "clases"
+  ]
+}

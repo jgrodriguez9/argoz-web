@@ -1,0 +1,176 @@
+{
+  "clave": "domicilio",
+  "orden": 9,
+  "slug": "home-services",
+  "nombreMenu": "Home services",
+  "seo": {
+    "metaTitle": "Home Service Scheduling on WhatsApp with AI | Argoz",
+    "metaDescription": "Argoz books home visits on WhatsApp with the address from the first message, leaves travel time, tells the client when the technician is on the way and follows up on quotes. 14 days free."
+  },
+  "nombre": "Home services",
+  "singular": "business",
+  "titulo": "Your technicians reach the right address at the agreed time.",
+  "intro": "Argoz asks for the address and what’s going on from the first message, proposes the visit with travel time in between, tells the client when your technician is on the way and follows up on the quote.",
+  "whatsapp": "Hi, I run a home service business and I want to learn about Argoz.",
+  "chat": {
+    "negocio": "Frío Caribe",
+    "iniciales": "FC",
+    "quien": "A client reports a leaking mini-split and the assistant proposes a visit",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Hi, the mini-split in my bedroom is leaking",
+        "hora": "9:30 am"
+      },
+      {
+        "de": "ia",
+        "texto": "Hi, happy to take a look. If you have a photo or video of where it leaks, send it here: it helps us prepare the visit. What’s your address?",
+        "hora": "9:30 am"
+      },
+      {
+        "de": "cliente",
+        "texto": "SM 15, calle Jaguar 8. Tomorrow morning works",
+        "hora": "9:32 am"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Marco, your visit with Frío Caribe is set for Thursday, November 26 at 11:30 am, at SM 15, calle Jaguar 8. If you need to change it, reply to this message.",
+        "hora": "9:40 am"
+      },
+      {
+        "de": "dia",
+        "texto": "Thursday"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hi Marco, Raúl from Frío Caribe is on the way for your diagnosis visit. He’ll be there in a few minutes.",
+        "hora": "11:10 am"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "Travel",
+      "titulo": "Back-to-back visits across town",
+      "texto": "Booking without travel time ends with technicians arriving late and clients waiting all morning."
+    },
+    {
+      "etiqueta": "Information",
+      "titulo": "You arrive without knowing what you’ll find",
+      "texto": "Without a photo or description, the technician doesn’t bring the right part and has to come back another day."
+    },
+    {
+      "etiqueta": "Quotes",
+      "titulo": "You quoted and nobody followed up",
+      "texto": "You sent the estimate and the client didn’t reply. Without follow-up, someone else gets the job."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Calendar",
+      "titulo": "Every visit, with its address and travel time.",
+      "texto": "The assistant asks for the address when booking and leaves 30 minutes of travel between visits. Your team confirms each visit.",
+      "puntos": [
+        "Diagnosis, installation, maintenance, recharge or repair, each with its length",
+        "Zones per technician: the assistant asks which one the client is in and books whoever covers it",
+        "At least 2 hours’ notice (you can change it)"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/domicilio-agenda.svg",
+        "alt": "Argoz calendar for an AC service: the day’s visits with their technician"
+      }
+    },
+    {
+      "pill": "Updates",
+      "titulo": "“On the way”, with one tap.",
+      "texto": "Your technician taps “On the way” on the visit and the client is told who’s coming and that they’ll be there soon. Then the quote with its total and follow-ups.",
+      "puntos": [
+        "Reminder 24 hours before with “Confirm”",
+        "Quotes valid for 7 days, with follow-up at 2 and 5 days",
+        "Urgent jobs (a leak, a power outage) are handed to you right away"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/domicilio-mensajes.svg",
+        "alt": "Automatic “On the way” message for a home service in Argoz"
+      }
+    },
+    {
+      "pill": "Know them",
+      "titulo": "Every visit, with what your technician needs.",
+      "texto": "The visit shows the address, service, technician and what the client told you. Stages show who you visited, who you quoted and which jobs are booked.",
+      "puntos": [
+        "It asks for a photo or video of the problem, once and without insisting",
+        "Stages: visit booked, quoted, job booked, done",
+        "Visit and conversation history for each client"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/domicilio-ficha.svg",
+        "alt": "A home visit in Argoz with the address, technician and the client’s note"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "What your client receives, without you lifting a finger.",
+    "intro": "Real Argoz texts for home services (shown here in English). You can edit them, turn them off or leave them as they are. For people who haven’t written to you in the last 24 hours they go out with the text WhatsApp approved, and Argoz handles that for you.",
+    "lista": [
+      {
+        "cuando": "24 hours before",
+        "titulo": "Reminder",
+        "texto": "Hi Patricia, this is a reminder of your visit with Frío Caribe on Thursday, November 26 at 9:00 am, at Av. Tulum 220, apt. 4. Can you confirm?",
+        "botones": [
+          "Confirm",
+          "I need to change it"
+        ]
+      },
+      {
+        "cuando": "When your technician leaves",
+        "titulo": "On the way",
+        "texto": "Hi Silvia, Esteban from Frío Caribe is on the way for your gas recharge. He’ll be there in a few minutes."
+      },
+      {
+        "cuando": "When you send the quote",
+        "titulo": "Your quote",
+        "texto": "Hi Marco, here is your quote COT-0018 from Frío Caribe: Condensate pump replacement ($1,450); Mini-split cleaning ($400). Total: $1,850, valid until Thursday, December 3. If you have questions or want to accept it, reply here.",
+        "botones": [
+          "I accept",
+          "I have questions"
+        ]
+      },
+      {
+        "cuando": "2 days later",
+        "titulo": "Did you review your quote?",
+        "texto": "Hi Marco, a reminder that your quote COT-0018 from Frío Caribe for $1,850 expires on Thursday, December 3. If you have questions, reply to this message.",
+        "botones": [
+          "I accept",
+          "I have questions"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "Does it work for plumbing, electrical or cleaning?",
+      "r": "Yes. When you sign up you choose plumbing, electrical, AC and refrigeration, cleaning, pest control, or gardening, locksmith and maintenance. Each starts with its services."
+    },
+    {
+      "p": "Does the assistant quote prices?",
+      "r": "Not by default: for home services it comes off, because the price depends on the visit. Your team builds the quote from the client’s card."
+    },
+    {
+      "p": "What about emergencies?",
+      "r": "If the client says it’s urgent (a leak, no power, locked out), the assistant hands you the conversation right away and doesn’t promise a time."
+    },
+    {
+      "p": "Do I keep my same WhatsApp number?",
+      "r": "Yes. You keep your number and can keep replying from your phone. When you write, the assistant steps aside."
+    },
+    {
+      "p": "How much does it cost?",
+      "r": "3,000 MXN a month plus VAT, with 14 days free and no card to start. WhatsApp messages are charged by Meta directly to your card; anything you send to people who wrote to you in the last 24 hours is covered by 1,000 free messages a month per number."
+    }
+  ],
+  "cierre": {
+    "titulo": "No more wasted trips.",
+    "texto": "Try it free for 14 days with your home service business. If it doesn’t organize your visits or save you time, you don’t continue and you pay nothing."
+  }
+}

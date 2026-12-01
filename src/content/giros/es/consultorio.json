@@ -1,0 +1,171 @@
+{
+  "clave": "consultorio",
+  "orden": 2,
+  "slug": "consultorios",
+  "nombreMenu": "Consultorios",
+  "seo": {
+    "metaTitle": "Citas de consultorio por WhatsApp con IA | Argoz",
+    "metaDescription": "Argoz agenda a tus pacientes por WhatsApp con el profesional y el servicio correctos, confirma un día antes, pregunta cómo se sienten después de la cita y te avisa de las urgencias. 14 días gratis."
+  },
+  "nombre": "Consultorios",
+  "singular": "consultorio",
+  "titulo": "Tu consultorio agenda por WhatsApp mientras atiendes a tu paciente.",
+  "intro": "Argoz contesta con el trato de usted, agenda con el profesional y el servicio correctos, confirma un día antes y, si alguien cancela, lo sabes a tiempo para dárselo a otro paciente.",
+  "whatsapp": "Hola, tengo un consultorio y quiero conocer Argoz.",
+  "chat": {
+    "negocio": "Clínica Dental Sonrisa",
+    "iniciales": "CD",
+    "quien": "Un paciente escribe con dolor de muela y el asistente le da el primer espacio de urgencia",
+    "mensajes": [
+      {
+        "de": "cliente",
+        "texto": "Buenas tardes, me duele mucho una muela desde ayer. ¿Me pueden ver hoy?",
+        "hora": "3:05 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Lamento la molestia. Hoy tenemos un espacio de urgencia a las 5:00 pm con la Dra. Elena Márquez. ¿Se lo aparto?",
+        "hora": "3:05 pm"
+      },
+      {
+        "de": "cliente",
+        "texto": "Sí, por favor. Héctor Salinas",
+        "hora": "3:06 pm"
+      },
+      {
+        "de": "ia",
+        "texto": "Listo, Héctor: su cita de urgencia dental quedó hoy a las 5:00 pm. Le pedimos llegar 10 minutos antes con su identificación.",
+        "hora": "3:06 pm"
+      },
+      {
+        "de": "dia",
+        "texto": "2 horas después"
+      },
+      {
+        "de": "aviso",
+        "texto": "Hola Héctor, ¿cómo se ha sentido después de su cita de urgencia dental de hoy en Clínica Dental Sonrisa? Si tiene alguna duda o molestia, respóndanos por aquí.",
+        "hora": "7:00 pm"
+      }
+    ]
+  },
+  "dolores": [
+    {
+      "etiqueta": "En consulta",
+      "titulo": "Nadie contesta mientras atiendes",
+      "texto": "El teléfono y el WhatsApp suenan justo cuando estás con un paciente. El que no recibe respuesta busca otro consultorio."
+    },
+    {
+      "etiqueta": "Ausencias",
+      "titulo": "La cita que no llega es una hora perdida",
+      "texto": "Sin confirmar un día antes, te enteras del hueco cuando ya no hay tiempo de dárselo a nadie."
+    },
+    {
+      "etiqueta": "Seguimiento",
+      "titulo": "Después de la consulta, nadie pregunta cómo siguió",
+      "texto": "El paciente que tuvo una molestia no vuelve a escribir. Y quien debía regresar a su limpieza o control se olvida."
+    }
+  ],
+  "funciones": [
+    {
+      "pill": "Agenda",
+      "titulo": "Cada cita, con su profesional y su servicio.",
+      "texto": "Le das de alta a cada doctor, dentista o terapeuta y sus servicios con su duración. El asistente agenda solo en tu horario y con el tiempo de preparación entre pacientes.",
+      "puntos": [
+        "Horario partido: mañana y tarde, y sábados medio día",
+        "Consulta presencial o en línea con su enlace de videollamada",
+        "Pregunta si la cita es para quien escribe o para otra persona, y si es su primera vez"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/consultorio-agenda.svg",
+        "alt": "Agenda de Argoz de una clínica dental: las citas del día con cada dentista"
+      }
+    },
+    {
+      "pill": "Recuerda",
+      "titulo": "Confirma un día antes y pregunta cómo se sintió.",
+      "texto": "Le llega el recordatorio con «Confirmo» o «Necesito cambiarla». Después de la cita, le pregunta cómo se ha sentido: si algo no va bien, te enteras por WhatsApp y no en una reseña.",
+      "puntos": [
+        "Recordatorio 24 horas antes con tus indicaciones (identificación, estudios previos)",
+        "«¿Cómo se ha sentido?» 2 horas después de terminar la cita",
+        "«Ya casi te toca» para la limpieza cada 6 meses o el ajuste de brackets cada mes"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/consultorio-mensajes.svg",
+        "alt": "Mensaje automático «¿Cómo se ha sentido?» de un consultorio en Argoz"
+      }
+    },
+    {
+      "pill": "Conoce",
+      "titulo": "Cada paciente, con su ficha.",
+      "texto": "Sus citas, su etapa, fecha de nacimiento y alergias en un solo lugar. Las emergencias te las pasa de inmediato; nunca da diagnósticos.",
+      "puntos": [
+        "Habla de usted a tus pacientes",
+        "Ante una emergencia que pone en riesgo la vida, le dice que llame al 911 y te pasa la conversación",
+        "Notas internas que solo ve tu equipo"
+      ],
+      "captura": {
+        "src": "/placeholders/giros/consultorio-ficha.svg",
+        "alt": "Ficha de un paciente en Argoz con su cita de urgencia dental"
+      }
+    }
+  ],
+  "automaticos": {
+    "titulo": "Lo que le llega a tu paciente, sin que muevas un dedo.",
+    "intro": "Textos reales de Argoz para consultorios. Puedes cambiarlos, apagarlos o dejarlos así. A quien no te ha escrito en las últimas 24 horas le llegan con el texto que aprobó WhatsApp, y Argoz hace ese trámite por ti.",
+    "lista": [
+      {
+        "cuando": "Al agendar desde la app",
+        "titulo": "Confirmación",
+        "texto": "Hola Lucía, su cita en Clínica Dental Sonrisa quedó para el jueves 26 de noviembre a las 9:00 am. Si necesita cambiarla, conteste este mensaje."
+      },
+      {
+        "cuando": "24 horas antes",
+        "titulo": "Recordatorio",
+        "texto": "Hola Lucía, le recordamos su cita en Clínica Dental Sonrisa el jueves 26 de noviembre a las 9:00 am. Le pedimos llegar 10 minutos antes con su identificación. ¿Nos confirma?",
+        "botones": [
+          "Confirmo",
+          "Necesito cambiarla"
+        ]
+      },
+      {
+        "cuando": "2 horas después",
+        "titulo": "¿Cómo se ha sentido?",
+        "texto": "Hola Alberto, ¿cómo se ha sentido después de su cita de endodoncia del jueves 26 de noviembre en Clínica Dental Sonrisa? Si tiene alguna duda o molestia, respóndanos por aquí."
+      },
+      {
+        "cuando": "Cuando ya le toca",
+        "titulo": "Ya casi le toca",
+        "texto": "Hola Lucía, le avisamos que según nuestro registro su limpieza dental anterior en Clínica Dental Sonrisa fue el jueves 28 de mayo y ya le corresponde de nuevo. Si quiere agendar, conteste este mensaje.",
+        "botones": [
+          "Agendar"
+        ]
+      }
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Sirve para médicos, psicólogos o nutriólogos?",
+      "r": "Sí. Al darte de alta eliges tu tipo: médico general o especialista, dentista, psicología y terapia, nutrición, fisioterapia, medicina estética o podología. Cada uno arranca con sus servicios más comunes."
+    },
+    {
+      "p": "¿El asistente da diagnósticos o recomienda medicamentos?",
+      "r": "No. Agenda, confirma y contesta lo que tú le das (ubicación, precios, preparación para la cita). Si el paciente describe una emergencia que pone en riesgo la vida, le dice que llame al 911 o vaya a urgencias y te pasa la conversación."
+    },
+    {
+      "p": "¿Puedo dar consultas en línea?",
+      "r": "Sí. Marcas el servicio como en línea y pones tu enlace de videollamada; le llega en la confirmación y en el recordatorio."
+    },
+    {
+      "p": "¿Puedo pedir anticipo?",
+      "r": "Sí, por servicio. La cita queda por confirmar hasta que marcas que llegó el pago, y le llegan los datos para pagar."
+    },
+    {
+      "p": "¿Cuánto cuesta?",
+      "r": "3,000 MXN al mes más IVA, con 14 días gratis y sin tarjeta para empezar. Los mensajes de WhatsApp los cobra Meta directo a tu tarjeta; lo que le mandas a quien te escribió en las últimas 24 horas entra en 1,000 mensajes gratis al mes por número."
+    }
+  ],
+  "cierre": {
+    "titulo": "Que ningún espacio de tu agenda se pierda por un mensaje sin contestar.",
+    "texto": "Pruébalo 14 días gratis con tu consultorio. Si en ese tiempo no llena tu agenda ni te ahorra tiempo, no continúas y no pagas nada."
+  }
+}

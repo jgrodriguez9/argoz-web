@@ -1,0 +1,47 @@
+{
+  "id": "panel",
+  "orden": 13,
+  "grupo": "crece",
+  "slug": "insights",
+  "icono": "M4 20V10M10 20V4M16 20v-8M22 20H2",
+  "nombre": "Insights",
+  "corto": "Revenue, appointments and a monthly summary",
+  "largo": "Revenue by service and appointments in a single dashboard. On the 1st you get the month’s summary by email.",
+  "anclaInicio": "estadisticas",
+  "anclaTexto": "See the dashboard",
+  "seo": {
+    "metaTitle": "Insights | Argoz",
+    "metaDescription": "Revenue by service and appointments in a single dashboard. On the 1st you get the month’s summary by email. Start your free 14-day trial, no card needed."
+  },
+  "titular": "How your business is doing, in a single dashboard.",
+  "beneficios": [
+    {
+      "titulo": "Revenue by service",
+      "texto": "You see which services bring in the most and which are barely requested."
+    },
+    {
+      "titulo": "What your assistant did",
+      "texto": "How many appointments it booked and how many messages it answered for you."
+    },
+    {
+      "titulo": "Monthly summary by email",
+      "texto": "On the 1st you get last month’s summary, without opening the app."
+    }
+  ],
+  "incluye": [
+    "Appointments attended and no-shows",
+    "New clients",
+    "Activity: who did what on your team",
+    "Monthly estimate of your WhatsApp messages"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/panel.svg",
+    "alt": "Argoz screen: Insights"
+  },
+  "giros": [
+    "salones",
+    "restaurante",
+    "consultorio",
+    "hotel"
+  ]
+}

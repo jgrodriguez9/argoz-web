@@ -1,0 +1,49 @@
+{
+  "id": "mensajes",
+  "orden": 3,
+  "grupo": "atiende",
+  "slug": "automated-messages",
+  "icono": "M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4",
+  "nombre": "Automated messages",
+  "corto": "Confirms, reminds and says thank you",
+  "largo": "The confirmation, the reminder and the “thanks for coming” go out on their own, at the right time and never at night.",
+  "anclaInicio": "antes-y-despues",
+  "anclaTexto": "See the messages",
+  "seo": {
+    "metaTitle": "Automated messages | Argoz",
+    "metaDescription": "The confirmation, the reminder and the “thanks for coming” go out on their own, at the right time and never at night. Start your free 14-day trial, no card needed."
+  },
+  "titular": "Confirmations and reminders that go out on their own.",
+  "beneficios": [
+    {
+      "titulo": "Fewer missed appointments",
+      "texto": "The reminder arrives with “Confirm” and “I need to change it” buttons, and the answer is marked on your calendar."
+    },
+    {
+      "titulo": "Already written",
+      "texto": "The texts come ready for your industry. You just review them, change what you want and turn on the ones you need."
+    },
+    {
+      "titulo": "At the right time",
+      "texto": "They go out during the day, never at night. Anything that sells only reaches people who agreed to receive promotions."
+    }
+  ],
+  "incluye": [
+    "Confirmation when booking",
+    "Reminder before the appointment",
+    "No-show message, with the option of another time",
+    "Thanks for coming",
+    "“We miss you” for people who haven’t come in a while",
+    "Argoz handles the WhatsApp approval of the texts for you"
+  ],
+  "captura": {
+    "src": "/placeholders/funciones/mensajes.svg",
+    "alt": "Argoz screen: Automated messages"
+  },
+  "giros": [
+    "consultorio",
+    "salones",
+    "restaurante",
+    "veterinaria"
+  ]
+}
